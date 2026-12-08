@@ -21,7 +21,7 @@ async function culture(page:Page){return page.evaluate(async()=>{
   const db=await new Promise<IDBDatabase>((resolve,reject)=>{const r=indexedDB.open('cultural-history-master');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});const t=db.transaction(['meta','events'],'readonly');
   const get=<T>(r:IDBRequest<T>)=>new Promise<T>((resolve,reject)=>{r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});const result=await Promise.all([get(t.objectStore('meta').get('catalog')),get(t.objectStore('events').getAll())]);db.close();return result;
 });}
-async function boot(page:Page,context:BrowserContext){await routes(context);await page.goto('/');await page.locator('[data-enter-area=years]').click();await expect.poll(async()=>(await snapshot(page)).catalog.items.length).toBe(460);}
+async function boot(page:Page,context:BrowserContext){await routes(context);await page.goto('/');await page.locator('[data-enter-area=years]').click();await expect.poll(async()=>(await snapshot(page)).catalog.items.length).toBe(catalog.items.length);}
 async function home(page:Page){await page.locator('.mobile-nav [data-year-nav=home]').click();}
 async function sortAnswer(page:Page,correct=true){
   const ids=await page.locator('[data-order-item]').evaluateAll(els=>els.map(el=>(el as HTMLElement).dataset.orderItem!));
@@ -47,7 +47,7 @@ test('整序を採点・再読込・同期・バックアップ復元しても�
   await page.locator('[data-order-action=next]').click();await sortAnswer(page);await page.locator('[data-order-action=grade]').click();await expect(page.locator('.ordering-result')).toContainText('○ 正解');
   await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>undefined));await page.waitForFunction(()=>Boolean(navigator.serviceWorker.controller));
   await context.setOffline(true);await page.reload();await expect(page.locator('#ordering-options')).toBeVisible();await expect(page.locator('.ordering-history')).toContainText('累積正答 1 ／ 累積誤答 1');
-  await home(page);await page.locator('[data-year-page-link=timeline]').click();await page.locator('[data-timeline-mode=full]').click();await expect(page.locator('.timeline-event')).toHaveCount(460);await context.setOffline(false);
+  await home(page);await page.locator('[data-year-page-link=timeline]').click();await page.locator('[data-timeline-mode=full]').click();await expect(page.locator('.timeline-event')).toHaveCount(catalog.items.filter(item=>!item.deleted&&comparableYear(item.year)!==null).length);await context.setOffline(false);
   await page.locator('header [data-nav=settings]').click();await page.locator('[data-year-action=sync]').click();
   const download=page.waitForEvent('download');await page.locator('[data-year-action=backup]').click();const bytes=await readFile((await (await download).path())!);
   const backup=JSON.parse(bytes.toString());expect(backup.schemaVersion).toBe(2);expect(backup.events).toEqual(old);expect(backup.orderingEvents).toHaveLength(2);
@@ -60,8 +60,8 @@ test('整序を採点・再読込・同期・バックアップ復元しても�
 });
 
 test('年表は同年を省略せず表示し、範囲・複数地域・時代・レベルと詳細を正しく参照する',async({page,context})=>{
-  await boot(page,context);await page.locator('[data-year-page-link=timeline]').click();await page.locator('[data-timeline-mode=full]').click();await expect(page.locator('.timeline-event')).toHaveCount(460);
-  const years=catalog.items.map(x=>Number(x.year));const same=years.find(year=>years.filter(y=>y===year).length>=2)!;
+  await boot(page,context);await page.locator('[data-year-page-link=timeline]').click();await page.locator('[data-timeline-mode=full]').click();await expect(page.locator('.timeline-event')).toHaveCount(catalog.items.filter(item=>!item.deleted&&comparableYear(item.year)!==null).length);
+  const years=catalog.items.filter(x=>!x.deleted).map(x=>comparableYear(x.year)).filter((year):year is number=>year!==null);const same=years.find(year=>years.filter(y=>y===year).length>=2)!;
   await expect(page.locator('.timeline-event time').filter({hasText:new RegExp(`^${same}$`)})).toHaveCount(years.filter(y=>y===same).length);
   await page.locator('[name=timelineStart]').fill('1800');await page.locator('[name=timelineEnd]').fill('1850');
   await page.locator('[name=timelineRegion][value="ヨーロッパ"]').check();await page.locator('[name=timelineRegion][value="東アジア"]').check();
