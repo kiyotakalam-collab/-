@@ -162,6 +162,7 @@ test.describe('二つの独立した学習エリア',()=>{
     expect(answers).toEqual(['9999年']);
     await yearNav(page,'list');
     await expect(page.locator('.year-list-item')).toHaveCount(2);
+    await page.locator('[data-year-action=list-filters]').click();
     await page.locator('#year-list-options [name=listLevel]').selectOption('4');
     await page.locator('#year-list-options [name=listRegion]').selectOption('架空地域B');
     await page.locator('#year-list-options [name=listEra]').selectOption('架空時代B');

@@ -4,6 +4,7 @@ import {
   type YearDB, type YearFilter, type YearQuestion, type YearSnapshot, type YearStudyMode,
 } from './years';
 import { canChooseYear, yearChoicePool, yearChoices, wrongYearQuestions } from './year-practice';
+import {sortYearList,yearListGroup,yearListDate,readYearListHidden,saveYearListHidden,type YearListOrder} from './year-list';
 import { YearChronologyUI } from './year-chronology-ui';
 
 const h = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
@@ -40,6 +41,10 @@ export class YearTestUI {
   private search = '';
   private listFilter = {level:'all', region:'all', era:'all'};
   private listLimit = 50;
+  private hideListYears=readYearListHidden();
+  private revealedListYears=new Set<string>();
+  private listOrder:YearListOrder='oldest';
+  private listFiltersOpen=false;
   private historyLimit = 50;
   constructor(private rerender: () => void, private notify: (message: string, error?: boolean) => void, private onWrong:(area:CauseArea,eventId:string)=>void=()=>{}) {}
 
@@ -77,6 +82,7 @@ export class YearTestUI {
   }
   leave() {
     this.generation++;
+    this.revealedListYears.clear();
     this.chronology.leave();
     this.stage = 'setup'; this.queue = []; this.revealed = false;
     if (this.syncPending) void this.sync();
@@ -172,9 +178,25 @@ export class YearTestUI {
   private finished() {
     return `<section class="panel chronology-finished"><div class="eyebrow">SESSION COMPLETE</div><h2>年号テスト終了</h2><div class="chronology-stats">${this.stat('回答数',this.results.size,'問')}${this.stat('正答',this.correctInSession,'問')}${this.stat('正答率',percent(this.correctInSession,this.results.size),'%')}</div><p>今回の回答を年号専用の履歴に保存しました。</p>${this.retestSummary()}<button class="button primary" data-year-action="stop">出題設定に戻る</button><button class="button secondary" data-year-page-link="home">年号ホームへ</button></section>`;
   }
+  private listDateContent(item:YearQuestion['item']) {
+    if(this.hideListYears&&!this.revealedListYears.has(item.id))return '<span class="year-date-mask">？</span><small>タップで表示</small>';
+    const date=yearListDate(item.year);
+    return `${date.prefix?`<span class="year-date-prefix" aria-hidden="true">${h(date.prefix)}</span>`:''}<span class="chronology-list-year">${h(date.prefix)}${h(date.value)}${h(date.suffix)}</span><span class="year-date-number" aria-hidden="true">${h(date.value)}<small>${h(date.suffix)}</small></span>`;
+  }
   private list() {
-    const matching = this.liveItems().filter(x => (this.listFilter.level === 'all' || String(x.level) === this.listFilter.level) && (this.listFilter.region === 'all' || x.region === this.listFilter.region) && (this.listFilter.era === 'all' || x.era === this.listFilter.era) && `${x.event} ${x.year} ${x.region} ${x.era}`.toLocaleLowerCase('ja').includes(this.search.toLocaleLowerCase('ja')));
-    return `<section class="panel chronology-list"><label class="form-field">年号を検索<input id="year-search" type="search" placeholder="年号・出来事・地域" value="${h(this.search)}"></label><form id="year-list-options" class="chronology-form-grid">${this.filters(true)}</form><p class="small muted" aria-live="polite">${matching.length}件が対象 · ${Math.min(this.listLimit,matching.length)}件を表示</p>${matching.length ? matching.slice(0,this.listLimit).map(x => `<details class="year-list-item chronology-list-item"><summary><span class="chronology-list-year">${h(x.year)}</span><strong>${h(x.event)}</strong><span class="small muted">${h(x.region)} · ${h(x.era)} · Lv.${x.level}</span></summary><p>${h(x.explanation || '補足説明はありません。')}</p><ul>${this.sources(x)}</ul></details>`).join('') : `<div class="year-empty-inline">${this.liveItems().length ? '条件に合う年号がありません。' : '年号はまだ登録されていません。登録年号0件。'}</div>`}${matching.length > this.listLimit ? '<button class="button secondary" data-year-action="list-more">さらに50件表示</button>' : ''}</section>`;
+    const matching=sortYearList(this.liveItems().filter(x=>(this.listFilter.level==='all'||String(x.level)===this.listFilter.level)&&(this.listFilter.region==='all'||x.region===this.listFilter.region)&&(this.listFilter.era==='all'||x.era===this.listFilter.era)&&`${x.event} ${x.year} ${x.region} ${x.era}`.toLocaleLowerCase('ja').includes(this.search.toLocaleLowerCase('ja'))),this.listOrder);
+    const tags=[this.listFilter.region,this.listFilter.era,this.listFilter.level==='all'?'all':`Lv.${this.listFilter.level}`].filter(x=>x!=='all');
+    let previous='';
+    const rows=matching.slice(0,this.listLimit).map(item=>{
+      const group=yearListGroup(item.year),heading=group!==previous?`<h2 class="year-century-heading">${h(group)}</h2>`:'';previous=group;
+      return `${heading}<details class="year-list-item year-catalog-row" data-year-list-id="${h(item.id)}"><summary><button type="button" class="year-date-button" data-year-list-reveal="${h(item.id)}" ${this.hideListYears?'':'disabled'} aria-label="${h(item.event)}の年号${this.hideListYears&&!this.revealedListYears.has(item.id)?'を表示':`：${h(item.year)}${this.hideListYears?'。タップで隠す':''}`}">${this.listDateContent(item)}</button><span class="year-entry-title"><strong>${h(item.event)}</strong><span class="year-entry-meta">${h(item.region)} · ${h(item.era)} <span class="year-entry-level">Lv.${item.level}</span></span></span><span class="year-entry-chevron" aria-hidden="true">›</span></summary><div class="year-entry-body"><p>${h(item.explanation||'補足説明はありません。')}</p><ul>${this.sources(item)}</ul></div></details>`;
+    }).join('');
+    return `<section class="year-catalog"><div class="panel year-catalog-controls"><div class="year-catalog-count"><span>登録 ${this.liveItems().length}件</span><span aria-live="polite">${matching.length}件が対象 · ${Math.min(this.listLimit,matching.length)}件を表示</span></div><label class="form-field"><span class="year-catalog-sr-label">年号を検索</span><input id="year-search" type="search" placeholder="出来事・年号を検索" value="${h(this.search)}"></label><div class="year-visibility-switch" role="group" aria-label="一覧の年号表示"><button type="button" data-year-list-visibility="show" aria-pressed="${!this.hideListYears}">年号を表示</button><button type="button" data-year-list-visibility="hide" aria-pressed="${this.hideListYears}">年号を隠す</button></div><div class="year-list-toolbar"><button class="button secondary" data-year-action="list-filters" aria-expanded="${this.listFiltersOpen}" aria-controls="year-list-options">絞り込み${tags.length?`（${tags.length}）`:''}</button><label class="form-field"><span class="year-catalog-sr-label">並び順</span><select id="year-list-order">${this.options([['oldest','古い順'],['newest','新しい順']],this.listOrder)}</select></label></div><form id="year-list-options" class="chronology-form-grid" ${this.listFiltersOpen?'':'hidden'}>${this.filters(true)}</form>${tags.length?`<div class="year-filter-tags">${tags.map(tag=>`<span>${h(tag)}</span>`).join('')}</div>`:''}<p class="year-catalog-hint">${this.hideListYears?'年号欄をタップで表示・非表示':'出来事をタップで解説・出典を表示'}</p></div><div class="year-catalog-entries">${rows||`<div class="panel year-empty-inline">${this.liveItems().length?'条件に合う年号がありません。':'年号はまだ登録されていません。登録年号0件。'}</div>`}</div>${matching.length>this.listLimit?'<button class="button secondary year-list-more" data-year-action="list-more">さらに50件表示</button>':''}</section>`;
+  }
+  private rerenderYearList(focus?:string) {
+    const top=window.scrollY;this.rerender();
+    if(focus)document.querySelector<HTMLElement>(focus)?.focus({preventScroll:true});
+    window.scrollTo({top,behavior:'instant'});
   }
   private questionLabel(id: string) {
     const direction = id.endsWith('::year-event') ? 'year-event' : 'event-year';
@@ -218,10 +240,23 @@ export class YearTestUI {
       form.onsubmit = event => {event.preventDefault();void this.start();};
     }
     const list = document.querySelector<HTMLFormElement>('#year-list-options');
-    if (list) list.onchange = () => {const d=new FormData(list);this.listFilter={level:String(d.get('listLevel')),region:String(d.get('listRegion')),era:String(d.get('listEra'))};this.listLimit=50;this.rerender();};
+    if (list) list.onchange = () => {const d=new FormData(list);this.listFilter={level:String(d.get('listLevel')),region:String(d.get('listRegion')),era:String(d.get('listEra'))};this.listLimit=50;this.listFiltersOpen=true;this.revealedListYears.clear();this.rerender();};
     document.querySelectorAll<HTMLElement>('[data-year-action]').forEach(el => el.onclick = () => {void this.action(el.dataset.yearAction!);});
     const search = document.querySelector<HTMLInputElement>('#year-search');
-    if (search) search.oninput = () => {this.search=search.value;this.listLimit=50;const pos=search.selectionStart;this.rerender();const next=document.querySelector<HTMLInputElement>('#year-search');next?.focus();try{next?.setSelectionRange(pos,pos);}catch{/* Search inputs vary by browser. */}};
+    if (search) search.oninput = () => {this.search=search.value;this.listLimit=50;this.revealedListYears.clear();const pos=search.selectionStart;this.rerender();const next=document.querySelector<HTMLInputElement>('#year-search');next?.focus();try{next?.setSelectionRange(pos,pos);}catch{/* Search inputs vary by browser. */}};
+    document.querySelectorAll<HTMLButtonElement>('[data-year-list-visibility]').forEach(button=>button.onclick=()=>{
+      this.hideListYears=button.dataset.yearListVisibility==='hide';this.revealedListYears.clear();saveYearListHidden(this.hideListYears);
+      this.rerenderYearList(`[data-year-list-visibility="${this.hideListYears?'hide':'show'}"]`);
+    });
+    const order=document.querySelector<HTMLSelectElement>('#year-list-order');
+    if(order)order.onchange=()=>{this.listOrder=order.value==='newest'?'newest':'oldest';this.listLimit=50;this.revealedListYears.clear();this.rerenderYearList('#year-list-order');};
+    const listItems=new Map(this.liveItems().map(item=>[item.id,item]));
+    document.querySelectorAll<HTMLButtonElement>('[data-year-list-reveal]').forEach(button=>button.onclick=event=>{
+      event.preventDefault();event.stopPropagation();if(!this.hideListYears)return;
+      const item=listItems.get(button.dataset.yearListReveal!);if(!item)return;
+      if(this.revealedListYears.has(item.id))this.revealedListYears.delete(item.id);else this.revealedListYears.add(item.id);
+      button.innerHTML=this.listDateContent(item);button.setAttribute('aria-label',this.revealedListYears.has(item.id)?`${item.event}の年号：${item.year}。タップで隠す`:`${item.event}の年号を表示`);
+    });
     document.querySelectorAll<HTMLButtonElement>('[data-year-choice]').forEach(button=>button.onclick=()=>{void this.choose(button.dataset.yearChoice!);});
     const restore = document.querySelector<HTMLInputElement>('#year-restore');
     if (restore) restore.onchange = async () => {const file=restore.files?.[0];if(!file||!this.database)return;try{if(file.size>5_000_000)throw Error('5MB以内の年号バックアップを選んでください。');await this.database.restoreBackup(await file.text());this.state=await this.database.load();this.notify('年号の履歴を統合しました。');this.rerender();}catch(error){this.notify(String(error),true);}finally{restore.value='';}};
@@ -309,6 +344,7 @@ export class YearTestUI {
         if(!this.database)throw Error('保存領域の読み込み前です。');
         const backup=await this.database.exportBackup(),link=document.createElement('a');const url=URL.createObjectURL(new Blob([backup],{type:'application/json'}));link.href=url;link.download='year-test-backup-'+new Date().toISOString().slice(0,10)+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),10000);return;
       }
+      if(key==='list-filters'){this.listFiltersOpen=!this.listFiltersOpen;this.rerenderYearList('[data-year-action=list-filters]');return;}
       if(key==='list-more'){this.listLimit+=50;this.rerender();return;}
       if(key==='history-more'){this.historyLimit+=50;this.rerender();return;}
       if(key==='stop'){this.leave();this.rerender();return;}
