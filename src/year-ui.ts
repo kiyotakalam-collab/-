@@ -3,6 +3,7 @@ import {
   EMPTY_YEARS, fetchYearCatalog, openYearDatabase, selectYearQuestions, yearProgress,
   type YearDB, type YearFilter, type YearQuestion, type YearSnapshot, type YearStudyMode,
 } from './years';
+import { canChooseYear, yearChoicePool, yearChoices, wrongYearQuestions } from './year-practice';
 import { YearChronologyUI } from './year-chronology-ui';
 
 const h = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
@@ -21,6 +22,10 @@ export class YearTestUI {
   private stage: Stage = 'setup';
   private filter = defaults();
   private limit = '20';
+  private format: 'self' | 'choice' = 'self';
+  private results = new Map<string,boolean>();
+  private choices = new Map<string,string[]>();
+  private selectedChoice: string | null = null;
   private queue: YearQuestion[] = [];
   private index = 0;
   private revealed = false;
@@ -63,7 +68,7 @@ export class YearTestUI {
       const available=new Map(this.questions(defaults()).map(question=>[question.id,question]));
       const selected=[...new Set(ids)].flatMap(id=>available.has(id)?[available.get(id)!]:[]);
       if(!selected.length){this.notify('現在、この範囲に出題可能な年号はありません。');return;}
-      this.filter=defaults();this.queue=selected;this.index=0;this.revealed=false;this.correctInSession=0;this.sessionId=crypto.randomUUID();this.stage='studying';
+      this.filter=defaults();this.format='self';this.beginSession(selected);
     }catch(error){this.notify(String(error),true);}finally{this.starting=false;this.rerender();}
   }
   navigate(tab: YearPage) {
@@ -109,7 +114,7 @@ export class YearTestUI {
   render(): string {
     const titles: Record<YearPage, [string, string]> = {
       home:['年号ホーム', '出来事と年号を、ひとつずつ確かな記憶に。'],
-      quiz:['年号の問題演習', '出来事から年号を思い出す、一問一答の演習。'],
+      quiz:['年号の問題演習', '出来事から年号を思い出す、一問一答・4択で年号を確かめる演習。'],
       list:['年号一覧', '登録した年号・出来事・出典を確認できます。'],
       history:['年号の学習履歴', '思い出した年号と、次に復習する問題を確認。'],
       review:['年号の復習管理', '復習のタイミングと、苦手な問題を確認。'],
@@ -147,11 +152,11 @@ export class YearTestUI {
     return `<label class="form-field">難易度<select name="${list?'listLevel':'level'}">${this.options(levels,String(current.level))}</select></label><label class="form-field">地域<select name="${list?'listRegion':'region'}">${this.options([['all','全地域'],...regions.map(v => [v,v] as [string,string])],current.region)}</select></label><label class="form-field">時代<select name="${list?'listEra':'era'}">${this.options([['all','全時代'],...eras.map(v => [v,v] as [string,string])],current.era)}</select></label>`;
   }
   private setup() {
-    const count = this.questions().length, actual = Math.min(count, this.limit === 'all' ? count : Number(this.limit));
-    const reason = this.liveItems().length ? this.filter.mode === 'due' ? '現在、復習期限が来ている問題はありません。' : 'この条件に合う問題がありません。出題範囲を変更してください。' : '年号が0件のため、まだ演習を開始できません。';
+    const count = this.practiceQuestions().length, actual = Math.min(count, this.limit === 'all' ? count : Number(this.limit));
+    const reason = this.format==='choice'&&this.liveItems().length ? 'この条件では4択を作れません。単年の問題と登録済みの異なる年号が4つ必要です。一問一答に切り替えるか、条件を解除してください。' : this.liveItems().length ? this.filter.mode === 'due' ? '現在、復習期限が来ている問題はありません。' : 'この条件に合う問題がありません。出題範囲を変更してください。' : '年号が0件のため、まだ演習を開始できません。';
     return `${this.liveItems().length ? '' : this.empty()}<form id="year-options" class="panel chronology-setup"><p class="chronology-direction-badge">出来事 → 年号</p>
-      <div class="chronology-form-grid"><label class="form-field">出題モード<select name="mode">${this.options([['all','全範囲'],['unseen','未学習'],['mistakes','誤答履歴あり'],['due','復習期限到来'],['weak','苦手優先']],this.filter.mode)}</select></label>${this.filters(false)}<label class="form-field">1回の出題数<select name="limit">${this.options([['10','10問'],['20','20問'],['all','全問']],this.limit)}</select></label></div>
-      <p class="small muted">難易度は選んだレベルのみを出題します。</p><div class="chronology-setup-total year-setup-bottom" aria-live="polite">対象 <strong>${count}</strong> 問 <span>今回 ${actual} 問</span></div>${count ? '' : `<p class="chronology-no-match" role="status">${reason}</p>`}<button type="submit" class="button primary chronology-start" ${!count || this.starting || !this.database ? 'disabled' : ''}>${this.starting ? '教材を確認中…' : '年号テストを開始'}</button></form>`;
+      <div class="chronology-form-grid"><label class="form-field">解答形式<select name="format">${this.options([['self','一問一答（自己採点）'],['choice','4択（自動採点）']],this.format)}</select></label><label class="form-field">出題モード<select name="mode">${this.options([['all','全範囲'],['unseen','未学習'],['mistakes','誤答履歴あり'],['due','復習期限到来'],['weak','苦手優先']],this.filter.mode)}</select></label>${this.filters(false)}<label class="form-field">1回の出題数<select name="limit">${this.options([['10','10問'],['20','20問'],['all','全問']],this.limit)}</select></label></div>
+      <p class="small muted">難易度は選んだレベルのみを出題します。${this.format==='choice'?' 4択は単年の問題が対象です。概数・期間は一問一答で学習してください。選択肢には登録済みの異なる年号が4つ必要です。':''}</p><div class="chronology-setup-total year-setup-bottom" aria-live="polite">対象 <strong>${count}</strong> 問 <span>今回 ${actual} 問</span></div>${count ? '' : `<p class="chronology-no-match" role="status">${reason}</p>`}<button type="submit" class="button primary chronology-start" ${!count || this.starting || !this.database ? 'disabled' : ''}>${this.starting ? '教材を確認中…' : '年号テストを開始'}</button></form>`;
   }
   private sources(item: YearQuestion['item']) {
     return item.sources.length ? item.sources.map(x => `<li><a href="${h(x.url)}" target="_blank" rel="noopener noreferrer">${h(x.title)}</a></li>`).join('') : '<li>出典情報なし</li>';
@@ -161,11 +166,11 @@ export class YearTestUI {
     const p = this.progress().get(q.id);
     return `<section class="chronology-session"><div class="chronology-session-top"><button class="text-button" data-year-action="stop">演習を終了</button><strong>${this.index+1}<span> / ${this.queue.length} 問</span></strong></div><div class="year-track" role="progressbar" aria-label="年号演習の進捗" aria-valuenow="${this.index}" aria-valuemin="0" aria-valuemax="${this.queue.length}"><span style="width:${percent(this.index,this.queue.length)}%"></span></div>
       <article class="panel chronology-question"><span class="chronology-direction-badge">${directions[q.direction]}</span><div class="chronology-question-meta"><span class="level-tag l${q.item.level}">Lv.${q.item.level}</span><span>${h(q.item.region)} · ${h(q.item.era)}</span></div><p class="eyebrow">QUESTION ${String(this.index+1).padStart(2,'0')}</p><h2 class="year-prompt">${h(q.prompt)}</h2>
-      ${this.revealed ? `<div class="year-answer chronology-answer"><span class="eyebrow">ANSWER</span><strong>${h(q.answer)}</strong>${q.item.explanation ? `<p>${h(q.item.explanation)}</p>` : ''}<details><summary>解説・出典を確認</summary><ul>${this.sources(q.item)}</ul><p class="small muted">固定ID：${h(q.item.id)}</p></details></div>` : `<button class="chronology-reveal" data-year-action="reveal">解答を表示 <span aria-hidden="true">↓</span></button>`}</article>
-      <p class="year-past">これまでの累積記録：正答 ${p?.correct??0} ／ 誤答 ${p?.wrong??0}</p>${this.revealed ? `<div class="chronology-grade"><button class="chronology-wrong" data-year-action="wrong" ${this.busy?'disabled':''}><strong>×</strong><span>思い出せなかった</span></button><button class="chronology-correct" data-year-action="correct" ${this.busy?'disabled':''}><strong>○</strong><span>正答した</span></button></div>` : ''}</section>`;
+      ${this.format==='choice'?this.choiceButtons(q):''}${this.revealed ? `<div class="year-answer chronology-answer">${this.format==='choice'?`<p role="status">${this.results.get(q.id)?'○ 正解':'× 不正解'} · 選んだ年号：${h(this.selectedChoice)}</p>`:''}<span class="eyebrow">ANSWER</span><strong>${h(q.answer)}</strong>${q.item.explanation ? `<p>${h(q.item.explanation)}</p>` : ''}<details><summary>解説・出典を確認</summary><ul>${this.sources(q.item)}</ul><p class="small muted">固定ID：${h(q.item.id)}</p></details></div>` : this.format==='choice'?'':`<button class="chronology-reveal" data-year-action="reveal">解答を表示 <span aria-hidden="true">↓</span></button>`}</article>
+      <p class="year-past">これまでの累積記録：正答 ${p?.correct??0} ／ 誤答 ${p?.wrong??0}</p>${this.revealed ? this.format==='choice'?'<button class="button primary" data-year-action="next">次の問題へ</button>':`<div class="chronology-grade"><button class="chronology-wrong" data-year-action="wrong" ${this.busy?'disabled':''}><strong>×</strong><span>思い出せなかった</span></button><button class="chronology-correct" data-year-action="correct" ${this.busy?'disabled':''}><strong>○</strong><span>正答した</span></button></div>` : ''}</section>`;
   }
   private finished() {
-    return `<section class="panel chronology-finished"><div class="eyebrow">SESSION COMPLETE</div><h2>年号テスト終了</h2><div class="chronology-stats">${this.stat('回答数',this.queue.length,'問')}${this.stat('正答',this.correctInSession,'問')}${this.stat('正答率',percent(this.correctInSession,this.queue.length),'%')}</div><p>今回の回答を年号専用の履歴に保存しました。</p><button class="button primary" data-year-action="stop">出題設定に戻る</button><button class="button secondary" data-year-page-link="home">年号ホームへ</button></section>`;
+    return `<section class="panel chronology-finished"><div class="eyebrow">SESSION COMPLETE</div><h2>年号テスト終了</h2><div class="chronology-stats">${this.stat('回答数',this.results.size,'問')}${this.stat('正答',this.correctInSession,'問')}${this.stat('正答率',percent(this.correctInSession,this.results.size),'%')}</div><p>今回の回答を年号専用の履歴に保存しました。</p>${this.retestSummary()}<button class="button primary" data-year-action="stop">出題設定に戻る</button><button class="button secondary" data-year-page-link="home">年号ホームへ</button></section>`;
   }
   private list() {
     const matching = this.liveItems().filter(x => (this.listFilter.level === 'all' || String(x.level) === this.listFilter.level) && (this.listFilter.region === 'all' || x.region === this.listFilter.region) && (this.listFilter.era === 'all' || x.era === this.listFilter.era) && `${x.event} ${x.year} ${x.region} ${x.era}`.toLocaleLowerCase('ja').includes(this.search.toLocaleLowerCase('ja')));
@@ -207,7 +212,7 @@ export class YearTestUI {
       form.onchange = event => {
         const focused = event.target as HTMLInputElement | HTMLSelectElement;
         const name = focused.name, value = focused.value, d = new FormData(form), level=String(d.get('level'));
-        this.filter={direction:'event-year',mode:String(d.get('mode')) as YearStudyMode,level:level==='all'?'all':Number(level) as YearFilter['level'],era:String(d.get('era')),region:String(d.get('region'))};this.limit=String(d.get('limit'));this.rerender();
+        this.filter={direction:'event-year',mode:String(d.get('mode')) as YearStudyMode,level:level==='all'?'all':Number(level) as YearFilter['level'],era:String(d.get('era')),region:String(d.get('region'))};this.limit=String(d.get('limit'));this.format=d.get('format')==='choice'?'choice':'self';this.rerender();
         [...document.querySelectorAll<HTMLInputElement|HTMLSelectElement>('#year-options input, #year-options select')].find(x => x.name===name&&x.value===value)?.focus({preventScroll:true});
       };
       form.onsubmit = event => {event.preventDefault();void this.start();};
@@ -217,6 +222,7 @@ export class YearTestUI {
     document.querySelectorAll<HTMLElement>('[data-year-action]').forEach(el => el.onclick = () => {void this.action(el.dataset.yearAction!);});
     const search = document.querySelector<HTMLInputElement>('#year-search');
     if (search) search.oninput = () => {this.search=search.value;this.listLimit=50;const pos=search.selectionStart;this.rerender();const next=document.querySelector<HTMLInputElement>('#year-search');next?.focus();try{next?.setSelectionRange(pos,pos);}catch{/* Search inputs vary by browser. */}};
+    document.querySelectorAll<HTMLButtonElement>('[data-year-choice]').forEach(button=>button.onclick=()=>{void this.choose(button.dataset.yearChoice!);});
     const restore = document.querySelector<HTMLInputElement>('#year-restore');
     if (restore) restore.onchange = async () => {const file=restore.files?.[0];if(!file||!this.database)return;try{if(file.size>5_000_000)throw Error('5MB以内の年号バックアップを選んでください。');await this.database.restoreBackup(await file.text());this.state=await this.database.load();this.notify('年号の履歴を統合しました。');this.rerender();}catch(error){this.notify(String(error),true);}finally{restore.value='';}};
   }
@@ -227,11 +233,74 @@ export class YearTestUI {
     try {
       if(this.syncPromise)await this.syncPromise;
       if(generation!==this.generation)return;
-      const list=this.questions();
+      const list=this.practiceQuestions();
       if(!list.length){this.notify('年号が未登録か、条件に合う問題がありません。');return;}
       if(this.filter.mode!=='weak')for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]];}
-      this.queue=list.slice(0,this.limit==='all'?undefined:Number(this.limit));this.index=0;this.revealed=false;this.correctInSession=0;this.sessionId=crypto.randomUUID();this.stage='studying';
+      this.beginSession(list.slice(0,this.limit==='all'?undefined:Number(this.limit)));
     } finally {this.starting=false;this.rerender();}
+  }
+  private practiceQuestions() {
+    const questions=this.questions();
+    if(this.format==='self')return questions;
+    const pool=yearChoicePool(this.state.catalog);
+    return questions.filter(q=>canChooseYear(q,pool));
+  }
+  private beginSession(queue:YearQuestion[]) {
+    const pool=yearChoicePool(this.state.catalog);
+    this.queue=queue;this.results=new Map();this.choices=new Map(queue.map(q=>[q.id,this.format==='choice'?yearChoices(q,pool):[]]));
+    this.index=0;this.revealed=false;this.selectedChoice=null;this.correctInSession=0;this.sessionId=crypto.randomUUID();this.stage='studying';
+  }
+  private choiceButtons(q:YearQuestion) {
+    return `<div class="year-choices" role="group" aria-label="年号の4択">${(this.choices.get(q.id)??[]).map((answer,i)=>`<button class="year-choice" data-year-choice="${h(answer)}" ${this.revealed||this.busy?'disabled':''} ${this.selectedChoice===answer?'aria-pressed="true"':''}><span>${i+1}</span><strong>${h(answer)}</strong>${this.revealed?`<small>${answer===q.answer?'○ 正解':answer===this.selectedChoice?'× 選択した年号':''}</small>`:''}</button>`).join('')}</div>`;
+  }
+  private retestSummary() {
+    const wrong=wrongYearQuestions(this.queue,this.results);
+    return wrong.length?`<section class="year-retest"><h3>今回間違えた問題 ${wrong.length}問</h3><ul>${wrong.map(q=>`<li>${h(q.item.event)}</li>`).join('')}</ul><button class="button primary" data-year-action="retest" ${this.starting?'disabled':''}>誤答のみ再テスト（${wrong.length}問）</button></section>`:'<p>今回の誤答はありません。</p>';
+  }
+  private async retest() {
+    if(this.starting||this.busy||!this.database)return;
+    const ids=wrongYearQuestions(this.queue,this.results).map(q=>q.id),generation=this.generation;
+    this.starting=true;this.rerender();
+    try{
+      if(this.syncPromise)await this.syncPromise;
+      const latest=await this.database.load();if(generation!==this.generation)return;this.state=latest;
+      const available=new Map(this.practiceQuestionsForRetest().map(q=>[q.id,q]));
+      const queue=ids.flatMap(id=>available.has(id)?[available.get(id)!]:[]);
+      if(!queue.length){this.notify('再テストできる問題がありません。教材の出題停止状態を確認してください。');return;}
+      for(let i=queue.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[queue[i],queue[j]]=[queue[j],queue[i]];}
+      this.beginSession(queue);
+    }catch(error){this.notify(String(error),true);}finally{this.starting=false;this.rerender();}
+  }
+  private practiceQuestionsForRetest() {
+    // Original unseen/due filters must not hide questions just answered in this session.
+    const all=this.questions(defaults()),pool=yearChoicePool(this.state.catalog);
+    return this.format==='self'?all:all.filter(q=>canChooseYear(q,pool));
+  }
+  private async choose(answer:string) {
+    const q=this.queue[this.index];
+    if(this.format!=='choice'||this.stage!=='studying'||this.revealed||!q||!(this.choices.get(q.id)??[]).includes(answer))return;
+    await this.grade(answer===q.answer,answer);
+  }
+  private advance() {
+    this.index++;this.revealed=false;this.selectedChoice=null;
+    this.stage=this.index>=this.queue.length?'finished':'studying';
+    if(this.stage==='finished'&&this.syncPending)void this.sync();
+  }
+  private async grade(correct:boolean,choice:string|null=null) {
+    if(this.busy||!this.database||this.stage!=='studying')return;
+    const q=this.queue[this.index],generation=this.generation;
+    if(!q||this.results.has(q.id))return;
+    this.busy=true;this.rerender();
+    try{
+      const event=await this.database.addReview(q.id,correct,this.sessionId);
+      // The committed event is recorded locally before any optional UI callback.
+      this.state={...this.state,events:[...this.state.events,event]};
+      if(generation!==this.generation)return;
+      this.results.set(q.id,correct);if(correct)this.correctInSession++;
+      if(choice!==null){this.selectedChoice=choice;this.revealed=true;}else this.advance();
+      if(!correct)this.onWrong('years',event.id);
+    }catch(error){this.notify(error instanceof Error?error.message:String(error),true);}
+    finally{this.busy=false;this.rerender();}
   }
   private async action(key: string) {
     try {
@@ -243,14 +312,10 @@ export class YearTestUI {
       if(key==='list-more'){this.listLimit+=50;this.rerender();return;}
       if(key==='history-more'){this.historyLimit+=50;this.rerender();return;}
       if(key==='stop'){this.leave();this.rerender();return;}
-      if(key==='reveal'&&this.stage==='studying'){this.revealed=true;this.rerender();return;}
-      if((key==='correct'||key==='wrong')&&this.stage==='studying'&&this.revealed&&!this.busy){
-        if(!this.database)throw Error('保存領域が利用できません。');
-        const generation=this.generation, id=this.queue[this.index].id;
-        this.busy=true;document.querySelectorAll<HTMLButtonElement>('.chronology-grade button').forEach(x=>x.disabled=true);const correct=key==='correct';const event=await this.database.addReview(id,correct,this.sessionId);this.state=await this.database.load();if(!correct)this.onWrong('years',event.id);
-        if(generation!==this.generation){this.busy=false;this.rerender();return;}
-        if(correct)this.correctInSession++;this.index++;this.revealed=false;this.stage=this.index>=this.queue.length?'finished':'studying';this.busy=false;this.rerender();if(this.stage==='finished'&&this.syncPending)void this.sync();
-      }
+      if(key==='reveal'&&this.format==='self'&&this.stage==='studying'){this.revealed=true;this.rerender();return;}
+      if(key==='retest'&&this.stage==='finished'){await this.retest();return;}
+      if(key==='next'&&this.format==='choice'&&this.stage==='studying'&&this.revealed&&!this.busy){this.advance();this.rerender();return;}
+      if((key==='correct'||key==='wrong')&&this.format==='self'&&this.stage==='studying'&&this.revealed)await this.grade(key==='correct');
     } catch(error) {this.busy=false;this.notify(error instanceof Error?error.message:String(error),true);this.rerender();}
   }
 }
