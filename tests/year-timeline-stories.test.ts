@@ -34,6 +34,6 @@ describe('curated history flows use existing year IDs without changing the catal
     expect(resolveYearStories({...catalog,items:[]}).every(story=>story.stops.length===0)).toBe(true);
   });
   it('does not mutate textbook entries when selecting or browsing flows',()=>{
-    const before=JSON.stringify(catalog);resolveYearStories(catalog);resolveYearStories(catalog);expect(JSON.stringify(catalog)).toBe(before);expect(catalog.items).toHaveLength(460);
+    const count=catalog.items.length;const before=JSON.stringify(catalog);resolveYearStories(catalog);resolveYearStories(catalog);expect(JSON.stringify(catalog)).toBe(before);expect(catalog.items).toHaveLength(count);
   });
 });

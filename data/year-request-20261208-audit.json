@@ -1,0 +1,6423 @@
+{
+  "schemaVersion": 1,
+  "requestDate": "2026-12-08",
+  "baselineVersion": 3,
+  "baselineCount": 460,
+  "baselineItemsSha256": "f0ecb16d1becfa9cd29b010175949c6020dff7d113a891db129fa041dbf62bbc",
+  "inputCandidates": 708,
+  "addedCount": 426,
+  "existingMatches": 281,
+  "inputDuplicates": 1,
+  "newTotal": 886,
+  "decisions": [
+    {
+      "line": 3,
+      "inputYear": "紀元前722",
+      "inputEvent": "アッシリアがイスラエル王国征服",
+      "status": "added",
+      "targetId": "yr-u20261208-0003",
+      "registeredYear": "紀元前722",
+      "registeredEvent": "アッシリアがイスラエル王国征服"
+    },
+    {
+      "line": 4,
+      "inputYear": "紀元前586",
+      "inputEvent": "バビロン捕囚開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0004",
+      "registeredYear": "紀元前586",
+      "registeredEvent": "第2回バビロン捕囚（ユダ王国滅亡）",
+      "note": "前597年の第1回と区別し、提供表の前586年を第2回捕囚として登録。"
+    },
+    {
+      "line": 5,
+      "inputYear": "紀元前538",
+      "inputEvent": "バビロン捕囚終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0005",
+      "registeredYear": "紀元前538",
+      "registeredEvent": "バビロン捕囚の終了（解放）"
+    },
+    {
+      "line": 6,
+      "inputYear": "紀元前550",
+      "inputEvent": "アケメネス朝開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0006",
+      "registeredYear": "紀元前550",
+      "registeredEvent": "アケメネス朝の成立"
+    },
+    {
+      "line": 7,
+      "inputYear": "紀元前330",
+      "inputEvent": "アケメネス朝終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0007",
+      "registeredYear": "紀元前330",
+      "registeredEvent": "アケメネス朝の滅亡"
+    },
+    {
+      "line": 8,
+      "inputYear": "紀元前248",
+      "inputEvent": "パルティア成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0008",
+      "registeredYear": "紀元前248",
+      "registeredEvent": "パルティア成立"
+    },
+    {
+      "line": 9,
+      "inputYear": "224",
+      "inputEvent": "ササン朝成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0009",
+      "registeredYear": "224",
+      "registeredEvent": "ササン朝成立"
+    },
+    {
+      "line": 10,
+      "inputYear": "642",
+      "inputEvent": "ニハーヴァンドの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0010",
+      "registeredYear": "642",
+      "registeredEvent": "ニハーヴァンドの戦い"
+    },
+    {
+      "line": 12,
+      "inputYear": "紀元前621",
+      "inputEvent": "ドラコンの立法",
+      "status": "added",
+      "targetId": "yr-u20261208-0012",
+      "registeredYear": "紀元前621",
+      "registeredEvent": "ドラコンの立法"
+    },
+    {
+      "line": 13,
+      "inputYear": "紀元前594",
+      "inputEvent": "ソロンの改革",
+      "status": "added",
+      "targetId": "yr-u20261208-0013",
+      "registeredYear": "紀元前594",
+      "registeredEvent": "ソロンの改革"
+    },
+    {
+      "line": 14,
+      "inputYear": "紀元前561",
+      "inputEvent": "ペイシストラトスの僭主政治",
+      "status": "added",
+      "targetId": "yr-u20261208-0014",
+      "registeredYear": "紀元前561",
+      "registeredEvent": "ペイシストラトスの僭主政治"
+    },
+    {
+      "line": 15,
+      "inputYear": "紀元前508",
+      "inputEvent": "クレイステネスの改革",
+      "status": "added",
+      "targetId": "yr-u20261208-0015",
+      "registeredYear": "紀元前508",
+      "registeredEvent": "クレイステネスの改革"
+    },
+    {
+      "line": 16,
+      "inputYear": "紀元前490",
+      "inputEvent": "マラトンの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0016",
+      "registeredYear": "紀元前490",
+      "registeredEvent": "マラトンの戦い"
+    },
+    {
+      "line": 17,
+      "inputYear": "紀元前480",
+      "inputEvent": "サラミスの海戦",
+      "status": "added",
+      "targetId": "yr-u20261208-0017",
+      "registeredYear": "紀元前480",
+      "registeredEvent": "サラミスの海戦"
+    },
+    {
+      "line": 18,
+      "inputYear": "紀元前449",
+      "inputEvent": "カリアスの和約",
+      "status": "added",
+      "targetId": "yr-u20261208-0018",
+      "registeredYear": "紀元前449",
+      "registeredEvent": "カリアスの和約"
+    },
+    {
+      "line": 19,
+      "inputYear": "紀元前443",
+      "inputEvent": "ペリクレス時代開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0019",
+      "registeredYear": "紀元前443",
+      "registeredEvent": "ペリクレス時代開始"
+    },
+    {
+      "line": 20,
+      "inputYear": "紀元前429",
+      "inputEvent": "ペリクレス時代終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0020",
+      "registeredYear": "紀元前429",
+      "registeredEvent": "ペリクレス時代終了"
+    },
+    {
+      "line": 21,
+      "inputYear": "紀元前478",
+      "inputEvent": "デロス同盟の結成",
+      "status": "added",
+      "targetId": "yr-u20261208-0021",
+      "registeredYear": "紀元前478",
+      "registeredEvent": "デロス同盟の結成"
+    },
+    {
+      "line": 22,
+      "inputYear": "紀元前431",
+      "inputEvent": "ペロポネソス戦争開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0022",
+      "registeredYear": "紀元前431",
+      "registeredEvent": "ペロポネソス戦争開始"
+    },
+    {
+      "line": 23,
+      "inputYear": "紀元前404",
+      "inputEvent": "ペロポネソス戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0023",
+      "registeredYear": "紀元前404",
+      "registeredEvent": "ペロポネソス戦争終了"
+    },
+    {
+      "line": 24,
+      "inputYear": "紀元前371",
+      "inputEvent": "レウクトラの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0024",
+      "registeredYear": "紀元前371",
+      "registeredEvent": "レウクトラの戦い"
+    },
+    {
+      "line": 25,
+      "inputYear": "紀元前338",
+      "inputEvent": "カイロネイアの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0025",
+      "registeredYear": "紀元前338",
+      "registeredEvent": "カイロネイアの戦い"
+    },
+    {
+      "line": 26,
+      "inputYear": "紀元前334",
+      "inputEvent": "アレクサンドロス大王の東征開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0026",
+      "registeredYear": "紀元前334",
+      "registeredEvent": "アレクサンドロス大王の東征開始"
+    },
+    {
+      "line": 27,
+      "inputYear": "紀元前333",
+      "inputEvent": "イッソスの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0027",
+      "registeredYear": "紀元前333",
+      "registeredEvent": "イッソスの戦い"
+    },
+    {
+      "line": 28,
+      "inputYear": "紀元前331",
+      "inputEvent": "アルベラの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0028",
+      "registeredYear": "紀元前331",
+      "registeredEvent": "アルベラの戦い"
+    },
+    {
+      "line": 29,
+      "inputYear": "紀元前330",
+      "inputEvent": "ペルセポリス炎上",
+      "status": "added",
+      "targetId": "yr-u20261208-0029",
+      "registeredYear": "紀元前330",
+      "registeredEvent": "ペルセポリス炎上"
+    },
+    {
+      "line": 30,
+      "inputYear": "紀元前301",
+      "inputEvent": "イプソスの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0030",
+      "registeredYear": "紀元前301",
+      "registeredEvent": "イプソスの戦い"
+    },
+    {
+      "line": 31,
+      "inputYear": "紀元前509",
+      "inputEvent": "ローマで共和政開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0031",
+      "registeredYear": "紀元前509",
+      "registeredEvent": "ローマで共和政開始"
+    },
+    {
+      "line": 32,
+      "inputYear": "紀元前494",
+      "inputEvent": "護民官設置",
+      "status": "added",
+      "targetId": "yr-u20261208-0032",
+      "registeredYear": "紀元前494",
+      "registeredEvent": "護民官設置"
+    },
+    {
+      "line": 33,
+      "inputYear": "紀元前450",
+      "inputEvent": "十二表法",
+      "status": "added",
+      "targetId": "yr-u20261208-0033",
+      "registeredYear": "紀元前450",
+      "registeredEvent": "十二表法の制定完了",
+      "note": "制定作業は前451〜前450年。提供表の前450年は制定完了として扱う。"
+    },
+    {
+      "line": 34,
+      "inputYear": "紀元前367",
+      "inputEvent": "リキニウス・セクスティウス法",
+      "status": "added",
+      "targetId": "yr-u20261208-0034",
+      "registeredYear": "紀元前367",
+      "registeredEvent": "リキニウス・セクスティウス法"
+    },
+    {
+      "line": 35,
+      "inputYear": "紀元前287",
+      "inputEvent": "ホルテンシウス法",
+      "status": "added",
+      "targetId": "yr-u20261208-0035",
+      "registeredYear": "紀元前287",
+      "registeredEvent": "ホルテンシウス法"
+    },
+    {
+      "line": 36,
+      "inputYear": "紀元前272",
+      "inputEvent": "タレントゥム攻略",
+      "status": "added",
+      "targetId": "yr-u20261208-0036",
+      "registeredYear": "紀元前272",
+      "registeredEvent": "タレントゥム攻略"
+    },
+    {
+      "line": 37,
+      "inputYear": "紀元前264",
+      "inputEvent": "ポエニ戦争開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0037",
+      "registeredYear": "紀元前264",
+      "registeredEvent": "第1次ポエニ戦争の開始"
+    },
+    {
+      "line": 38,
+      "inputYear": "紀元前146",
+      "inputEvent": "ポエニ戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0038",
+      "registeredYear": "紀元前146",
+      "registeredEvent": "第3次ポエニ戦争の終結",
+      "note": "3次に分かれるポエニ戦争全体の終期。連続して戦争が続いたという意味ではない。"
+    },
+    {
+      "line": 39,
+      "inputYear": "紀元前216",
+      "inputEvent": "カンネーの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0039",
+      "registeredYear": "紀元前216",
+      "registeredEvent": "カンネーの戦い"
+    },
+    {
+      "line": 40,
+      "inputYear": "紀元前202",
+      "inputEvent": "ザマの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0040",
+      "registeredYear": "紀元前202",
+      "registeredEvent": "ザマの戦い"
+    },
+    {
+      "line": 41,
+      "inputYear": "紀元前133",
+      "inputEvent": "グラックス兄弟の改革開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0041",
+      "registeredYear": "紀元前133",
+      "registeredEvent": "グラックス兄弟の改革開始"
+    },
+    {
+      "line": 42,
+      "inputYear": "紀元前60",
+      "inputEvent": "第1回三頭政治",
+      "status": "added",
+      "targetId": "yr-u20261208-0042",
+      "registeredYear": "紀元前60",
+      "registeredEvent": "第1回三頭政治"
+    },
+    {
+      "line": 43,
+      "inputYear": "紀元前31",
+      "inputEvent": "アクティウムの海戦",
+      "status": "added",
+      "targetId": "yr-u20261208-0043",
+      "registeredYear": "紀元前31",
+      "registeredEvent": "アクティウムの海戦"
+    },
+    {
+      "line": 44,
+      "inputYear": "紀元前27",
+      "inputEvent": "ローマ帝国開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0044",
+      "registeredYear": "紀元前27",
+      "registeredEvent": "ローマ帝政の開始"
+    },
+    {
+      "line": 45,
+      "inputYear": "395",
+      "inputEvent": "ローマ帝国分裂",
+      "status": "added",
+      "targetId": "yr-u20261208-0045",
+      "registeredYear": "395",
+      "registeredEvent": "ローマ帝国分裂"
+    },
+    {
+      "line": 46,
+      "inputYear": "96",
+      "inputEvent": "五賢帝時代開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0046",
+      "registeredYear": "96",
+      "registeredEvent": "五賢帝時代開始"
+    },
+    {
+      "line": 47,
+      "inputYear": "180",
+      "inputEvent": "五賢帝時代終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0047",
+      "registeredYear": "180",
+      "registeredEvent": "五賢帝時代終了"
+    },
+    {
+      "line": 48,
+      "inputYear": "212",
+      "inputEvent": "アントニヌス勅令",
+      "status": "added",
+      "targetId": "yr-u20261208-0048",
+      "registeredYear": "212",
+      "registeredEvent": "アントニヌス勅令"
+    },
+    {
+      "line": 49,
+      "inputYear": "235",
+      "inputEvent": "軍人皇帝時代開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0049",
+      "registeredYear": "235",
+      "registeredEvent": "軍人皇帝時代開始"
+    },
+    {
+      "line": 50,
+      "inputYear": "284",
+      "inputEvent": "軍人皇帝時代終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0050",
+      "registeredYear": "284",
+      "registeredEvent": "軍人皇帝時代終了"
+    },
+    {
+      "line": 51,
+      "inputYear": "313",
+      "inputEvent": "ミラノ勅令",
+      "status": "added",
+      "targetId": "yr-u20261208-0051",
+      "registeredYear": "313",
+      "registeredEvent": "ミラノ勅令"
+    },
+    {
+      "line": 52,
+      "inputYear": "325",
+      "inputEvent": "ニケーア公会議",
+      "status": "added",
+      "targetId": "yr-u20261208-0052",
+      "registeredYear": "325",
+      "registeredEvent": "ニケーア公会議"
+    },
+    {
+      "line": 53,
+      "inputYear": "330",
+      "inputEvent": "ビザンティウム遷都",
+      "status": "added",
+      "targetId": "yr-u20261208-0053",
+      "registeredYear": "330",
+      "registeredEvent": "ビザンティウム遷都"
+    },
+    {
+      "line": 54,
+      "inputYear": "476",
+      "inputEvent": "西ローマ帝国滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0054",
+      "registeredYear": "476",
+      "registeredEvent": "西ローマ帝国滅亡"
+    },
+    {
+      "line": 55,
+      "inputYear": "64",
+      "inputEvent": "ネロの迫害",
+      "status": "added",
+      "targetId": "yr-u20261208-0055",
+      "registeredYear": "64",
+      "registeredEvent": "ネロによるキリスト教徒迫害"
+    },
+    {
+      "line": 56,
+      "inputYear": "392",
+      "inputEvent": "キリスト教の国教化",
+      "status": "added",
+      "targetId": "yr-u20261208-0056",
+      "registeredYear": "392",
+      "registeredEvent": "キリスト教の国教化（異教祭儀の禁止）",
+      "note": "提供表の392年は異教祭儀の禁止を区切りとする。380年の国教化の勅令と区別する。"
+    },
+    {
+      "line": 57,
+      "inputYear": "431",
+      "inputEvent": "エフェソス公会議",
+      "status": "added",
+      "targetId": "yr-u20261208-0057",
+      "registeredYear": "431",
+      "registeredEvent": "エフェソス公会議"
+    },
+    {
+      "line": 58,
+      "inputYear": "451",
+      "inputEvent": "カルケドン公会議",
+      "status": "added",
+      "targetId": "yr-u20261208-0058",
+      "registeredYear": "451",
+      "registeredEvent": "カルケドン公会議"
+    },
+    {
+      "line": 60,
+      "inputYear": "紀元前770",
+      "inputEvent": "周の東遷",
+      "status": "added",
+      "targetId": "yr-u20261208-0060",
+      "registeredYear": "紀元前770",
+      "registeredEvent": "周の東遷"
+    },
+    {
+      "line": 61,
+      "inputYear": "紀元前403",
+      "inputEvent": "春秋から戦国への移行",
+      "status": "added",
+      "targetId": "yr-u20261208-0061",
+      "registeredYear": "紀元前403",
+      "registeredEvent": "春秋から戦国への移行"
+    },
+    {
+      "line": 62,
+      "inputYear": "紀元前221",
+      "inputEvent": "秦の統一",
+      "status": "added",
+      "targetId": "yr-u20261208-0062",
+      "registeredYear": "紀元前221",
+      "registeredEvent": "秦の統一"
+    },
+    {
+      "line": 63,
+      "inputYear": "紀元前209",
+      "inputEvent": "陳勝呉広の乱",
+      "status": "added",
+      "targetId": "yr-u20261208-0063",
+      "registeredYear": "紀元前209",
+      "registeredEvent": "陳勝呉広の乱"
+    },
+    {
+      "line": 64,
+      "inputYear": "紀元前209",
+      "inputEvent": "冒頓単于即位",
+      "status": "added",
+      "targetId": "yr-u20261208-0064",
+      "registeredYear": "紀元前209",
+      "registeredEvent": "冒頓単于即位"
+    },
+    {
+      "line": 65,
+      "inputYear": "紀元前202",
+      "inputEvent": "垓下の戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0065",
+      "registeredYear": "紀元前202",
+      "registeredEvent": "垓下の戦い"
+    },
+    {
+      "line": 66,
+      "inputYear": "紀元前202",
+      "inputEvent": "前漢開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0066",
+      "registeredYear": "紀元前202",
+      "registeredEvent": "前漢の成立"
+    },
+    {
+      "line": 67,
+      "inputYear": "8",
+      "inputEvent": "前漢滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0067",
+      "registeredYear": "8",
+      "registeredEvent": "前漢滅亡",
+      "note": "提供表の8年を保持。確認資料も前漢滅亡を8年としている。"
+    },
+    {
+      "line": 68,
+      "inputYear": "紀元前154",
+      "inputEvent": "呉楚七国の乱",
+      "status": "added",
+      "targetId": "yr-u20261208-0068",
+      "registeredYear": "紀元前154",
+      "registeredEvent": "呉楚七国の乱"
+    },
+    {
+      "line": 69,
+      "inputYear": "紀元前141",
+      "inputEvent": "武帝即位",
+      "status": "added",
+      "targetId": "yr-u20261208-0069",
+      "registeredYear": "紀元前141",
+      "registeredEvent": "前漢の武帝即位"
+    },
+    {
+      "line": 70,
+      "inputYear": "18",
+      "inputEvent": "赤眉の乱",
+      "status": "added",
+      "targetId": "yr-u20261208-0070",
+      "registeredYear": "18",
+      "registeredEvent": "赤眉の乱"
+    },
+    {
+      "line": 71,
+      "inputYear": "25",
+      "inputEvent": "後漢開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0071",
+      "registeredYear": "25",
+      "registeredEvent": "後漢開始"
+    },
+    {
+      "line": 72,
+      "inputYear": "220",
+      "inputEvent": "後漢滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0072",
+      "registeredYear": "220",
+      "registeredEvent": "後漢滅亡"
+    },
+    {
+      "line": 73,
+      "inputYear": "166",
+      "inputEvent": "大秦王安敦の使者が日南に",
+      "status": "added",
+      "targetId": "yr-u20261208-0073",
+      "registeredYear": "166",
+      "registeredEvent": "「大秦王安敦」の使者の日南到来"
+    },
+    {
+      "line": 74,
+      "inputYear": "166",
+      "inputEvent": "党錮の禁",
+      "status": "added",
+      "targetId": "yr-u20261208-0074",
+      "registeredYear": "166",
+      "registeredEvent": "第1次党錮の禁"
+    },
+    {
+      "line": 75,
+      "inputYear": "184",
+      "inputEvent": "黄巾の乱",
+      "status": "added",
+      "targetId": "yr-u20261208-0075",
+      "registeredYear": "184",
+      "registeredEvent": "黄巾の乱"
+    },
+    {
+      "line": 76,
+      "inputYear": "265",
+      "inputEvent": "西晋建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0076",
+      "registeredYear": "265",
+      "registeredEvent": "西晋建国"
+    },
+    {
+      "line": 77,
+      "inputYear": "280",
+      "inputEvent": "呉の滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0077",
+      "registeredYear": "280",
+      "registeredEvent": "呉の滅亡"
+    },
+    {
+      "line": 78,
+      "inputYear": "317",
+      "inputEvent": "東晋建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0078",
+      "registeredYear": "317",
+      "registeredEvent": "東晋建国"
+    },
+    {
+      "line": 79,
+      "inputYear": "420",
+      "inputEvent": "東晋滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0079",
+      "registeredYear": "420",
+      "registeredEvent": "東晋滅亡"
+    },
+    {
+      "line": 80,
+      "inputYear": "383",
+      "inputEvent": "淝水の戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0080",
+      "registeredYear": "383",
+      "registeredEvent": "淝水の戦い"
+    },
+    {
+      "line": 81,
+      "inputYear": "304",
+      "inputEvent": "五胡十六国時代開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0081",
+      "registeredYear": "304",
+      "registeredEvent": "五胡十六国時代開始"
+    },
+    {
+      "line": 82,
+      "inputYear": "439",
+      "inputEvent": "五胡十六国時代終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0082",
+      "registeredYear": "439",
+      "registeredEvent": "五胡十六国時代終了"
+    },
+    {
+      "line": 83,
+      "inputYear": "494",
+      "inputEvent": "北魏の洛陽遷都",
+      "status": "added",
+      "targetId": "yr-u20261208-0083",
+      "registeredYear": "494",
+      "registeredEvent": "北魏の洛陽遷都"
+    },
+    {
+      "line": 84,
+      "inputYear": "485",
+      "inputEvent": "北魏で均田制開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0084",
+      "registeredYear": "485",
+      "registeredEvent": "北魏で均田制開始"
+    },
+    {
+      "line": 85,
+      "inputYear": "581",
+      "inputEvent": "隋の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0085",
+      "registeredYear": "581",
+      "registeredEvent": "隋の建国"
+    },
+    {
+      "line": 86,
+      "inputYear": "589",
+      "inputEvent": "隋が陳を攻略",
+      "status": "added",
+      "targetId": "yr-u20261208-0086",
+      "registeredYear": "589",
+      "registeredEvent": "隋が陳を攻略"
+    },
+    {
+      "line": 87,
+      "inputYear": "618",
+      "inputEvent": "唐の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0087",
+      "registeredYear": "618",
+      "registeredEvent": "唐の建国"
+    },
+    {
+      "line": 88,
+      "inputYear": "907",
+      "inputEvent": "唐の滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0088",
+      "registeredYear": "907",
+      "registeredEvent": "唐の滅亡"
+    },
+    {
+      "line": 89,
+      "inputYear": "660",
+      "inputEvent": "百済の滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0089",
+      "registeredYear": "660",
+      "registeredEvent": "百済の滅亡"
+    },
+    {
+      "line": 90,
+      "inputYear": "663",
+      "inputEvent": "白村江の戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0090",
+      "registeredYear": "663",
+      "registeredEvent": "白村江の戦い"
+    },
+    {
+      "line": 91,
+      "inputYear": "668",
+      "inputEvent": "高句麗滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0091",
+      "registeredYear": "668",
+      "registeredEvent": "高句麗滅亡"
+    },
+    {
+      "line": 92,
+      "inputYear": "690",
+      "inputEvent": "則天武后が周を建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0092",
+      "registeredYear": "690",
+      "registeredEvent": "則天武后が周を建国"
+    },
+    {
+      "line": 93,
+      "inputYear": "751",
+      "inputEvent": "タラス河畔の戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0093",
+      "registeredYear": "751",
+      "registeredEvent": "タラス河畔の戦い"
+    },
+    {
+      "line": 94,
+      "inputYear": "755",
+      "inputEvent": "安史の乱開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0094",
+      "registeredYear": "755",
+      "registeredEvent": "安史の乱開始"
+    },
+    {
+      "line": 95,
+      "inputYear": "780",
+      "inputEvent": "両税法の開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0095",
+      "registeredYear": "780",
+      "registeredEvent": "両税法の開始"
+    },
+    {
+      "line": 96,
+      "inputYear": "875",
+      "inputEvent": "黄巣の乱開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0096",
+      "registeredYear": "875",
+      "registeredEvent": "黄巣の乱開始"
+    },
+    {
+      "line": 97,
+      "inputYear": "960",
+      "inputEvent": "北宋建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0097",
+      "registeredYear": "960",
+      "registeredEvent": "北宋建国"
+    },
+    {
+      "line": 98,
+      "inputYear": "1127",
+      "inputEvent": "北宋滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0098",
+      "registeredYear": "1127",
+      "registeredEvent": "北宋滅亡"
+    },
+    {
+      "line": 99,
+      "inputYear": "916",
+      "inputEvent": "遼の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0099",
+      "registeredYear": "916",
+      "registeredEvent": "遼の建国"
+    },
+    {
+      "line": 100,
+      "inputYear": "926",
+      "inputEvent": "遼が渤海征服",
+      "status": "added",
+      "targetId": "yr-u20261208-0100",
+      "registeredYear": "926",
+      "registeredEvent": "遼が渤海征服"
+    },
+    {
+      "line": 101,
+      "inputYear": "936",
+      "inputEvent": "遼が燕雲十六州獲得",
+      "status": "added",
+      "targetId": "yr-u20261208-0101",
+      "registeredYear": "936",
+      "registeredEvent": "遼が燕雲十六州獲得"
+    },
+    {
+      "line": 102,
+      "inputYear": "1004",
+      "inputEvent": "澶淵の盟",
+      "status": "added",
+      "targetId": "yr-u20261208-0102",
+      "registeredYear": "1004",
+      "registeredEvent": "澶淵の盟"
+    },
+    {
+      "line": 103,
+      "inputYear": "1038",
+      "inputEvent": "西夏の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0103",
+      "registeredYear": "1038",
+      "registeredEvent": "西夏の建国"
+    },
+    {
+      "line": 104,
+      "inputYear": "1044",
+      "inputEvent": "慶暦の和約",
+      "status": "added",
+      "targetId": "yr-u20261208-0104",
+      "registeredYear": "1044",
+      "registeredEvent": "慶暦の和約"
+    },
+    {
+      "line": 105,
+      "inputYear": "1115",
+      "inputEvent": "金建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0105",
+      "registeredYear": "1115",
+      "registeredEvent": "金建国"
+    },
+    {
+      "line": 106,
+      "inputYear": "1234",
+      "inputEvent": "金滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0106",
+      "registeredYear": "1234",
+      "registeredEvent": "金滅亡"
+    },
+    {
+      "line": 107,
+      "inputYear": "1126",
+      "inputEvent": "靖康の変",
+      "status": "added",
+      "targetId": "yr-u20261208-0107",
+      "registeredYear": "1126",
+      "registeredEvent": "靖康の変の開始",
+      "note": "1126〜1127年の事件。北宋滅亡の1127年とは区別する。"
+    },
+    {
+      "line": 108,
+      "inputYear": "1225",
+      "inputEvent": "陳朝大越の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0108",
+      "registeredYear": "1225",
+      "registeredEvent": "陳朝大越の建国"
+    },
+    {
+      "line": 109,
+      "inputYear": "1257",
+      "inputEvent": "スコータイ朝の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0109",
+      "registeredYear": "1257",
+      "registeredEvent": "スコータイ朝の建国",
+      "note": "建国年には異説がある。確認資料にも1257年説が明示されているため、提供表の年を保持。"
+    },
+    {
+      "line": 110,
+      "inputYear": "1044",
+      "inputEvent": "パガン朝の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0110",
+      "registeredYear": "1044",
+      "registeredEvent": "パガン朝の建国",
+      "note": "アノーヤター王による統一王朝の成立を起点とする。"
+    },
+    {
+      "line": 111,
+      "inputYear": "紀元前108",
+      "inputEvent": "武帝が楽浪郡を設置",
+      "status": "added",
+      "targetId": "yr-u20261208-0111",
+      "registeredYear": "紀元前108",
+      "registeredEvent": "武帝が楽浪郡を設置"
+    },
+    {
+      "line": 112,
+      "inputYear": "313",
+      "inputEvent": "高句麗が楽浪郡征服",
+      "status": "added",
+      "targetId": "yr-u20261208-0112",
+      "registeredYear": "313",
+      "registeredEvent": "高句麗が楽浪郡征服"
+    },
+    {
+      "line": 113,
+      "inputYear": "676",
+      "inputEvent": "新羅が唐を駆逐",
+      "status": "added",
+      "targetId": "yr-u20261208-0113",
+      "registeredYear": "676",
+      "registeredEvent": "新羅が唐を駆逐"
+    },
+    {
+      "line": 114,
+      "inputYear": "936",
+      "inputEvent": "高麗が朝鮮半島統一",
+      "status": "added",
+      "targetId": "yr-u20261208-0114",
+      "registeredYear": "936",
+      "registeredEvent": "高麗が朝鮮半島統一"
+    },
+    {
+      "line": 115,
+      "inputYear": "555",
+      "inputEvent": "突厥が柔然を滅ぼす",
+      "status": "added",
+      "targetId": "yr-u20261208-0115",
+      "registeredYear": "552",
+      "registeredEvent": "突厥による柔然撃破",
+      "note": "提供表の555年を、確認資料が明示する552年の突厥による撃破へ補正。柔然残存勢力の終期とは区別する。"
+    },
+    {
+      "line": 116,
+      "inputYear": "744",
+      "inputEvent": "ウイグルが東突厥を滅ぼす",
+      "status": "added",
+      "targetId": "yr-u20261208-0116",
+      "registeredYear": "744",
+      "registeredEvent": "ウイグルが東突厥を滅ぼす"
+    },
+    {
+      "line": 117,
+      "inputYear": "840",
+      "inputEvent": "キルギスがウイグルを滅ぼす",
+      "status": "added",
+      "targetId": "yr-u20261208-0117",
+      "registeredYear": "840",
+      "registeredEvent": "キルギスがウイグルを滅ぼす"
+    },
+    {
+      "line": 118,
+      "inputYear": "875",
+      "inputEvent": "サーマーン朝建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0118",
+      "registeredYear": "875",
+      "registeredEvent": "サーマーン朝建国",
+      "note": "アッバース朝を宗主国とする事実上の独立を起点とする。"
+    },
+    {
+      "line": 119,
+      "inputYear": "999",
+      "inputEvent": "カラハン朝がサーマーン朝を滅ぼす",
+      "status": "added",
+      "targetId": "yr-u20261208-0119",
+      "registeredYear": "999",
+      "registeredEvent": "カラハン朝がサーマーン朝を滅ぼす"
+    },
+    {
+      "line": 121,
+      "inputYear": "622",
+      "inputEvent": "ヒジュラ（聖遷）",
+      "status": "added",
+      "targetId": "yr-u20261208-0121",
+      "registeredYear": "622",
+      "registeredEvent": "ヒジュラ（聖遷）"
+    },
+    {
+      "line": 122,
+      "inputYear": "632",
+      "inputEvent": "ムハンマドの死",
+      "status": "added",
+      "targetId": "yr-u20261208-0122",
+      "registeredYear": "632",
+      "registeredEvent": "ムハンマドの死"
+    },
+    {
+      "line": 123,
+      "inputYear": "661",
+      "inputEvent": "ウマイヤ朝成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0123",
+      "registeredYear": "661",
+      "registeredEvent": "ウマイヤ朝成立"
+    },
+    {
+      "line": 124,
+      "inputYear": "711",
+      "inputEvent": "ウマイヤ朝が西ゴート王国征服",
+      "status": "added",
+      "targetId": "yr-u20261208-0124",
+      "registeredYear": "711",
+      "registeredEvent": "ウマイヤ朝が西ゴート王国征服"
+    },
+    {
+      "line": 125,
+      "inputYear": "732",
+      "inputEvent": "トゥール・ポワティエ間の戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0125",
+      "registeredYear": "732",
+      "registeredEvent": "トゥール・ポワティエ間の戦い"
+    },
+    {
+      "line": 126,
+      "inputYear": "750",
+      "inputEvent": "アッバース朝建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0126",
+      "registeredYear": "750",
+      "registeredEvent": "アッバース朝建国"
+    },
+    {
+      "line": 127,
+      "inputYear": "1258",
+      "inputEvent": "アッバース朝滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0127",
+      "registeredYear": "1258",
+      "registeredEvent": "アッバース朝滅亡"
+    },
+    {
+      "line": 128,
+      "inputYear": "909",
+      "inputEvent": "ファーティマ朝成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0128",
+      "registeredYear": "909",
+      "registeredEvent": "ファーティマ朝成立"
+    },
+    {
+      "line": 129,
+      "inputYear": "969",
+      "inputEvent": "ファーティマ朝がカイロ建設",
+      "status": "added",
+      "targetId": "yr-u20261208-0129",
+      "registeredYear": "969",
+      "registeredEvent": "ファーティマ朝がカイロ建設"
+    },
+    {
+      "line": 130,
+      "inputYear": "946",
+      "inputEvent": "ブワイフ朝のバグダード入城",
+      "status": "added",
+      "targetId": "yr-u20261208-0130",
+      "registeredYear": "946",
+      "registeredEvent": "ブワイフ朝のバグダード入城"
+    },
+    {
+      "line": 131,
+      "inputYear": "1055",
+      "inputEvent": "セルジューク朝のバグダード入城",
+      "status": "added",
+      "targetId": "yr-u20261208-0131",
+      "registeredYear": "1055",
+      "registeredEvent": "セルジューク朝のバグダード入城"
+    },
+    {
+      "line": 132,
+      "inputYear": "1071",
+      "inputEvent": "マンジケルトの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0132",
+      "registeredYear": "1071",
+      "registeredEvent": "マンジケルトの戦い"
+    },
+    {
+      "line": 133,
+      "inputYear": "1169",
+      "inputEvent": "アイユーブ朝の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0133",
+      "registeredYear": "1169",
+      "registeredEvent": "アイユーブ朝の実質的成立（サラディン宰相就任）",
+      "note": "1169年の実権掌握を起点とする。ファーティマ朝が終わり完全自立した1171年とは区別。"
+    },
+    {
+      "line": 134,
+      "inputYear": "1250",
+      "inputEvent": "マムルーク朝の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0134",
+      "registeredYear": "1250",
+      "registeredEvent": "マムルーク朝の建国"
+    },
+    {
+      "line": 135,
+      "inputYear": "1056",
+      "inputEvent": "ムラービト朝の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0135",
+      "registeredYear": "1056",
+      "registeredEvent": "ムラービト朝の建国"
+    },
+    {
+      "line": 136,
+      "inputYear": "1130",
+      "inputEvent": "ムワッヒド朝の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0136",
+      "registeredYear": "1130",
+      "registeredEvent": "ムワッヒド朝の建国",
+      "note": "提供表の1130年を確認資料と照合。"
+    },
+    {
+      "line": 137,
+      "inputYear": "1492",
+      "inputEvent": "ナスル朝の滅亡（グラナダ陥落）",
+      "status": "existing",
+      "targetId": "yr-p218-011",
+      "registeredYear": "1492",
+      "registeredEvent": "グラナダ陥落"
+    },
+    {
+      "line": 138,
+      "inputYear": "962",
+      "inputEvent": "ガズナ朝の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0138",
+      "registeredYear": "962",
+      "registeredEvent": "ガズナ朝の建国"
+    },
+    {
+      "line": 139,
+      "inputYear": "1206",
+      "inputEvent": "奴隷王朝の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0139",
+      "registeredYear": "1206",
+      "registeredEvent": "デリーの奴隷王朝の成立"
+    },
+    {
+      "line": 140,
+      "inputYear": "1206",
+      "inputEvent": "チンギス＝ハン即位",
+      "status": "added",
+      "targetId": "yr-u20261208-0140",
+      "registeredYear": "1206",
+      "registeredEvent": "チンギス＝ハンの即位"
+    },
+    {
+      "line": 141,
+      "inputYear": "14世紀末",
+      "inputEvent": "マラッカ王国の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0141",
+      "registeredYear": "14世紀末",
+      "registeredEvent": "マラッカ王国の成立"
+    },
+    {
+      "line": 142,
+      "inputYear": "1511",
+      "inputEvent": "マラッカ王国の滅亡",
+      "status": "existing",
+      "targetId": "yr-p218-019",
+      "registeredYear": "1511",
+      "registeredEvent": "マラッカ占領"
+    },
+    {
+      "line": 143,
+      "inputYear": "1240",
+      "inputEvent": "マリ王国の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0143",
+      "registeredYear": "1240頃",
+      "registeredEvent": "マリ王国の成立期",
+      "note": "提供表の1240年を概数として保持。1235年のキリナの戦い、1240年のガーナ旧都占領など、国家形成の画期を区別する。"
+    },
+    {
+      "line": 144,
+      "inputYear": "1464",
+      "inputEvent": "ソンガイ王国の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0144",
+      "registeredYear": "1464頃",
+      "registeredEvent": "ソンガイ王国の成立期（提供表の区分）",
+      "note": "国家形成の起点には異なる整理があるため、提供表の1464年を概数として保持。厳密な単年として年代整序には使わない。"
+    },
+    {
+      "line": 146,
+      "inputYear": "451",
+      "inputEvent": "カタラウヌムの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0146",
+      "registeredYear": "451",
+      "registeredEvent": "カタラウヌムの戦い"
+    },
+    {
+      "line": 147,
+      "inputYear": "496",
+      "inputEvent": "クローヴィスの改宗",
+      "status": "added",
+      "targetId": "yr-u20261208-0147",
+      "registeredYear": "496",
+      "registeredEvent": "クローヴィスの改宗"
+    },
+    {
+      "line": 148,
+      "inputYear": "751",
+      "inputEvent": "カロリング朝の開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0148",
+      "registeredYear": "751",
+      "registeredEvent": "カロリング朝の開始"
+    },
+    {
+      "line": 149,
+      "inputYear": "756",
+      "inputEvent": "ピピンの寄進",
+      "status": "added",
+      "targetId": "yr-u20261208-0149",
+      "registeredYear": "756",
+      "registeredEvent": "ピピンの寄進"
+    },
+    {
+      "line": 150,
+      "inputYear": "726",
+      "inputEvent": "聖像禁止令",
+      "status": "added",
+      "targetId": "yr-u20261208-0150",
+      "registeredYear": "726",
+      "registeredEvent": "聖像禁止令"
+    },
+    {
+      "line": 151,
+      "inputYear": "800",
+      "inputEvent": "カールの戴冠",
+      "status": "added",
+      "targetId": "yr-u20261208-0151",
+      "registeredYear": "800",
+      "registeredEvent": "カールの戴冠"
+    },
+    {
+      "line": 152,
+      "inputYear": "843",
+      "inputEvent": "ヴェルダン条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0152",
+      "registeredYear": "843",
+      "registeredEvent": "ヴェルダン条約"
+    },
+    {
+      "line": 153,
+      "inputYear": "870",
+      "inputEvent": "メルセン条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0153",
+      "registeredYear": "870",
+      "registeredEvent": "メルセン条約"
+    },
+    {
+      "line": 154,
+      "inputYear": "962",
+      "inputEvent": "オットー1世の戴冠（神聖ローマ帝国成立）",
+      "status": "added",
+      "targetId": "yr-u20261208-0154",
+      "registeredYear": "962",
+      "registeredEvent": "オットー1世の戴冠（神聖ローマ帝国成立）"
+    },
+    {
+      "line": 155,
+      "inputYear": "987",
+      "inputEvent": "カペー朝開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0155",
+      "registeredYear": "987",
+      "registeredEvent": "カペー朝開始"
+    },
+    {
+      "line": 156,
+      "inputYear": "1328",
+      "inputEvent": "カペー朝滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0156",
+      "registeredYear": "1328",
+      "registeredEvent": "カペー朝滅亡"
+    },
+    {
+      "line": 157,
+      "inputYear": "911",
+      "inputEvent": "ノルマンディー公国の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0157",
+      "registeredYear": "911",
+      "registeredEvent": "ノルマンディー公国の建国"
+    },
+    {
+      "line": 158,
+      "inputYear": "1016",
+      "inputEvent": "クヌートのデーン朝成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0158",
+      "registeredYear": "1016",
+      "registeredEvent": "クヌートのデーン朝成立"
+    },
+    {
+      "line": 159,
+      "inputYear": "1066",
+      "inputEvent": "ノルマン朝の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0159",
+      "registeredYear": "1066",
+      "registeredEvent": "イングランドのノルマン朝成立"
+    },
+    {
+      "line": 160,
+      "inputYear": "1130",
+      "inputEvent": "両シチリア王国の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0160",
+      "registeredYear": "1130",
+      "registeredEvent": "シチリア王国の成立",
+      "note": "中世のシチリア王国。19世紀の両シチリア王国とは区別する。"
+    },
+    {
+      "line": 161,
+      "inputYear": "862",
+      "inputEvent": "ノヴゴロド国の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0161",
+      "registeredYear": "862",
+      "registeredEvent": "ルーリクのノヴゴロド建国（伝承）",
+      "note": "ルーリク招致に関する年代記の伝承を起点とする。1136年の共和国成立とは区別する。"
+    },
+    {
+      "line": 162,
+      "inputYear": "1054",
+      "inputEvent": "東西教会の分裂",
+      "status": "added",
+      "targetId": "yr-u20261208-0162",
+      "registeredYear": "1054",
+      "registeredEvent": "東西教会の分裂"
+    },
+    {
+      "line": 163,
+      "inputYear": "1204",
+      "inputEvent": "ラテン帝国の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0163",
+      "registeredYear": "1204",
+      "registeredEvent": "ラテン帝国の建国"
+    },
+    {
+      "line": 164,
+      "inputYear": "1386",
+      "inputEvent": "ヤゲウォ朝の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0164",
+      "registeredYear": "1386",
+      "registeredEvent": "ヤゲウォ朝の成立"
+    },
+    {
+      "line": 165,
+      "inputYear": "529",
+      "inputEvent": "ベネディクト修道会の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0165",
+      "registeredYear": "529",
+      "registeredEvent": "ベネディクトゥスのモンテ＝カシノ修道院創設",
+      "note": "ベネディクト派修道生活の起点。近代的な修道会組織の設立を意味しない。"
+    },
+    {
+      "line": 166,
+      "inputYear": "910",
+      "inputEvent": "クリュニー修道院の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0166",
+      "registeredYear": "910",
+      "registeredEvent": "クリュニー修道院の成立"
+    },
+    {
+      "line": 167,
+      "inputYear": "1077",
+      "inputEvent": "カノッサの屈辱",
+      "status": "added",
+      "targetId": "yr-u20261208-0167",
+      "registeredYear": "1077",
+      "registeredEvent": "カノッサの屈辱"
+    },
+    {
+      "line": 168,
+      "inputYear": "1122",
+      "inputEvent": "ヴォルムス協約",
+      "status": "added",
+      "targetId": "yr-u20261208-0168",
+      "registeredYear": "1122",
+      "registeredEvent": "ヴォルムス協約"
+    },
+    {
+      "line": 169,
+      "inputYear": "1095",
+      "inputEvent": "クレルモン宗教会議",
+      "status": "added",
+      "targetId": "yr-u20261208-0169",
+      "registeredYear": "1095",
+      "registeredEvent": "クレルモン宗教会議"
+    },
+    {
+      "line": 170,
+      "inputYear": "1096",
+      "inputEvent": "第1回十字軍",
+      "status": "added",
+      "targetId": "yr-u20261208-0170",
+      "registeredYear": "1096",
+      "registeredEvent": "第1回十字軍"
+    },
+    {
+      "line": 171,
+      "inputYear": "1291",
+      "inputEvent": "アッコン陥落",
+      "status": "added",
+      "targetId": "yr-u20261208-0171",
+      "registeredYear": "1291",
+      "registeredEvent": "アッコン陥落"
+    },
+    {
+      "line": 172,
+      "inputYear": "1358",
+      "inputEvent": "ジャックリーの乱",
+      "status": "added",
+      "targetId": "yr-u20261208-0172",
+      "registeredYear": "1358",
+      "registeredEvent": "ジャックリーの乱"
+    },
+    {
+      "line": 173,
+      "inputYear": "1381",
+      "inputEvent": "ワット＝タイラーの乱",
+      "status": "added",
+      "targetId": "yr-u20261208-0173",
+      "registeredYear": "1381",
+      "registeredEvent": "ワット＝タイラーの乱"
+    },
+    {
+      "line": 174,
+      "inputYear": "1303",
+      "inputEvent": "アナーニ事件",
+      "status": "added",
+      "targetId": "yr-u20261208-0174",
+      "registeredYear": "1303",
+      "registeredEvent": "アナーニ事件"
+    },
+    {
+      "line": 175,
+      "inputYear": "1309",
+      "inputEvent": "教皇のバビロン捕囚開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0175",
+      "registeredYear": "1309",
+      "registeredEvent": "教皇のバビロン捕囚開始"
+    },
+    {
+      "line": 176,
+      "inputYear": "1377",
+      "inputEvent": "教皇のバビロン捕囚終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0176",
+      "registeredYear": "1377",
+      "registeredEvent": "教皇のバビロン捕囚終了"
+    },
+    {
+      "line": 177,
+      "inputYear": "1378",
+      "inputEvent": "教会大分裂（大シスマ）開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0177",
+      "registeredYear": "1378",
+      "registeredEvent": "教会大分裂（大シスマ）開始"
+    },
+    {
+      "line": 178,
+      "inputYear": "1417",
+      "inputEvent": "教会大分裂（大シスマ）終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0178",
+      "registeredYear": "1417",
+      "registeredEvent": "教会大分裂（大シスマ）終了"
+    },
+    {
+      "line": 179,
+      "inputYear": "1414",
+      "inputEvent": "コンスタンツ公会議開始",
+      "status": "existing",
+      "targetId": "yr-p218-002",
+      "registeredYear": "1414",
+      "registeredEvent": "コンスタンツ公会議"
+    },
+    {
+      "line": 180,
+      "inputYear": "1154",
+      "inputEvent": "プランタジネット朝開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0180",
+      "registeredYear": "1154",
+      "registeredEvent": "プランタジネット朝開始"
+    },
+    {
+      "line": 181,
+      "inputYear": "1399",
+      "inputEvent": "プランタジネット朝終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0181",
+      "registeredYear": "1399",
+      "registeredEvent": "プランタジネット朝終了"
+    },
+    {
+      "line": 182,
+      "inputYear": "1215",
+      "inputEvent": "マグナ＝カルタ",
+      "status": "added",
+      "targetId": "yr-u20261208-0182",
+      "registeredYear": "1215",
+      "registeredEvent": "マグナ＝カルタ"
+    },
+    {
+      "line": 183,
+      "inputYear": "1265",
+      "inputEvent": "シモン＝ド＝モンフォール議会",
+      "status": "added",
+      "targetId": "yr-u20261208-0183",
+      "registeredYear": "1265",
+      "registeredEvent": "シモン＝ド＝モンフォール議会"
+    },
+    {
+      "line": 184,
+      "inputYear": "1346",
+      "inputEvent": "クレシーの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0184",
+      "registeredYear": "1346",
+      "registeredEvent": "クレシーの戦い"
+    },
+    {
+      "line": 185,
+      "inputYear": "1429",
+      "inputEvent": "オルレアンの戦い終結",
+      "status": "added",
+      "targetId": "yr-u20261208-0185",
+      "registeredYear": "1429",
+      "registeredEvent": "オルレアンの戦い終結"
+    },
+    {
+      "line": 186,
+      "inputYear": "1429",
+      "inputEvent": "琉球王国の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0186",
+      "registeredYear": "1429",
+      "registeredEvent": "琉球王国の建国"
+    },
+    {
+      "line": 187,
+      "inputYear": "1453",
+      "inputEvent": "百年戦争終了",
+      "status": "existing",
+      "targetId": "yr-p218-005",
+      "registeredYear": "1453",
+      "registeredEvent": "英仏百年戦争終結"
+    },
+    {
+      "line": 188,
+      "inputYear": "1453",
+      "inputEvent": "ビザンツ帝国の滅亡",
+      "status": "existing",
+      "targetId": "yr-p218-006",
+      "registeredYear": "1453",
+      "registeredEvent": "ビザンツ帝国の滅亡"
+    },
+    {
+      "line": 189,
+      "inputYear": "1455",
+      "inputEvent": "バラ戦争開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0189",
+      "registeredYear": "1455",
+      "registeredEvent": "バラ戦争開始"
+    },
+    {
+      "line": 190,
+      "inputYear": "1485",
+      "inputEvent": "バラ戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0190",
+      "registeredYear": "1485",
+      "registeredEvent": "バラ戦争終了"
+    },
+    {
+      "line": 191,
+      "inputYear": "1485",
+      "inputEvent": "テューダー朝成立",
+      "status": "existing",
+      "targetId": "yr-p218-009",
+      "registeredYear": "1485",
+      "registeredEvent": "テューダー朝の成立"
+    },
+    {
+      "line": 192,
+      "inputYear": "1603",
+      "inputEvent": "テューダー朝終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0192",
+      "registeredYear": "1603",
+      "registeredEvent": "テューダー朝終了"
+    },
+    {
+      "line": 193,
+      "inputYear": "1256",
+      "inputEvent": "大空位時代開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0193",
+      "registeredYear": "1256",
+      "registeredEvent": "大空位時代開始"
+    },
+    {
+      "line": 194,
+      "inputYear": "1273",
+      "inputEvent": "大空位時代終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0194",
+      "registeredYear": "1273",
+      "registeredEvent": "大空位時代終了"
+    },
+    {
+      "line": 195,
+      "inputYear": "1356",
+      "inputEvent": "金印勅書",
+      "status": "added",
+      "targetId": "yr-u20261208-0195",
+      "registeredYear": "1356",
+      "registeredEvent": "金印勅書"
+    },
+    {
+      "line": 196,
+      "inputYear": "1438",
+      "inputEvent": "ハプスブルク家世襲による神聖ローマ皇帝開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0196",
+      "registeredYear": "1438",
+      "registeredEvent": "ハプスブルク家による皇帝位の原則世襲化",
+      "note": "神聖ローマ皇帝位の原則的な世襲化。例外の時期があるため完全な連続世襲とはしない。"
+    },
+    {
+      "line": 197,
+      "inputYear": "1499",
+      "inputEvent": "スイス13州が独立宣言",
+      "status": "added",
+      "targetId": "yr-u20261208-0197",
+      "registeredYear": "1499",
+      "registeredEvent": "スイスの事実上の独立（シュヴァーベン戦争）",
+      "note": "1499年の実質独立。提供文の「13州」は採用せず、1648年の正式独立とも区別。"
+    },
+    {
+      "line": 198,
+      "inputYear": "1282",
+      "inputEvent": "シチリアの晩鐘事件",
+      "status": "added",
+      "targetId": "yr-u20261208-0198",
+      "registeredYear": "1282",
+      "registeredEvent": "シチリアの晩鐘事件"
+    },
+    {
+      "line": 199,
+      "inputYear": "1397",
+      "inputEvent": "カルマル同盟成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0199",
+      "registeredYear": "1397",
+      "registeredEvent": "カルマル同盟成立"
+    },
+    {
+      "line": 200,
+      "inputYear": "1241",
+      "inputEvent": "ワールシュタットの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0200",
+      "registeredYear": "1241",
+      "registeredEvent": "ワールシュタットの戦い"
+    },
+    {
+      "line": 201,
+      "inputYear": "1241",
+      "inputEvent": "ハンザ同盟成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0201",
+      "registeredYear": "1241",
+      "registeredEvent": "リューベックとハンブルクの協定（ハンザの基礎）",
+      "note": "ハンザは段階的に形成された都市間の結び付き。提供表の1241年は両都市の協定を指す整理であり、単一の同盟設立年と断定しない。"
+    },
+    {
+      "line": 203,
+      "inputYear": "1266",
+      "inputEvent": "ハイドゥの乱勃発",
+      "status": "added",
+      "targetId": "yr-u20261208-0203",
+      "registeredYear": "1266",
+      "registeredEvent": "ハイドゥの乱勃発"
+    },
+    {
+      "line": 204,
+      "inputYear": "1271",
+      "inputEvent": "元建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0204",
+      "registeredYear": "1271",
+      "registeredEvent": "元建国"
+    },
+    {
+      "line": 205,
+      "inputYear": "1368",
+      "inputEvent": "元滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0205",
+      "registeredYear": "1368",
+      "registeredEvent": "元滅亡"
+    },
+    {
+      "line": 206,
+      "inputYear": "1279",
+      "inputEvent": "南宋滅亡（厓山の戦い）",
+      "status": "added",
+      "targetId": "yr-u20261208-0206",
+      "registeredYear": "1279",
+      "registeredEvent": "南宋滅亡（厓山の戦い）"
+    },
+    {
+      "line": 207,
+      "inputYear": "1351",
+      "inputEvent": "紅巾の乱",
+      "status": "added",
+      "targetId": "yr-u20261208-0207",
+      "registeredYear": "1351",
+      "registeredEvent": "紅巾の乱"
+    },
+    {
+      "line": 208,
+      "inputYear": "1351",
+      "inputEvent": "アユタヤ朝成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0208",
+      "registeredYear": "1351",
+      "registeredEvent": "アユタヤ朝成立"
+    },
+    {
+      "line": 209,
+      "inputYear": "1368",
+      "inputEvent": "明の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0209",
+      "registeredYear": "1368",
+      "registeredEvent": "明の建国"
+    },
+    {
+      "line": 210,
+      "inputYear": "1644",
+      "inputEvent": "明の滅亡",
+      "status": "existing",
+      "targetId": "yr-p218-062",
+      "registeredYear": "1644",
+      "registeredEvent": "明の滅亡"
+    },
+    {
+      "line": 211,
+      "inputYear": "1402",
+      "inputEvent": "永楽帝即位",
+      "status": "added",
+      "targetId": "yr-u20261208-0211",
+      "registeredYear": "1402",
+      "registeredEvent": "永楽帝即位"
+    },
+    {
+      "line": 212,
+      "inputYear": "1402",
+      "inputEvent": "アンカラの戦い",
+      "status": "existing",
+      "targetId": "yr-p218-001",
+      "registeredYear": "1402",
+      "registeredEvent": "アンカラの戦い"
+    },
+    {
+      "line": 213,
+      "inputYear": "1449",
+      "inputEvent": "土木の変",
+      "status": "existing",
+      "targetId": "yr-p218-004",
+      "registeredYear": "1449",
+      "registeredEvent": "土木の変"
+    },
+    {
+      "line": 214,
+      "inputYear": "1616",
+      "inputEvent": "後金の建国",
+      "status": "existing",
+      "targetId": "yr-p218-053",
+      "registeredYear": "1616",
+      "registeredEvent": "ヌルハチ、後金建国"
+    },
+    {
+      "line": 215,
+      "inputYear": "1636",
+      "inputEvent": "清と改称",
+      "status": "existing",
+      "targetId": "yr-p218-059",
+      "registeredYear": "1636",
+      "registeredEvent": "ホンタイジ、清と改称"
+    },
+    {
+      "line": 216,
+      "inputYear": "1644",
+      "inputEvent": "李自成の乱",
+      "status": "added",
+      "targetId": "yr-u20261208-0216",
+      "registeredYear": "1644",
+      "registeredEvent": "李自成による北京占領",
+      "note": "反乱の勃発ではなく北京占領の年。"
+    },
+    {
+      "line": 217,
+      "inputYear": "1644",
+      "inputEvent": "順治帝・呉三桂の北京入城",
+      "status": "added",
+      "targetId": "yr-u20261208-0217",
+      "registeredYear": "1644",
+      "registeredEvent": "清の北京入城",
+      "note": "呉三桂の降伏・清軍の北京入城・順治帝の入京を区別し、ここでは清の入城を問う。"
+    },
+    {
+      "line": 218,
+      "inputYear": "1673",
+      "inputEvent": "三藩の乱勃発",
+      "status": "added",
+      "targetId": "yr-u20261208-0218",
+      "registeredYear": "1673",
+      "registeredEvent": "三藩の乱勃発"
+    },
+    {
+      "line": 219,
+      "inputYear": "1683",
+      "inputEvent": "清の台湾征服",
+      "status": "added",
+      "targetId": "yr-u20261208-0219",
+      "registeredYear": "1683",
+      "registeredEvent": "清の台湾征服"
+    },
+    {
+      "line": 220,
+      "inputYear": "1689",
+      "inputEvent": "ネルチンスク条約",
+      "status": "existing",
+      "targetId": "yr-p219-010",
+      "registeredYear": "1689",
+      "registeredEvent": "ネルチンスク条約"
+    },
+    {
+      "line": 221,
+      "inputYear": "1727",
+      "inputEvent": "キャフタ条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0221",
+      "registeredYear": "1727",
+      "registeredEvent": "キャフタ条約"
+    },
+    {
+      "line": 222,
+      "inputYear": "1757",
+      "inputEvent": "広州に貿易を限定",
+      "status": "existing",
+      "targetId": "yr-p219-019",
+      "registeredYear": "1757",
+      "registeredEvent": "清、貿易港を広州一港に制限"
+    },
+    {
+      "line": 223,
+      "inputYear": "1392",
+      "inputEvent": "朝鮮（李朝）成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0223",
+      "registeredYear": "1392",
+      "registeredEvent": "朝鮮（李朝）成立"
+    },
+    {
+      "line": 224,
+      "inputYear": "1910",
+      "inputEvent": "朝鮮（李朝）滅亡",
+      "status": "existing",
+      "targetId": "yr-p221-052",
+      "registeredYear": "1910",
+      "registeredEvent": "韓国併合（日韓併合）"
+    },
+    {
+      "line": 225,
+      "inputYear": "1639",
+      "inputEvent": "江戸幕府がポルトガル船来航禁止",
+      "status": "added",
+      "targetId": "yr-u20261208-0225",
+      "registeredYear": "1639",
+      "registeredEvent": "江戸幕府がポルトガル船来航禁止"
+    },
+    {
+      "line": 226,
+      "inputYear": "1802",
+      "inputEvent": "阮朝の成立",
+      "status": "existing",
+      "targetId": "yr-p219-053",
+      "registeredYear": "1802",
+      "registeredEvent": "阮朝成立"
+    },
+    {
+      "line": 227,
+      "inputYear": "1351",
+      "inputEvent": "アユタヤ朝の成立",
+      "status": "input-duplicate",
+      "targetId": "yr-u20261208-0208",
+      "registeredYear": "1351",
+      "registeredEvent": "アユタヤ朝成立"
+    },
+    {
+      "line": 228,
+      "inputYear": "1782",
+      "inputEvent": "ラタナコーシン朝の成立",
+      "status": "existing",
+      "targetId": "yr-p219-032",
+      "registeredYear": "1782",
+      "registeredEvent": "ラタナコーシン朝の成立"
+    },
+    {
+      "line": 229,
+      "inputYear": "1531",
+      "inputEvent": "タウングー朝の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0229",
+      "registeredYear": "1531",
+      "registeredEvent": "タウングー朝の成立",
+      "note": "提供表の1531年を確認資料と照合。"
+    },
+    {
+      "line": 230,
+      "inputYear": "1752",
+      "inputEvent": "コンバウン朝の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0230",
+      "registeredYear": "1752",
+      "registeredEvent": "コンバウン朝の成立"
+    },
+    {
+      "line": 231,
+      "inputYear": "1293",
+      "inputEvent": "マジャパヒト王国の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0231",
+      "registeredYear": "1293",
+      "registeredEvent": "マジャパヒト王国の成立"
+    },
+    {
+      "line": 232,
+      "inputYear": "1370",
+      "inputEvent": "ティムール朝建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0232",
+      "registeredYear": "1370",
+      "registeredEvent": "ティムール朝建国"
+    },
+    {
+      "line": 233,
+      "inputYear": "1507",
+      "inputEvent": "ティムール朝滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0233",
+      "registeredYear": "1507",
+      "registeredEvent": "ティムール朝滅亡"
+    },
+    {
+      "line": 234,
+      "inputYear": "1501",
+      "inputEvent": "サファヴィー朝建国",
+      "status": "existing",
+      "targetId": "yr-p218-017",
+      "registeredYear": "1501",
+      "registeredEvent": "サファヴィー朝の成立"
+    },
+    {
+      "line": 235,
+      "inputYear": "1736",
+      "inputEvent": "サファヴィー朝滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0235",
+      "registeredYear": "1736",
+      "registeredEvent": "サファヴィー朝滅亡"
+    },
+    {
+      "line": 236,
+      "inputYear": "1300頃",
+      "inputEvent": "オスマン帝国建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0236",
+      "registeredYear": "1300頃",
+      "registeredEvent": "オスマン帝国建国",
+      "note": "提供表の概数。厳密な単年としての年代整序には使わない。"
+    },
+    {
+      "line": 237,
+      "inputYear": "1922",
+      "inputEvent": "オスマン帝国滅亡",
+      "status": "existing",
+      "targetId": "yr-p222-018",
+      "registeredYear": "1922",
+      "registeredEvent": "スルタン制廃止"
+    },
+    {
+      "line": 238,
+      "inputYear": "1396",
+      "inputEvent": "ニコポリスの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0238",
+      "registeredYear": "1396",
+      "registeredEvent": "ニコポリスの戦い"
+    },
+    {
+      "line": 239,
+      "inputYear": "1517",
+      "inputEvent": "マムルーク朝の滅亡",
+      "status": "existing",
+      "targetId": "yr-p218-022",
+      "registeredYear": "1517",
+      "registeredEvent": "マムルーク朝の滅亡"
+    },
+    {
+      "line": 240,
+      "inputYear": "1526",
+      "inputEvent": "モハーチの戦い",
+      "status": "existing",
+      "targetId": "yr-p218-026",
+      "registeredYear": "1526",
+      "registeredEvent": "モハーチの戦い"
+    },
+    {
+      "line": 241,
+      "inputYear": "1526",
+      "inputEvent": "パーニーパットの戦い（ムガル朝建国）",
+      "status": "existing",
+      "targetId": "yr-p218-025",
+      "registeredYear": "1526",
+      "registeredEvent": "パーニーパットの戦い（ムガル帝国の成立）"
+    },
+    {
+      "line": 242,
+      "inputYear": "1529",
+      "inputEvent": "第1次ウィーン包囲",
+      "status": "existing",
+      "targetId": "yr-p218-027",
+      "registeredYear": "1529",
+      "registeredEvent": "第1次ウィーン包囲"
+    },
+    {
+      "line": 243,
+      "inputYear": "1538",
+      "inputEvent": "プレヴェザの海戦",
+      "status": "existing",
+      "targetId": "yr-p218-031",
+      "registeredYear": "1538",
+      "registeredEvent": "プレヴェザの海戦"
+    },
+    {
+      "line": 245,
+      "inputYear": "1488",
+      "inputEvent": "ポルトガル喜望峰への到達（ディアス）",
+      "status": "existing",
+      "targetId": "yr-p218-010",
+      "registeredYear": "1488",
+      "registeredEvent": "ディアス、喜望峰到達"
+    },
+    {
+      "line": 246,
+      "inputYear": "1498",
+      "inputEvent": "ポルトガルがカリカット到達（ガマ）",
+      "status": "existing",
+      "targetId": "yr-p218-015",
+      "registeredYear": "1498",
+      "registeredEvent": "ガマ、インド航路完成"
+    },
+    {
+      "line": 247,
+      "inputYear": "1500",
+      "inputEvent": "ポルトガルがブラジル到達（カブラル）",
+      "status": "existing",
+      "targetId": "yr-p218-016",
+      "registeredYear": "1500",
+      "registeredEvent": "カブラル、ブラジルへ"
+    },
+    {
+      "line": 248,
+      "inputYear": "1492",
+      "inputEvent": "コロンブスがサンサルバドル到達",
+      "status": "existing",
+      "targetId": "yr-p218-012",
+      "registeredYear": "1492",
+      "registeredEvent": "コロンブス、新大陸到達"
+    },
+    {
+      "line": 249,
+      "inputYear": "1519",
+      "inputEvent": "マゼランが世界周航に出帆",
+      "status": "added",
+      "targetId": "yr-u20261208-0249",
+      "registeredYear": "1519",
+      "registeredEvent": "マゼラン艦隊の世界周航出発"
+    },
+    {
+      "line": 250,
+      "inputYear": "1521",
+      "inputEvent": "アステカ王国の滅亡",
+      "status": "existing",
+      "targetId": "yr-p218-023",
+      "registeredYear": "1521",
+      "registeredEvent": "アステカ王国の滅亡"
+    },
+    {
+      "line": 251,
+      "inputYear": "1533",
+      "inputEvent": "インカ帝国の滅亡",
+      "status": "existing",
+      "targetId": "yr-p218-028",
+      "registeredYear": "1533",
+      "registeredEvent": "ピサロによるインカ帝国の滅亡"
+    },
+    {
+      "line": 252,
+      "inputYear": "1493",
+      "inputEvent": "植民地分界線（教皇子午線）",
+      "status": "added",
+      "targetId": "yr-u20261208-0252",
+      "registeredYear": "1493",
+      "registeredEvent": "植民地分界線（教皇子午線）"
+    },
+    {
+      "line": 253,
+      "inputYear": "1494",
+      "inputEvent": "トルデシリャス条約",
+      "status": "existing",
+      "targetId": "yr-p218-014",
+      "registeredYear": "1494",
+      "registeredEvent": "トルデシリャス条約"
+    },
+    {
+      "line": 254,
+      "inputYear": "1529",
+      "inputEvent": "サラゴサ条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0254",
+      "registeredYear": "1529",
+      "registeredEvent": "サラゴサ条約"
+    },
+    {
+      "line": 255,
+      "inputYear": "1510",
+      "inputEvent": "ポルトガルがゴアに総督府を設置",
+      "status": "existing",
+      "targetId": "yr-p218-018",
+      "registeredYear": "1510",
+      "registeredEvent": "インドのゴア占領"
+    },
+    {
+      "line": 256,
+      "inputYear": "1557",
+      "inputEvent": "ポルトガルがマカオに居住権獲得",
+      "status": "existing",
+      "targetId": "yr-p218-036",
+      "registeredYear": "1557",
+      "registeredEvent": "マカオに居住権獲得"
+    },
+    {
+      "line": 257,
+      "inputYear": "1543",
+      "inputEvent": "ポルトガルが種子島に到達",
+      "status": "existing",
+      "targetId": "yr-p218-033",
+      "registeredYear": "1543",
+      "registeredEvent": "ポルトガル人、種子島に漂着"
+    },
+    {
+      "line": 258,
+      "inputYear": "1517",
+      "inputEvent": "九十五カ条の論題",
+      "status": "existing",
+      "targetId": "yr-p218-021",
+      "registeredYear": "1517",
+      "registeredEvent": "九十五カ条の論題"
+    },
+    {
+      "line": 259,
+      "inputYear": "1521",
+      "inputEvent": "ヴォルムス帝国議会",
+      "status": "existing",
+      "targetId": "yr-p218-024",
+      "registeredYear": "1521",
+      "registeredEvent": "ヴォルムス帝国議会"
+    },
+    {
+      "line": 260,
+      "inputYear": "1455",
+      "inputEvent": "グーテンベルク聖書",
+      "status": "added",
+      "targetId": "yr-u20261208-0260",
+      "registeredYear": "1455",
+      "registeredEvent": "グーテンベルク聖書"
+    },
+    {
+      "line": 261,
+      "inputYear": "1524",
+      "inputEvent": "ドイツ農民戦争",
+      "status": "added",
+      "targetId": "yr-u20261208-0261",
+      "registeredYear": "1524",
+      "registeredEvent": "ドイツ農民戦争"
+    },
+    {
+      "line": 262,
+      "inputYear": "1530",
+      "inputEvent": "シュマルカルデン同盟",
+      "status": "added",
+      "targetId": "yr-u20261208-0262",
+      "registeredYear": "1531",
+      "registeredEvent": "シュマルカルデン同盟",
+      "note": "提供文の1530年を、同盟結成の1531年へ補正。"
+    },
+    {
+      "line": 263,
+      "inputYear": "1546",
+      "inputEvent": "シュマルカルデン戦争",
+      "status": "added",
+      "targetId": "yr-u20261208-0263",
+      "registeredYear": "1546",
+      "registeredEvent": "シュマルカルデン戦争"
+    },
+    {
+      "line": 264,
+      "inputYear": "1555",
+      "inputEvent": "アウクスブルクの和議",
+      "status": "existing",
+      "targetId": "yr-p218-035",
+      "registeredYear": "1555",
+      "registeredEvent": "アウクスブルクの和議"
+    },
+    {
+      "line": 265,
+      "inputYear": "1534",
+      "inputEvent": "首長法",
+      "status": "existing",
+      "targetId": "yr-p218-030",
+      "registeredYear": "1534",
+      "registeredEvent": "首長法の制定"
+    },
+    {
+      "line": 266,
+      "inputYear": "1559",
+      "inputEvent": "統一法",
+      "status": "existing",
+      "targetId": "yr-p218-037",
+      "registeredYear": "1559",
+      "registeredEvent": "エリザベス1世、統一法制定"
+    },
+    {
+      "line": 267,
+      "inputYear": "1545",
+      "inputEvent": "トリエント公会議の開始",
+      "status": "existing",
+      "targetId": "yr-p218-034",
+      "registeredYear": "1545",
+      "registeredEvent": "トリエント公会議"
+    },
+    {
+      "line": 268,
+      "inputYear": "1534",
+      "inputEvent": "イエズス会の成立",
+      "status": "existing",
+      "targetId": "yr-p218-029",
+      "registeredYear": "1534",
+      "registeredEvent": "イエズス会設立"
+    },
+    {
+      "line": 269,
+      "inputYear": "1516",
+      "inputEvent": "カルロス1世即位",
+      "status": "added",
+      "targetId": "yr-u20261208-0269",
+      "registeredYear": "1516",
+      "registeredEvent": "カルロス1世即位"
+    },
+    {
+      "line": 270,
+      "inputYear": "1571",
+      "inputEvent": "レパントの海戦",
+      "status": "existing",
+      "targetId": "yr-p218-041",
+      "registeredYear": "1571",
+      "registeredEvent": "レパントの海戦"
+    },
+    {
+      "line": 271,
+      "inputYear": "1571",
+      "inputEvent": "マニラ建設",
+      "status": "added",
+      "targetId": "yr-u20261208-0271",
+      "registeredYear": "1571",
+      "registeredEvent": "マニラ建設"
+    },
+    {
+      "line": 272,
+      "inputYear": "1580",
+      "inputEvent": "フェリペ2世がポルトガル併合",
+      "status": "existing",
+      "targetId": "yr-p218-042",
+      "registeredYear": "1580",
+      "registeredEvent": "スペインのポルトガル併合"
+    },
+    {
+      "line": 273,
+      "inputYear": "1568",
+      "inputEvent": "オランダ独立戦争開始",
+      "status": "existing",
+      "targetId": "yr-p218-040",
+      "registeredYear": "1568",
+      "registeredEvent": "オランダ独立戦争"
+    },
+    {
+      "line": 274,
+      "inputYear": "1579",
+      "inputEvent": "ユトレヒト同盟",
+      "status": "added",
+      "targetId": "yr-u20261208-0274",
+      "registeredYear": "1579",
+      "registeredEvent": "ユトレヒト同盟"
+    },
+    {
+      "line": 275,
+      "inputYear": "1581",
+      "inputEvent": "ネーデルラント連邦共和国宣言",
+      "status": "added",
+      "targetId": "yr-u20261208-0275",
+      "registeredYear": "1581",
+      "registeredEvent": "ネーデルラント連邦共和国宣言"
+    },
+    {
+      "line": 276,
+      "inputYear": "1609",
+      "inputEvent": "オランダ独立戦争休戦",
+      "status": "added",
+      "targetId": "yr-u20261208-0276",
+      "registeredYear": "1609",
+      "registeredEvent": "オランダ独立戦争休戦"
+    },
+    {
+      "line": 277,
+      "inputYear": "1602",
+      "inputEvent": "オランダ東インド会社の成立",
+      "status": "existing",
+      "targetId": "yr-p218-049",
+      "registeredYear": "1602",
+      "registeredEvent": "オランダの東インド会社設立"
+    },
+    {
+      "line": 278,
+      "inputYear": "1648",
+      "inputEvent": "オランダの正式独立",
+      "status": "added",
+      "targetId": "yr-u20261208-0278",
+      "registeredYear": "1648",
+      "registeredEvent": "オランダの正式独立"
+    },
+    {
+      "line": 279,
+      "inputYear": "1648",
+      "inputEvent": "スイスの正式独立",
+      "status": "added",
+      "targetId": "yr-u20261208-0279",
+      "registeredYear": "1648",
+      "registeredEvent": "スイスの正式独立"
+    },
+    {
+      "line": 280,
+      "inputYear": "1562",
+      "inputEvent": "ユグノー戦争開始",
+      "status": "existing",
+      "targetId": "yr-p218-039",
+      "registeredYear": "1562",
+      "registeredEvent": "ユグノー戦争"
+    },
+    {
+      "line": 281,
+      "inputYear": "1598",
+      "inputEvent": "ユグノー戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0281",
+      "registeredYear": "1598",
+      "registeredEvent": "ユグノー戦争終了"
+    },
+    {
+      "line": 282,
+      "inputYear": "1572",
+      "inputEvent": "サンバルテルミの虐殺",
+      "status": "added",
+      "targetId": "yr-u20261208-0282",
+      "registeredYear": "1572",
+      "registeredEvent": "サンバルテルミの虐殺"
+    },
+    {
+      "line": 283,
+      "inputYear": "1589",
+      "inputEvent": "ヴァロワ朝の滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0283",
+      "registeredYear": "1589",
+      "registeredEvent": "ヴァロワ朝の滅亡"
+    },
+    {
+      "line": 284,
+      "inputYear": "1598",
+      "inputEvent": "ナントの王令",
+      "status": "existing",
+      "targetId": "yr-p218-047",
+      "registeredYear": "1598",
+      "registeredEvent": "ナントの王令"
+    },
+    {
+      "line": 285,
+      "inputYear": "1661",
+      "inputEvent": "ルイ14世が親政開始",
+      "status": "existing",
+      "targetId": "yr-p219-003",
+      "registeredYear": "1661",
+      "registeredEvent": "ルイ14世の親政はじまる"
+    },
+    {
+      "line": 286,
+      "inputYear": "1661",
+      "inputEvent": "康熙帝即位",
+      "status": "existing",
+      "targetId": "yr-p219-002",
+      "registeredYear": "1661",
+      "registeredEvent": "康熙帝の即位"
+    },
+    {
+      "line": 287,
+      "inputYear": "1664",
+      "inputEvent": "フランス東インド会社再建",
+      "status": "added",
+      "targetId": "yr-u20261208-0287",
+      "registeredYear": "1664",
+      "registeredEvent": "フランス東インド会社再建"
+    },
+    {
+      "line": 288,
+      "inputYear": "1713",
+      "inputEvent": "ユトレヒト条約",
+      "status": "existing",
+      "targetId": "yr-p219-013",
+      "registeredYear": "1713",
+      "registeredEvent": "ユトレヒト条約"
+    },
+    {
+      "line": 289,
+      "inputYear": "1685",
+      "inputEvent": "ナントの王令廃止",
+      "status": "existing",
+      "targetId": "yr-p219-007",
+      "registeredYear": "1685",
+      "registeredEvent": "ルイ14世、ナントの王令廃止"
+    },
+    {
+      "line": 290,
+      "inputYear": "1618",
+      "inputEvent": "三十年戦争開始",
+      "status": "existing",
+      "targetId": "yr-p218-054",
+      "registeredYear": "1618",
+      "registeredEvent": "三十年戦争はじまる"
+    },
+    {
+      "line": 291,
+      "inputYear": "1648",
+      "inputEvent": "三十年戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0291",
+      "registeredYear": "1648",
+      "registeredEvent": "三十年戦争終了"
+    },
+    {
+      "line": 292,
+      "inputYear": "1701",
+      "inputEvent": "プロイセン王国成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0292",
+      "registeredYear": "1701",
+      "registeredEvent": "プロイセン王国成立"
+    },
+    {
+      "line": 293,
+      "inputYear": "1740",
+      "inputEvent": "オーストリア継承戦争開始",
+      "status": "existing",
+      "targetId": "yr-p219-017",
+      "registeredYear": "1740",
+      "registeredEvent": "オーストリア継承戦争"
+    },
+    {
+      "line": 294,
+      "inputYear": "1748",
+      "inputEvent": "オーストリア継承戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0294",
+      "registeredYear": "1748",
+      "registeredEvent": "オーストリア継承戦争終了"
+    },
+    {
+      "line": 295,
+      "inputYear": "1756",
+      "inputEvent": "七年戦争開始",
+      "status": "existing",
+      "targetId": "yr-p219-018",
+      "registeredYear": "1756",
+      "registeredEvent": "七年戦争はじまる"
+    },
+    {
+      "line": 296,
+      "inputYear": "1763",
+      "inputEvent": "七年戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0296",
+      "registeredYear": "1763",
+      "registeredEvent": "七年戦争終了"
+    },
+    {
+      "line": 297,
+      "inputYear": "1670",
+      "inputEvent": "ステンカ＝ラージンの乱勃発",
+      "status": "added",
+      "targetId": "yr-u20261208-0297",
+      "registeredYear": "1670",
+      "registeredEvent": "ステンカ＝ラージンの乱勃発"
+    },
+    {
+      "line": 298,
+      "inputYear": "1700",
+      "inputEvent": "北方戦争開始",
+      "status": "existing",
+      "targetId": "yr-p219-011",
+      "registeredYear": "1700",
+      "registeredEvent": "北方戦争はじまる"
+    },
+    {
+      "line": 299,
+      "inputYear": "1773",
+      "inputEvent": "プガチョフの乱勃発",
+      "status": "added",
+      "targetId": "yr-u20261208-0299",
+      "registeredYear": "1773",
+      "registeredEvent": "プガチョフの乱勃発"
+    },
+    {
+      "line": 300,
+      "inputYear": "1572",
+      "inputEvent": "ヤゲウォ朝滅亡し選挙王制に",
+      "status": "added",
+      "targetId": "yr-u20261208-0300",
+      "registeredYear": "1572",
+      "registeredEvent": "ヤゲウォ朝滅亡し選挙王制に"
+    },
+    {
+      "line": 301,
+      "inputYear": "1772",
+      "inputEvent": "第1次ポーランド分割",
+      "status": "existing",
+      "targetId": "yr-p219-025",
+      "registeredYear": "1772",
+      "registeredEvent": "第1回ポーランド分割"
+    },
+    {
+      "line": 302,
+      "inputYear": "1793",
+      "inputEvent": "第2次ポーランド分割",
+      "status": "existing",
+      "targetId": "yr-p219-044",
+      "registeredYear": "1793",
+      "registeredEvent": "第2回ポーランド分割"
+    },
+    {
+      "line": 303,
+      "inputYear": "1795",
+      "inputEvent": "第3次ポーランド分割",
+      "status": "existing",
+      "targetId": "yr-p219-047",
+      "registeredYear": "1795",
+      "registeredEvent": "第3回ポーランド分割"
+    },
+    {
+      "line": 304,
+      "inputYear": "1588",
+      "inputEvent": "アルマダ戦争",
+      "status": "existing",
+      "targetId": "yr-p218-044",
+      "registeredYear": "1588",
+      "registeredEvent": "英、無敵艦隊を撃破"
+    },
+    {
+      "line": 305,
+      "inputYear": "1600",
+      "inputEvent": "英東インド会社設立",
+      "status": "existing",
+      "targetId": "yr-p218-048",
+      "registeredYear": "1600",
+      "registeredEvent": "英の東インド会社設立"
+    },
+    {
+      "line": 306,
+      "inputYear": "1603",
+      "inputEvent": "ステュアート朝の成立",
+      "status": "existing",
+      "targetId": "yr-p218-050",
+      "registeredYear": "1603",
+      "registeredEvent": "ステュアート朝の成立（ジェームズ1世）"
+    },
+    {
+      "line": 307,
+      "inputYear": "1628",
+      "inputEvent": "権利の請願",
+      "status": "added",
+      "targetId": "yr-u20261208-0307",
+      "registeredYear": "1628",
+      "registeredEvent": "権利の請願"
+    },
+    {
+      "line": 308,
+      "inputYear": "1642",
+      "inputEvent": "ピューリタン革命",
+      "status": "added",
+      "targetId": "yr-u20261208-0308",
+      "registeredYear": "1642",
+      "registeredEvent": "イギリス内戦の勃発",
+      "note": "ピューリタン革命の開始1640年は既存項目を維持。提供表の1642年は内戦勃発として区別して追加。"
+    },
+    {
+      "line": 309,
+      "inputYear": "1645",
+      "inputEvent": "ネーズビーの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0309",
+      "registeredYear": "1645",
+      "registeredEvent": "ネーズビーの戦い"
+    },
+    {
+      "line": 310,
+      "inputYear": "1649",
+      "inputEvent": "英共和政成立",
+      "status": "existing",
+      "targetId": "yr-p218-065",
+      "registeredYear": "1649",
+      "registeredEvent": "チャールズ1世を処刑（共和政の開始）"
+    },
+    {
+      "line": 311,
+      "inputYear": "1651",
+      "inputEvent": "航海法",
+      "status": "existing",
+      "targetId": "yr-p218-066",
+      "registeredYear": "1651",
+      "registeredEvent": "航海法の制定"
+    },
+    {
+      "line": 312,
+      "inputYear": "1651",
+      "inputEvent": "リヴァイアサン刊行",
+      "status": "added",
+      "targetId": "yr-u20261208-0312",
+      "registeredYear": "1651",
+      "registeredEvent": "リヴァイアサン刊行"
+    },
+    {
+      "line": 313,
+      "inputYear": "1660",
+      "inputEvent": "王政復古",
+      "status": "added",
+      "targetId": "yr-u20261208-0313",
+      "registeredYear": "1660",
+      "registeredEvent": "王政復古"
+    },
+    {
+      "line": 314,
+      "inputYear": "1673",
+      "inputEvent": "審査法の成立",
+      "status": "existing",
+      "targetId": "yr-p219-004",
+      "registeredYear": "1673",
+      "registeredEvent": "審査法の制定"
+    },
+    {
+      "line": 315,
+      "inputYear": "1679",
+      "inputEvent": "人身保護法の成立",
+      "status": "existing",
+      "targetId": "yr-p219-005",
+      "registeredYear": "1679",
+      "registeredEvent": "人身保護法の制定"
+    },
+    {
+      "line": 316,
+      "inputYear": "1707",
+      "inputEvent": "大ブリテン王国の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0316",
+      "registeredYear": "1707",
+      "registeredEvent": "大ブリテン王国の成立"
+    },
+    {
+      "line": 317,
+      "inputYear": "1721",
+      "inputEvent": "ウォルポールが首相になる",
+      "status": "added",
+      "targetId": "yr-u20261208-0317",
+      "registeredYear": "1721",
+      "registeredEvent": "ウォルポールが首相になる"
+    },
+    {
+      "line": 318,
+      "inputYear": "1623",
+      "inputEvent": "アンボイナ事件",
+      "status": "existing",
+      "targetId": "yr-p218-057",
+      "registeredYear": "1623",
+      "registeredEvent": "アンボイナ事件"
+    },
+    {
+      "line": 319,
+      "inputYear": "1757",
+      "inputEvent": "プラッシーの戦い",
+      "status": "existing",
+      "targetId": "yr-p219-020",
+      "registeredYear": "1757",
+      "registeredEvent": "プラッシーの戦い"
+    },
+    {
+      "line": 320,
+      "inputYear": "1664",
+      "inputEvent": "ニューヨークと改称",
+      "status": "added",
+      "targetId": "yr-u20261208-0320",
+      "registeredYear": "1664",
+      "registeredEvent": "ニューヨークと改称"
+    },
+    {
+      "line": 321,
+      "inputYear": "1607",
+      "inputEvent": "ヴァージニア植民地成立",
+      "status": "existing",
+      "targetId": "yr-p218-051",
+      "registeredYear": "1607",
+      "registeredEvent": "ヴァージニア植民地の成立"
+    },
+    {
+      "line": 322,
+      "inputYear": "1620",
+      "inputEvent": "メイフラワー号がプリマスに到着",
+      "status": "existing",
+      "targetId": "yr-p218-056",
+      "registeredYear": "1620",
+      "registeredEvent": "ピューリタン、プリマス着"
+    },
+    {
+      "line": 323,
+      "inputYear": "1652",
+      "inputEvent": "英蘭戦争開始",
+      "status": "existing",
+      "targetId": "yr-p219-001",
+      "registeredYear": "1652",
+      "registeredEvent": "第1次英蘭戦争勃発"
+    },
+    {
+      "line": 324,
+      "inputYear": "1674",
+      "inputEvent": "英蘭戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0324",
+      "registeredYear": "1674",
+      "registeredEvent": "第3次英蘭戦争の終結",
+      "note": "英蘭戦争全体の終期として提供された年。第1次の開戦1652年とは別項目。"
+    },
+    {
+      "line": 325,
+      "inputYear": "1608",
+      "inputEvent": "フランスのケベック植民地成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0325",
+      "registeredYear": "1608",
+      "registeredEvent": "フランスのケベック植民地成立"
+    },
+    {
+      "line": 326,
+      "inputYear": "1763",
+      "inputEvent": "フレンチ＝インディアン戦争のパリ条約",
+      "status": "existing",
+      "targetId": "yr-p219-021",
+      "registeredYear": "1763",
+      "registeredEvent": "パリ条約（七年戦争の講和）"
+    },
+    {
+      "line": 327,
+      "inputYear": "1733",
+      "inputEvent": "ジョン＝ケイが飛び杼発明",
+      "status": "existing",
+      "targetId": "yr-p219-016",
+      "registeredYear": "1733",
+      "registeredEvent": "ジョン・ケイの飛び杼"
+    },
+    {
+      "line": 328,
+      "inputYear": "1779",
+      "inputEvent": "ミュール紡績機発明",
+      "status": "added",
+      "targetId": "yr-u20261208-0328",
+      "registeredYear": "1779",
+      "registeredEvent": "ミュール紡績機発明"
+    },
+    {
+      "line": 329,
+      "inputYear": "1807",
+      "inputEvent": "フルトンが蒸気船発明",
+      "status": "existing",
+      "targetId": "yr-p219-061",
+      "registeredYear": "1807",
+      "registeredEvent": "フルトン、蒸気船を実用化"
+    },
+    {
+      "line": 330,
+      "inputYear": "1830",
+      "inputEvent": "マンチェスター・リヴァプール間鉄道開通",
+      "status": "existing",
+      "targetId": "yr-p220-022",
+      "registeredYear": "1830",
+      "registeredEvent": "マンチェスターとリヴァプール間営業運転開始"
+    },
+    {
+      "line": 331,
+      "inputYear": "1833",
+      "inputEvent": "一般工場法成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0331",
+      "registeredYear": "1833",
+      "registeredEvent": "一般工場法成立"
+    },
+    {
+      "line": 333,
+      "inputYear": "1765",
+      "inputEvent": "印紙法の成立",
+      "status": "existing",
+      "targetId": "yr-p219-022",
+      "registeredYear": "1765",
+      "registeredEvent": "印紙法の制定"
+    },
+    {
+      "line": 334,
+      "inputYear": "1773",
+      "inputEvent": "茶法の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0334",
+      "registeredYear": "1773",
+      "registeredEvent": "茶法の成立"
+    },
+    {
+      "line": 335,
+      "inputYear": "1774",
+      "inputEvent": "第1回大陸会議",
+      "status": "existing",
+      "targetId": "yr-p219-027",
+      "registeredYear": "1774",
+      "registeredEvent": "第1回大陸会議"
+    },
+    {
+      "line": 336,
+      "inputYear": "1775",
+      "inputEvent": "アメリカ独立戦争開始",
+      "status": "existing",
+      "targetId": "yr-p219-028",
+      "registeredYear": "1775",
+      "registeredEvent": "アメリカ独立戦争"
+    },
+    {
+      "line": 337,
+      "inputYear": "1776",
+      "inputEvent": "独立宣言",
+      "status": "existing",
+      "targetId": "yr-p219-029",
+      "registeredYear": "1776",
+      "registeredEvent": "アメリカ独立宣言"
+    },
+    {
+      "line": 338,
+      "inputYear": "1776",
+      "inputEvent": "コモン＝センス刊行",
+      "status": "added",
+      "targetId": "yr-u20261208-0338",
+      "registeredYear": "1776",
+      "registeredEvent": "コモン＝センス刊行"
+    },
+    {
+      "line": 339,
+      "inputYear": "1777",
+      "inputEvent": "サラトガの戦い",
+      "status": "added",
+      "targetId": "yr-u20261208-0339",
+      "registeredYear": "1777",
+      "registeredEvent": "サラトガの戦い"
+    },
+    {
+      "line": 340,
+      "inputYear": "1781",
+      "inputEvent": "ヨークタウンの戦い",
+      "status": "existing",
+      "targetId": "yr-p219-031",
+      "registeredYear": "1781",
+      "registeredEvent": "ヨークタウンの戦い"
+    },
+    {
+      "line": 341,
+      "inputYear": "1783",
+      "inputEvent": "アメリカ独立戦争のパリ条約",
+      "status": "existing",
+      "targetId": "yr-p219-033",
+      "registeredYear": "1783",
+      "registeredEvent": "パリ条約（アメリカ独立承認）"
+    },
+    {
+      "line": 342,
+      "inputYear": "1787",
+      "inputEvent": "合衆国憲法の制定",
+      "status": "existing",
+      "targetId": "yr-p219-035",
+      "registeredYear": "1787",
+      "registeredEvent": "合衆国憲法の制定"
+    },
+    {
+      "line": 343,
+      "inputYear": "1789",
+      "inputEvent": "ワシントン大統領就任",
+      "status": "added",
+      "targetId": "yr-u20261208-0343",
+      "registeredYear": "1789",
+      "registeredEvent": "ワシントン大統領就任"
+    },
+    {
+      "line": 345,
+      "inputYear": "1789",
+      "inputEvent": "三部会招集",
+      "status": "added",
+      "targetId": "yr-u20261208-0345",
+      "registeredYear": "1789",
+      "registeredEvent": "三部会招集"
+    },
+    {
+      "line": 346,
+      "inputYear": "1789",
+      "inputEvent": "フランス革命開始",
+      "status": "existing",
+      "targetId": "yr-p219-038",
+      "registeredYear": "1789",
+      "registeredEvent": "フランス革命"
+    },
+    {
+      "line": 347,
+      "inputYear": "1791",
+      "inputEvent": "ヴァレンヌ逃亡事件",
+      "status": "existing",
+      "targetId": "yr-p219-039",
+      "registeredYear": "1791",
+      "registeredEvent": "ヴァレンヌ逃亡事件"
+    },
+    {
+      "line": 348,
+      "inputYear": "1792",
+      "inputEvent": "フランス革命戦争勃発",
+      "status": "existing",
+      "targetId": "yr-p219-043",
+      "registeredYear": "1792",
+      "registeredEvent": "仏、墺に宣戦"
+    },
+    {
+      "line": 349,
+      "inputYear": "1792",
+      "inputEvent": "国民公会（第1共和政）の成立",
+      "status": "existing",
+      "targetId": "yr-p219-042",
+      "registeredYear": "1792",
+      "registeredEvent": "国民公会（第一共和政）"
+    },
+    {
+      "line": 350,
+      "inputYear": "1793",
+      "inputEvent": "ルイ16世処刑",
+      "status": "added",
+      "targetId": "yr-u20261208-0350",
+      "registeredYear": "1793",
+      "registeredEvent": "ルイ16世処刑"
+    },
+    {
+      "line": 351,
+      "inputYear": "1795",
+      "inputEvent": "総裁政府成立",
+      "status": "existing",
+      "targetId": "yr-p219-046",
+      "registeredYear": "1795",
+      "registeredEvent": "総裁政府の成立"
+    },
+    {
+      "line": 352,
+      "inputYear": "1804",
+      "inputEvent": "ナポレオン法典の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0352",
+      "registeredYear": "1804",
+      "registeredEvent": "ナポレオン法典の制定"
+    },
+    {
+      "line": 353,
+      "inputYear": "1804",
+      "inputEvent": "第1帝政成立",
+      "status": "existing",
+      "targetId": "yr-p219-054",
+      "registeredYear": "1804",
+      "registeredEvent": "ナポレオン、皇帝即位"
+    },
+    {
+      "line": 354,
+      "inputYear": "1805",
+      "inputEvent": "トラファルガーの海戦",
+      "status": "existing",
+      "targetId": "yr-p219-056",
+      "registeredYear": "1805",
+      "registeredEvent": "トラファルガーの海戦"
+    },
+    {
+      "line": 355,
+      "inputYear": "1805",
+      "inputEvent": "アウステルリッツの戦い",
+      "status": "existing",
+      "targetId": "yr-p219-055",
+      "registeredYear": "1805",
+      "registeredEvent": "アウステルリッツの三帝会戦"
+    },
+    {
+      "line": 356,
+      "inputYear": "1806",
+      "inputEvent": "ライン同盟の成立",
+      "status": "existing",
+      "targetId": "yr-p219-059",
+      "registeredYear": "1806",
+      "registeredEvent": "ライン同盟の結成（神聖ローマ帝国消滅）"
+    },
+    {
+      "line": 357,
+      "inputYear": "1806",
+      "inputEvent": "大陸封鎖令",
+      "status": "existing",
+      "targetId": "yr-p219-058",
+      "registeredYear": "1806",
+      "registeredEvent": "大陸封鎖令"
+    },
+    {
+      "line": 358,
+      "inputYear": "1812",
+      "inputEvent": "ロシア遠征",
+      "status": "existing",
+      "targetId": "yr-p219-062",
+      "registeredYear": "1812",
+      "registeredEvent": "ナポレオン、ロシア遠征"
+    },
+    {
+      "line": 359,
+      "inputYear": "1813",
+      "inputEvent": "ライプツィヒの戦い",
+      "status": "existing",
+      "targetId": "yr-p220-001",
+      "registeredYear": "1813",
+      "registeredEvent": "ライプツィヒの戦い"
+    },
+    {
+      "line": 360,
+      "inputYear": "1815",
+      "inputEvent": "ワーテルローの戦い",
+      "status": "existing",
+      "targetId": "yr-p220-007",
+      "registeredYear": "1815",
+      "registeredEvent": "ワーテルローの戦い"
+    },
+    {
+      "line": 361,
+      "inputYear": "1815",
+      "inputEvent": "ウィーン議定書",
+      "status": "added",
+      "targetId": "yr-u20261208-0361",
+      "registeredYear": "1815",
+      "registeredEvent": "ウィーン議定書"
+    },
+    {
+      "line": 362,
+      "inputYear": "1804",
+      "inputEvent": "ハイチ独立",
+      "status": "added",
+      "targetId": "yr-u20261208-0362",
+      "registeredYear": "1804",
+      "registeredEvent": "ハイチ独立"
+    },
+    {
+      "line": 363,
+      "inputYear": "1821",
+      "inputEvent": "メキシコ独立",
+      "status": "existing",
+      "targetId": "yr-p220-011",
+      "registeredYear": "1821",
+      "registeredEvent": "メキシコ独立"
+    },
+    {
+      "line": 364,
+      "inputYear": "1822",
+      "inputEvent": "ブラジル独立",
+      "status": "existing",
+      "targetId": "yr-p220-012",
+      "registeredYear": "1822",
+      "registeredEvent": "ブラジル独立"
+    },
+    {
+      "line": 365,
+      "inputYear": "1821",
+      "inputEvent": "ギリシア独立戦争の開始",
+      "status": "existing",
+      "targetId": "yr-p220-010",
+      "registeredYear": "1821",
+      "registeredEvent": "ギリシア独立戦争"
+    },
+    {
+      "line": 366,
+      "inputYear": "1830",
+      "inputEvent": "フランスがアルジェリア出兵",
+      "status": "existing",
+      "targetId": "yr-p220-019",
+      "registeredYear": "1830",
+      "registeredEvent": "アルジェリア遠征"
+    },
+    {
+      "line": 367,
+      "inputYear": "1848",
+      "inputEvent": "フランス4月普通選挙",
+      "status": "added",
+      "targetId": "yr-u20261208-0367",
+      "registeredYear": "1848",
+      "registeredEvent": "フランス4月普通選挙"
+    },
+    {
+      "line": 368,
+      "inputYear": "1848",
+      "inputEvent": "フランス6月蜂起",
+      "status": "added",
+      "targetId": "yr-u20261208-0368",
+      "registeredYear": "1848",
+      "registeredEvent": "フランス6月蜂起"
+    },
+    {
+      "line": 369,
+      "inputYear": "1848",
+      "inputEvent": "諸国民の春",
+      "status": "added",
+      "targetId": "yr-u20261208-0369",
+      "registeredYear": "1848",
+      "registeredEvent": "諸国民の春"
+    },
+    {
+      "line": 370,
+      "inputYear": "1849",
+      "inputEvent": "マッツィーニがローマ共和国樹立",
+      "status": "added",
+      "targetId": "yr-u20261208-0370",
+      "registeredYear": "1849",
+      "registeredEvent": "マッツィーニがローマ共和国樹立"
+    },
+    {
+      "line": 371,
+      "inputYear": "1828",
+      "inputEvent": "審査法廃止",
+      "status": "existing",
+      "targetId": "yr-p220-016",
+      "registeredYear": "1828",
+      "registeredEvent": "審査法の廃止"
+    },
+    {
+      "line": 372,
+      "inputYear": "1833",
+      "inputEvent": "英東インド会社中国貿易独占権廃止",
+      "status": "added",
+      "targetId": "yr-u20261208-0372",
+      "registeredYear": "1833",
+      "registeredEvent": "英東インド会社中国貿易独占権廃止"
+    },
+    {
+      "line": 373,
+      "inputYear": "1846",
+      "inputEvent": "穀物法廃止",
+      "status": "existing",
+      "targetId": "yr-p220-028",
+      "registeredYear": "1846",
+      "registeredEvent": "穀物法の廃止"
+    },
+    {
+      "line": 374,
+      "inputYear": "1849",
+      "inputEvent": "航海法廃止",
+      "status": "existing",
+      "targetId": "yr-p220-034",
+      "registeredYear": "1849",
+      "registeredEvent": "航海法の廃止"
+    },
+    {
+      "line": 375,
+      "inputYear": "1832",
+      "inputEvent": "英第1回選挙法改正",
+      "status": "existing",
+      "targetId": "yr-p220-023",
+      "registeredYear": "1832",
+      "registeredEvent": "第1回選挙法改正"
+    },
+    {
+      "line": 376,
+      "inputYear": "1867",
+      "inputEvent": "英第2回選挙法改正",
+      "status": "existing",
+      "targetId": "yr-p220-057",
+      "registeredYear": "1867",
+      "registeredEvent": "第2回選挙法改正"
+    },
+    {
+      "line": 377,
+      "inputYear": "1884",
+      "inputEvent": "英第3回選挙法改正",
+      "status": "existing",
+      "targetId": "yr-p221-006",
+      "registeredYear": "1884",
+      "registeredEvent": "第3回選挙法改正"
+    },
+    {
+      "line": 378,
+      "inputYear": "1875",
+      "inputEvent": "スエズ運河会社株買収",
+      "status": "existing",
+      "targetId": "yr-p220-067",
+      "registeredYear": "1875",
+      "registeredEvent": "スエズ運河の株を買収（英・ディズレーリ）"
+    },
+    {
+      "line": 379,
+      "inputYear": "1877",
+      "inputEvent": "英領インド帝国の成立",
+      "status": "existing",
+      "targetId": "yr-p220-069",
+      "registeredYear": "1877",
+      "registeredEvent": "インド帝国の成立"
+    },
+    {
+      "line": 380,
+      "inputYear": "1878",
+      "inputEvent": "ベルリン会議",
+      "status": "existing",
+      "targetId": "yr-p220-072",
+      "registeredYear": "1878",
+      "registeredEvent": "ベルリン会議（露土戦争後）"
+    },
+    {
+      "line": 381,
+      "inputYear": "1881",
+      "inputEvent": "ウラービー運動の始まり",
+      "status": "existing",
+      "targetId": "yr-p221-002",
+      "registeredYear": "1881",
+      "registeredEvent": "ウラービー運動"
+    },
+    {
+      "line": 382,
+      "inputYear": "1829",
+      "inputEvent": "英カトリック教徒解放法",
+      "status": "existing",
+      "targetId": "yr-p220-018",
+      "registeredYear": "1829",
+      "registeredEvent": "カトリック教徒解放法"
+    },
+    {
+      "line": 383,
+      "inputYear": "1852",
+      "inputEvent": "フランス第二帝政開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0383",
+      "registeredYear": "1852",
+      "registeredEvent": "フランス第二帝政開始"
+    },
+    {
+      "line": 384,
+      "inputYear": "1870",
+      "inputEvent": "普仏戦争開始",
+      "status": "existing",
+      "targetId": "yr-p220-063",
+      "registeredYear": "1870",
+      "registeredEvent": "普仏戦争"
+    },
+    {
+      "line": 385,
+      "inputYear": "1871",
+      "inputEvent": "パリ＝コミューンの成立",
+      "status": "existing",
+      "targetId": "yr-p220-065",
+      "registeredYear": "1871",
+      "registeredEvent": "パリ＝コミューン"
+    },
+    {
+      "line": 386,
+      "inputYear": "1875",
+      "inputEvent": "フランス第三共和国憲法",
+      "status": "added",
+      "targetId": "yr-u20261208-0386",
+      "registeredYear": "1875",
+      "registeredEvent": "フランス第三共和国憲法"
+    },
+    {
+      "line": 387,
+      "inputYear": "1859",
+      "inputEvent": "イタリア統一戦争開始",
+      "status": "existing",
+      "targetId": "yr-p220-045",
+      "registeredYear": "1859",
+      "registeredEvent": "イタリア統一戦争"
+    },
+    {
+      "line": 388,
+      "inputYear": "1859",
+      "inputEvent": "ロンバルディア併合",
+      "status": "added",
+      "targetId": "yr-u20261208-0388",
+      "registeredYear": "1859",
+      "registeredEvent": "ロンバルディア併合"
+    },
+    {
+      "line": 389,
+      "inputYear": "1861",
+      "inputEvent": "イタリア王国建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0389",
+      "registeredYear": "1861",
+      "registeredEvent": "イタリア王国建国"
+    },
+    {
+      "line": 390,
+      "inputYear": "1866",
+      "inputEvent": "ヴェネツィア併合",
+      "status": "added",
+      "targetId": "yr-u20261208-0390",
+      "registeredYear": "1866",
+      "registeredEvent": "ヴェネツィア併合"
+    },
+    {
+      "line": 391,
+      "inputYear": "1870",
+      "inputEvent": "教皇領併合",
+      "status": "added",
+      "targetId": "yr-u20261208-0391",
+      "registeredYear": "1870",
+      "registeredEvent": "教皇領併合"
+    },
+    {
+      "line": 392,
+      "inputYear": "1871",
+      "inputEvent": "ローマ遷都",
+      "status": "added",
+      "targetId": "yr-u20261208-0392",
+      "registeredYear": "1871",
+      "registeredEvent": "ローマ遷都"
+    },
+    {
+      "line": 393,
+      "inputYear": "1834",
+      "inputEvent": "ドイツ関税同盟発足",
+      "status": "existing",
+      "targetId": "yr-p220-024",
+      "registeredYear": "1834",
+      "registeredEvent": "ドイツ関税同盟"
+    },
+    {
+      "line": 394,
+      "inputYear": "1848",
+      "inputEvent": "フランクフルト国民議会で小ドイツ主義勝利",
+      "status": "added",
+      "targetId": "yr-u20261208-0394",
+      "registeredYear": "1849",
+      "registeredEvent": "フランクフルト国民議会による小ドイツ主義の憲法採択",
+      "note": "提供文の1848年は議会開催年。小ドイツ主義の憲法採択は1849年として補正。"
+    },
+    {
+      "line": 395,
+      "inputYear": "1866",
+      "inputEvent": "普墺戦争",
+      "status": "existing",
+      "targetId": "yr-p220-053",
+      "registeredYear": "1866",
+      "registeredEvent": "普墺戦争はじまる"
+    },
+    {
+      "line": 396,
+      "inputYear": "1867",
+      "inputEvent": "北ドイツ連邦の成立",
+      "status": "existing",
+      "targetId": "yr-p220-056",
+      "registeredYear": "1867",
+      "registeredEvent": "北ドイツ連邦の成立"
+    },
+    {
+      "line": 397,
+      "inputYear": "1871",
+      "inputEvent": "ドイツ帝国の成立",
+      "status": "existing",
+      "targetId": "yr-p220-064",
+      "registeredYear": "1871",
+      "registeredEvent": "ドイツ帝国の成立"
+    },
+    {
+      "line": 398,
+      "inputYear": "1875",
+      "inputEvent": "ドイツ社会主義労働者党の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0398",
+      "registeredYear": "1875",
+      "registeredEvent": "ドイツ社会主義労働者党の成立"
+    },
+    {
+      "line": 399,
+      "inputYear": "1878",
+      "inputEvent": "社会主義者鎮圧法の制定",
+      "status": "added",
+      "targetId": "yr-u20261208-0399",
+      "registeredYear": "1878",
+      "registeredEvent": "社会主義者鎮圧法の制定"
+    },
+    {
+      "line": 400,
+      "inputYear": "1867",
+      "inputEvent": "オーストリア＝ハンガリー帝国の成立",
+      "status": "existing",
+      "targetId": "yr-p220-054",
+      "registeredYear": "1867",
+      "registeredEvent": "オーストリア＝ハンガリー二重帝国成立"
+    },
+    {
+      "line": 401,
+      "inputYear": "1873",
+      "inputEvent": "三帝同盟の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0401",
+      "registeredYear": "1873",
+      "registeredEvent": "三帝同盟の成立"
+    },
+    {
+      "line": 402,
+      "inputYear": "1881",
+      "inputEvent": "フランスがチュニジアを保護国化",
+      "status": "existing",
+      "targetId": "yr-p221-003",
+      "registeredYear": "1881",
+      "registeredEvent": "仏、チュニジアを保護国化"
+    },
+    {
+      "line": 403,
+      "inputYear": "1882",
+      "inputEvent": "三国同盟（独墺伊）成立",
+      "status": "existing",
+      "targetId": "yr-p221-004",
+      "registeredYear": "1882",
+      "registeredEvent": "三国同盟の成立"
+    },
+    {
+      "line": 404,
+      "inputYear": "1853",
+      "inputEvent": "クリミア戦争開始",
+      "status": "existing",
+      "targetId": "yr-p220-038",
+      "registeredYear": "1853",
+      "registeredEvent": "クリミア戦争"
+    },
+    {
+      "line": 405,
+      "inputYear": "1856",
+      "inputEvent": "クリミア戦争終了",
+      "status": "existing",
+      "targetId": "yr-p220-041",
+      "registeredYear": "1856",
+      "registeredEvent": "パリ条約（クリミア戦争講和）"
+    },
+    {
+      "line": 406,
+      "inputYear": "1861",
+      "inputEvent": "農奴解放令",
+      "status": "existing",
+      "targetId": "yr-p220-049",
+      "registeredYear": "1861",
+      "registeredEvent": "ロシア、農奴解放令"
+    },
+    {
+      "line": 407,
+      "inputYear": "1881",
+      "inputEvent": "アレクサンドル2世暗殺",
+      "status": "added",
+      "targetId": "yr-u20261208-0407",
+      "registeredYear": "1881",
+      "registeredEvent": "アレクサンドル2世暗殺"
+    },
+    {
+      "line": 408,
+      "inputYear": "1829",
+      "inputEvent": "アドリアノープル条約",
+      "status": "existing",
+      "targetId": "yr-p220-017",
+      "registeredYear": "1829",
+      "registeredEvent": "アドリアノープル条約"
+    },
+    {
+      "line": 409,
+      "inputYear": "1831",
+      "inputEvent": "第1次エジプト＝トルコ戦争開戦",
+      "status": "added",
+      "targetId": "yr-u20261208-0409",
+      "registeredYear": "1831",
+      "registeredEvent": "第1次エジプト＝トルコ戦争開戦"
+    },
+    {
+      "line": 410,
+      "inputYear": "1877",
+      "inputEvent": "ロシア＝トルコ（露土）戦争勃発",
+      "status": "existing",
+      "targetId": "yr-p220-070",
+      "registeredYear": "1877",
+      "registeredEvent": "露土戦争"
+    },
+    {
+      "line": 411,
+      "inputYear": "1878",
+      "inputEvent": "サン＝ステファノ条約",
+      "status": "existing",
+      "targetId": "yr-p220-071",
+      "registeredYear": "1878",
+      "registeredEvent": "サン＝ステファノ条約"
+    },
+    {
+      "line": 412,
+      "inputYear": "1878",
+      "inputEvent": "ベルリン条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0412",
+      "registeredYear": "1878",
+      "registeredEvent": "ベルリン条約"
+    },
+    {
+      "line": 413,
+      "inputYear": "1864",
+      "inputEvent": "第1インターナショナルの成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0413",
+      "registeredYear": "1864",
+      "registeredEvent": "第1インターナショナルの成立"
+    },
+    {
+      "line": 414,
+      "inputYear": "1889",
+      "inputEvent": "第2インターナショナルの成立",
+      "status": "existing",
+      "targetId": "yr-p221-012",
+      "registeredYear": "1889",
+      "registeredEvent": "第2インターナショナル結成"
+    },
+    {
+      "line": 415,
+      "inputYear": "1863",
+      "inputEvent": "国際赤十字社の設立",
+      "status": "added",
+      "targetId": "yr-u20261208-0415",
+      "registeredYear": "1863",
+      "registeredEvent": "赤十字国際委員会の前身設立",
+      "note": "1863年の組織成立。1864年の赤十字条約と区別。"
+    },
+    {
+      "line": 416,
+      "inputYear": "1863",
+      "inputEvent": "ロンドン地下鉄開通",
+      "status": "added",
+      "targetId": "yr-u20261208-0416",
+      "registeredYear": "1863",
+      "registeredEvent": "ロンドン地下鉄開通"
+    },
+    {
+      "line": 417,
+      "inputYear": "1812",
+      "inputEvent": "米英戦争開戦",
+      "status": "existing",
+      "targetId": "yr-p219-063",
+      "registeredYear": "1812",
+      "registeredEvent": "米英戦争"
+    },
+    {
+      "line": 418,
+      "inputYear": "1823",
+      "inputEvent": "モンロー教書（宣言）",
+      "status": "existing",
+      "targetId": "yr-p220-013",
+      "registeredYear": "1823",
+      "registeredEvent": "モンロー教書の発表"
+    },
+    {
+      "line": 420,
+      "inputYear": "1803",
+      "inputEvent": "合衆国がルイジアナを買収",
+      "status": "added",
+      "targetId": "yr-u20261208-0420",
+      "registeredYear": "1803",
+      "registeredEvent": "合衆国がルイジアナを買収"
+    },
+    {
+      "line": 421,
+      "inputYear": "1819",
+      "inputEvent": "フロリダを買収",
+      "status": "added",
+      "targetId": "yr-u20261208-0421",
+      "registeredYear": "1819",
+      "registeredEvent": "フロリダを買収"
+    },
+    {
+      "line": 422,
+      "inputYear": "1845",
+      "inputEvent": "テキサスを併合",
+      "status": "added",
+      "targetId": "yr-u20261208-0422",
+      "registeredYear": "1845",
+      "registeredEvent": "テキサスを併合"
+    },
+    {
+      "line": 423,
+      "inputYear": "1846",
+      "inputEvent": "オレゴンを併合",
+      "status": "added",
+      "targetId": "yr-u20261208-0423",
+      "registeredYear": "1846",
+      "registeredEvent": "オレゴンを併合"
+    },
+    {
+      "line": 424,
+      "inputYear": "1848",
+      "inputEvent": "カリフォルニアを獲得",
+      "status": "added",
+      "targetId": "yr-u20261208-0424",
+      "registeredYear": "1848",
+      "registeredEvent": "カリフォルニアを獲得"
+    },
+    {
+      "line": 425,
+      "inputYear": "1820",
+      "inputEvent": "ミズーリ協定締結",
+      "status": "existing",
+      "targetId": "yr-p220-009",
+      "registeredYear": "1820",
+      "registeredEvent": "ミズーリ協定を締結"
+    },
+    {
+      "line": 426,
+      "inputYear": "1854",
+      "inputEvent": "カンザス・ネブラスカ法成立",
+      "status": "existing",
+      "targetId": "yr-p220-039",
+      "registeredYear": "1854",
+      "registeredEvent": "カンザス・ネブラスカ法"
+    },
+    {
+      "line": 427,
+      "inputYear": "1861",
+      "inputEvent": "南北戦争開始",
+      "status": "existing",
+      "targetId": "yr-p220-048",
+      "registeredYear": "1861",
+      "registeredEvent": "南北戦争"
+    },
+    {
+      "line": 428,
+      "inputYear": "1865",
+      "inputEvent": "南北戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0428",
+      "registeredYear": "1865",
+      "registeredEvent": "南北戦争終了"
+    },
+    {
+      "line": 429,
+      "inputYear": "1862",
+      "inputEvent": "ホームステッド法の成立",
+      "status": "existing",
+      "targetId": "yr-p220-051",
+      "registeredYear": "1862",
+      "registeredEvent": "ホームステッド法"
+    },
+    {
+      "line": 430,
+      "inputYear": "1863",
+      "inputEvent": "奴隷解放宣言",
+      "status": "existing",
+      "targetId": "yr-p220-052",
+      "registeredYear": "1863",
+      "registeredEvent": "奴隷解放宣言"
+    },
+    {
+      "line": 431,
+      "inputYear": "1854",
+      "inputEvent": "日米和親条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0431",
+      "registeredYear": "1854",
+      "registeredEvent": "日米和親条約"
+    },
+    {
+      "line": 432,
+      "inputYear": "1867",
+      "inputEvent": "アラスカ買収",
+      "status": "added",
+      "targetId": "yr-u20261208-0432",
+      "registeredYear": "1867",
+      "registeredEvent": "アラスカ買収"
+    },
+    {
+      "line": 433,
+      "inputYear": "1683",
+      "inputEvent": "第2次ウィーン包囲",
+      "status": "existing",
+      "targetId": "yr-p219-006",
+      "registeredYear": "1683",
+      "registeredEvent": "第2次ウィーン包囲"
+    },
+    {
+      "line": 434,
+      "inputYear": "1699",
+      "inputEvent": "カルロヴィッツ条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0434",
+      "registeredYear": "1699",
+      "registeredEvent": "カルロヴィッツ条約"
+    },
+    {
+      "line": 435,
+      "inputYear": "1869",
+      "inputEvent": "スエズ運河開通",
+      "status": "existing",
+      "targetId": "yr-p220-061",
+      "registeredYear": "1869",
+      "registeredEvent": "スエズ運河の開通"
+    },
+    {
+      "line": 436,
+      "inputYear": "1839",
+      "inputEvent": "タンジマートの始まり",
+      "status": "existing",
+      "targetId": "yr-p220-025",
+      "registeredYear": "1839",
+      "registeredEvent": "タンジマートを開始"
+    },
+    {
+      "line": 437,
+      "inputYear": "1876",
+      "inputEvent": "ミドハト憲法制定",
+      "status": "existing",
+      "targetId": "yr-p220-068",
+      "registeredYear": "1876",
+      "registeredEvent": "ミドハト憲法の制定"
+    },
+    {
+      "line": 438,
+      "inputYear": "1796",
+      "inputEvent": "カージャール朝開始",
+      "status": "existing",
+      "targetId": "yr-p219-048",
+      "registeredYear": "1796",
+      "registeredEvent": "カージャール朝の成立"
+    },
+    {
+      "line": 439,
+      "inputYear": "1925",
+      "inputEvent": "カージャール朝終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0439",
+      "registeredYear": "1925",
+      "registeredEvent": "カージャール朝終了"
+    },
+    {
+      "line": 440,
+      "inputYear": "1828",
+      "inputEvent": "トルコマンチャーイ条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0440",
+      "registeredYear": "1828",
+      "registeredEvent": "トルコマンチャーイ条約"
+    },
+    {
+      "line": 441,
+      "inputYear": "1848",
+      "inputEvent": "バーブ教徒の乱勃発",
+      "status": "existing",
+      "targetId": "yr-p220-033",
+      "registeredYear": "1848",
+      "registeredEvent": "バーブ教徒の乱"
+    },
+    {
+      "line": 442,
+      "inputYear": "1880",
+      "inputEvent": "英がアフガニスタン保護国化",
+      "status": "added",
+      "targetId": "yr-u20261208-0442",
+      "registeredYear": "1880",
+      "registeredEvent": "英がアフガニスタン保護国化"
+    },
+    {
+      "line": 443,
+      "inputYear": "1919",
+      "inputEvent": "アフガニスタンが英から独立",
+      "status": "added",
+      "targetId": "yr-u20261208-0443",
+      "registeredYear": "1919",
+      "registeredEvent": "アフガニスタンが英から独立"
+    },
+    {
+      "line": 444,
+      "inputYear": "1858",
+      "inputEvent": "ムガル朝滅亡",
+      "status": "added",
+      "targetId": "yr-u20261208-0444",
+      "registeredYear": "1858",
+      "registeredEvent": "ムガル朝滅亡"
+    },
+    {
+      "line": 445,
+      "inputYear": "1619",
+      "inputEvent": "オランダがバタヴィア建設",
+      "status": "added",
+      "targetId": "yr-u20261208-0445",
+      "registeredYear": "1619",
+      "registeredEvent": "オランダがバタヴィア建設"
+    },
+    {
+      "line": 446,
+      "inputYear": "1623",
+      "inputEvent": "アンボイナ事件",
+      "status": "existing",
+      "targetId": "yr-p218-057",
+      "registeredYear": "1623",
+      "registeredEvent": "アンボイナ事件"
+    },
+    {
+      "line": 447,
+      "inputYear": "1830",
+      "inputEvent": "ジャワ戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0447",
+      "registeredYear": "1830",
+      "registeredEvent": "ジャワ戦争終了"
+    },
+    {
+      "line": 448,
+      "inputYear": "1886",
+      "inputEvent": "英がビルマを英印に編入",
+      "status": "added",
+      "targetId": "yr-u20261208-0448",
+      "registeredYear": "1886",
+      "registeredEvent": "英がビルマを英印に編入"
+    },
+    {
+      "line": 449,
+      "inputYear": "1895",
+      "inputEvent": "英領マレー連合州成立",
+      "status": "existing",
+      "targetId": "yr-p221-019",
+      "registeredYear": "1895",
+      "registeredEvent": "マレー連合州"
+    },
+    {
+      "line": 450,
+      "inputYear": "1862",
+      "inputEvent": "サイゴン条約",
+      "status": "existing",
+      "targetId": "yr-p220-050",
+      "registeredYear": "1862",
+      "registeredEvent": "サイゴン条約"
+    },
+    {
+      "line": 451,
+      "inputYear": "1883",
+      "inputEvent": "第1次ユエ条約",
+      "status": "existing",
+      "targetId": "yr-p221-005",
+      "registeredYear": "1883",
+      "registeredEvent": "ユエ条約"
+    },
+    {
+      "line": 452,
+      "inputYear": "1884",
+      "inputEvent": "第2次ユエ条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0452",
+      "registeredYear": "1884",
+      "registeredEvent": "第2次ユエ条約"
+    },
+    {
+      "line": 453,
+      "inputYear": "1885",
+      "inputEvent": "清仏戦争の天津条約",
+      "status": "existing",
+      "targetId": "yr-p221-009",
+      "registeredYear": "1885",
+      "registeredEvent": "天津条約（清仏戦争後）"
+    },
+    {
+      "line": 454,
+      "inputYear": "1887",
+      "inputEvent": "フランス領インドシナ連邦成立",
+      "status": "existing",
+      "targetId": "yr-p221-010",
+      "registeredYear": "1887",
+      "registeredEvent": "インドシナ連邦の成立"
+    },
+    {
+      "line": 455,
+      "inputYear": "1899",
+      "inputEvent": "仏印にラオス編入",
+      "status": "existing",
+      "targetId": "yr-p221-028",
+      "registeredYear": "1899",
+      "registeredEvent": "ラオス、仏印に編入"
+    },
+    {
+      "line": 457,
+      "inputYear": "1796",
+      "inputEvent": "白蓮教徒の乱勃発",
+      "status": "added",
+      "targetId": "yr-u20261208-0457",
+      "registeredYear": "1796",
+      "registeredEvent": "白蓮教徒の乱勃発"
+    },
+    {
+      "line": 458,
+      "inputYear": "1793",
+      "inputEvent": "英マカートニー派遣",
+      "status": "added",
+      "targetId": "yr-u20261208-0458",
+      "registeredYear": "1793",
+      "registeredEvent": "英マカートニー派遣"
+    },
+    {
+      "line": 459,
+      "inputYear": "1816",
+      "inputEvent": "英アマースト派遣",
+      "status": "added",
+      "targetId": "yr-u20261208-0459",
+      "registeredYear": "1816",
+      "registeredEvent": "英アマースト派遣"
+    },
+    {
+      "line": 460,
+      "inputYear": "1839",
+      "inputEvent": "林則徐が欽差大臣として広州入り",
+      "status": "added",
+      "targetId": "yr-u20261208-0460",
+      "registeredYear": "1839",
+      "registeredEvent": "林則徐が欽差大臣として広州入り"
+    },
+    {
+      "line": 461,
+      "inputYear": "1840",
+      "inputEvent": "アヘン戦争開始",
+      "status": "existing",
+      "targetId": "yr-p220-026",
+      "registeredYear": "1840",
+      "registeredEvent": "アヘン戦争はじまる"
+    },
+    {
+      "line": 462,
+      "inputYear": "1842",
+      "inputEvent": "アヘン戦争の南京条約",
+      "status": "existing",
+      "targetId": "yr-p220-027",
+      "registeredYear": "1842",
+      "registeredEvent": "南京条約"
+    },
+    {
+      "line": 463,
+      "inputYear": "1856",
+      "inputEvent": "アロー戦争開始",
+      "status": "existing",
+      "targetId": "yr-p220-040",
+      "registeredYear": "1856",
+      "registeredEvent": "アロー戦争はじまる"
+    },
+    {
+      "line": 464,
+      "inputYear": "1860",
+      "inputEvent": "アロー戦争の北京条約",
+      "status": "existing",
+      "targetId": "yr-p220-047",
+      "registeredYear": "1860",
+      "registeredEvent": "北京条約"
+    },
+    {
+      "line": 465,
+      "inputYear": "1858",
+      "inputEvent": "アイグン条約",
+      "status": "existing",
+      "targetId": "yr-p220-043",
+      "registeredYear": "1858",
+      "registeredEvent": "アイグン条約の締結"
+    },
+    {
+      "line": 466,
+      "inputYear": "1881",
+      "inputEvent": "イリ条約",
+      "status": "existing",
+      "targetId": "yr-p221-001",
+      "registeredYear": "1881",
+      "registeredEvent": "イリ条約の締結"
+    },
+    {
+      "line": 467,
+      "inputYear": "1851",
+      "inputEvent": "太平天国の乱開始",
+      "status": "existing",
+      "targetId": "yr-p220-036",
+      "registeredYear": "1851",
+      "registeredEvent": "太平天国の乱"
+    },
+    {
+      "line": 468,
+      "inputYear": "1864",
+      "inputEvent": "太平天国の乱終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0468",
+      "registeredYear": "1864",
+      "registeredEvent": "太平天国の乱終了"
+    },
+    {
+      "line": 469,
+      "inputYear": "1874",
+      "inputEvent": "日本の台湾出兵",
+      "status": "added",
+      "targetId": "yr-u20261208-0469",
+      "registeredYear": "1874",
+      "registeredEvent": "日本の台湾出兵"
+    },
+    {
+      "line": 470,
+      "inputYear": "1875",
+      "inputEvent": "樺太・千島交換条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0470",
+      "registeredYear": "1875",
+      "registeredEvent": "樺太・千島交換条約"
+    },
+    {
+      "line": 471,
+      "inputYear": "1861",
+      "inputEvent": "総理各国事務衙門設置",
+      "status": "added",
+      "targetId": "yr-u20261208-0471",
+      "registeredYear": "1861",
+      "registeredEvent": "総理各国事務衙門設置"
+    },
+    {
+      "line": 472,
+      "inputYear": "1875",
+      "inputEvent": "江華島事件",
+      "status": "existing",
+      "targetId": "yr-p220-066",
+      "registeredYear": "1875",
+      "registeredEvent": "江華島事件"
+    },
+    {
+      "line": 473,
+      "inputYear": "1884",
+      "inputEvent": "甲申政変",
+      "status": "added",
+      "targetId": "yr-u20261208-0473",
+      "registeredYear": "1884",
+      "registeredEvent": "甲申政変"
+    },
+    {
+      "line": 474,
+      "inputYear": "1894",
+      "inputEvent": "日清戦争の勃発",
+      "status": "existing",
+      "targetId": "yr-p221-018",
+      "registeredYear": "1894",
+      "registeredEvent": "日清戦争"
+    },
+    {
+      "line": 475,
+      "inputYear": "1895",
+      "inputEvent": "下関条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0475",
+      "registeredYear": "1895",
+      "registeredEvent": "下関条約"
+    },
+    {
+      "line": 476,
+      "inputYear": "1902",
+      "inputEvent": "南アフリカ戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0476",
+      "registeredYear": "1902",
+      "registeredEvent": "南アフリカ戦争終了"
+    },
+    {
+      "line": 478,
+      "inputYear": "1900",
+      "inputEvent": "労働代表委員会設立",
+      "status": "added",
+      "targetId": "yr-u20261208-0478",
+      "registeredYear": "1900",
+      "registeredEvent": "労働代表委員会設立"
+    },
+    {
+      "line": 479,
+      "inputYear": "1906",
+      "inputEvent": "英国労働党の設立",
+      "status": "existing",
+      "targetId": "yr-p221-044",
+      "registeredYear": "1906",
+      "registeredEvent": "英、労働党成立"
+    },
+    {
+      "line": 480,
+      "inputYear": "1911",
+      "inputEvent": "英国議会法の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0480",
+      "registeredYear": "1911",
+      "registeredEvent": "英国議会法の成立"
+    },
+    {
+      "line": 481,
+      "inputYear": "1905",
+      "inputEvent": "シン＝フェイン党成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0481",
+      "registeredYear": "1905",
+      "registeredEvent": "シン＝フェイン党成立"
+    },
+    {
+      "line": 482,
+      "inputYear": "1914",
+      "inputEvent": "アイルランド自治法可決",
+      "status": "added",
+      "targetId": "yr-u20261208-0482",
+      "registeredYear": "1914",
+      "registeredEvent": "アイルランド自治法可決"
+    },
+    {
+      "line": 483,
+      "inputYear": "1887",
+      "inputEvent": "ブーランジェ事件発生",
+      "status": "added",
+      "targetId": "yr-u20261208-0483",
+      "registeredYear": "1887",
+      "registeredEvent": "ブーランジェ事件発生"
+    },
+    {
+      "line": 484,
+      "inputYear": "1894",
+      "inputEvent": "ドレフュス事件",
+      "status": "existing",
+      "targetId": "yr-p221-017",
+      "registeredYear": "1894",
+      "registeredEvent": "ドレフュス事件"
+    },
+    {
+      "line": 485,
+      "inputYear": "1905",
+      "inputEvent": "フランス社会党成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0485",
+      "registeredYear": "1905",
+      "registeredEvent": "フランス社会党成立"
+    },
+    {
+      "line": 486,
+      "inputYear": "1905",
+      "inputEvent": "フランス政教分離法成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0486",
+      "registeredYear": "1905",
+      "registeredEvent": "フランス政教分離法成立"
+    },
+    {
+      "line": 487,
+      "inputYear": "1890",
+      "inputEvent": "ビスマルク辞職",
+      "status": "added",
+      "targetId": "yr-u20261208-0487",
+      "registeredYear": "1890",
+      "registeredEvent": "ビスマルク辞職"
+    },
+    {
+      "line": 488,
+      "inputYear": "1890",
+      "inputEvent": "社会主義者鎮圧法廃止",
+      "status": "added",
+      "targetId": "yr-u20261208-0488",
+      "registeredYear": "1890",
+      "registeredEvent": "社会主義者鎮圧法廃止"
+    },
+    {
+      "line": 489,
+      "inputYear": "1890",
+      "inputEvent": "再保障条約不更新",
+      "status": "added",
+      "targetId": "yr-u20261208-0489",
+      "registeredYear": "1890",
+      "registeredEvent": "再保障条約不更新"
+    },
+    {
+      "line": 490,
+      "inputYear": "1905",
+      "inputEvent": "血の日曜日事件",
+      "status": "existing",
+      "targetId": "yr-p221-040",
+      "registeredYear": "1905",
+      "registeredEvent": "血の日曜日事件"
+    },
+    {
+      "line": 491,
+      "inputYear": "1905",
+      "inputEvent": "第1次ロシア革命",
+      "status": "added",
+      "targetId": "yr-u20261208-0491",
+      "registeredYear": "1905",
+      "registeredEvent": "第1次ロシア革命"
+    },
+    {
+      "line": 492,
+      "inputYear": "1873",
+      "inputEvent": "恐慌で金ぴか時代終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0492",
+      "registeredYear": "1873",
+      "registeredEvent": "19世紀後半の大不況開始",
+      "note": "提供文の1873年恐慌を登録。「金ぴか時代の終了」とはしない。"
+    },
+    {
+      "line": 493,
+      "inputYear": "1886",
+      "inputEvent": "アメリカ労働総同盟設立",
+      "status": "added",
+      "targetId": "yr-u20261208-0493",
+      "registeredYear": "1886",
+      "registeredEvent": "アメリカ労働総同盟設立"
+    },
+    {
+      "line": 494,
+      "inputYear": "1890",
+      "inputEvent": "フロンティア消滅",
+      "status": "existing",
+      "targetId": "yr-p221-015",
+      "registeredYear": "1890",
+      "registeredEvent": "フロンティアの消滅"
+    },
+    {
+      "line": 495,
+      "inputYear": "1898",
+      "inputEvent": "米西戦争",
+      "status": "existing",
+      "targetId": "yr-p221-022",
+      "registeredYear": "1898",
+      "registeredEvent": "アメリカ＝スペイン戦争勃発"
+    },
+    {
+      "line": 496,
+      "inputYear": "1884",
+      "inputEvent": "ベルリン＝コンゴ会議",
+      "status": "existing",
+      "targetId": "yr-p221-007",
+      "registeredYear": "1884",
+      "registeredEvent": "ベルリン会議（アフリカ分割）"
+    },
+    {
+      "line": 497,
+      "inputYear": "1881",
+      "inputEvent": "マフディー運動開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0497",
+      "registeredYear": "1881",
+      "registeredEvent": "マフディー運動開始"
+    },
+    {
+      "line": 498,
+      "inputYear": "1910",
+      "inputEvent": "南アフリカ連邦の成立",
+      "status": "existing",
+      "targetId": "yr-p221-053",
+      "registeredYear": "1910",
+      "registeredEvent": "南アフリカ連邦、英自治領となる"
+    },
+    {
+      "line": 499,
+      "inputYear": "1991",
+      "inputEvent": "アパルトヘイト終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0499",
+      "registeredYear": "1991",
+      "registeredEvent": "アパルトヘイト関連法の撤廃",
+      "note": "提供表の1991年は関連法撤廃の年。1994年の全人種選挙とは区別する。"
+    },
+    {
+      "line": 500,
+      "inputYear": "1898",
+      "inputEvent": "ファショダ事件",
+      "status": "existing",
+      "targetId": "yr-p221-024",
+      "registeredYear": "1898",
+      "registeredEvent": "ファショダ事件起こる"
+    },
+    {
+      "line": 501,
+      "inputYear": "1912",
+      "inputEvent": "フランスがモロッコを保護国化",
+      "status": "added",
+      "targetId": "yr-u20261208-0501",
+      "registeredYear": "1912",
+      "registeredEvent": "フランスがモロッコを保護国化"
+    },
+    {
+      "line": 502,
+      "inputYear": "1896",
+      "inputEvent": "アドワの戦い",
+      "status": "existing",
+      "targetId": "yr-p221-020",
+      "registeredYear": "1896",
+      "registeredEvent": "アドワの戦い"
+    },
+    {
+      "line": 503,
+      "inputYear": "1911",
+      "inputEvent": "イタリア＝トルコ（伊土）戦争開戦",
+      "status": "added",
+      "targetId": "yr-u20261208-0503",
+      "registeredYear": "1911",
+      "registeredEvent": "イタリア＝トルコ（伊土）戦争開戦"
+    },
+    {
+      "line": 504,
+      "inputYear": "1847",
+      "inputEvent": "リベリアの独立",
+      "status": "added",
+      "targetId": "yr-u20261208-0504",
+      "registeredYear": "1847",
+      "registeredEvent": "リベリアの独立"
+    },
+    {
+      "line": 505,
+      "inputYear": "1861",
+      "inputEvent": "ナポレオン3世のメキシコ出兵開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0505",
+      "registeredYear": "1861",
+      "registeredEvent": "ナポレオン3世のメキシコ出兵開始"
+    },
+    {
+      "line": 506,
+      "inputYear": "1910",
+      "inputEvent": "メキシコ革命の開始",
+      "status": "existing",
+      "targetId": "yr-p221-054",
+      "registeredYear": "1910",
+      "registeredEvent": "メキシコ革命"
+    },
+    {
+      "line": 507,
+      "inputYear": "1908",
+      "inputEvent": "青年トルコ革命",
+      "status": "existing",
+      "targetId": "yr-p221-051",
+      "registeredYear": "1908",
+      "registeredEvent": "青年トルコ革命"
+    },
+    {
+      "line": 508,
+      "inputYear": "1912",
+      "inputEvent": "バルカン同盟の成立",
+      "status": "existing",
+      "targetId": "yr-p221-058",
+      "registeredYear": "1912",
+      "registeredEvent": "バルカン同盟結成"
+    },
+    {
+      "line": 509,
+      "inputYear": "1894",
+      "inputEvent": "露仏同盟",
+      "status": "added",
+      "targetId": "yr-u20261208-0509",
+      "registeredYear": "1894",
+      "registeredEvent": "露仏同盟"
+    },
+    {
+      "line": 510,
+      "inputYear": "1902",
+      "inputEvent": "日英同盟",
+      "status": "existing",
+      "targetId": "yr-p221-033",
+      "registeredYear": "1902",
+      "registeredEvent": "日英同盟"
+    },
+    {
+      "line": 511,
+      "inputYear": "1904",
+      "inputEvent": "英仏協商",
+      "status": "existing",
+      "targetId": "yr-p221-035",
+      "registeredYear": "1904",
+      "registeredEvent": "英仏協商の成立"
+    },
+    {
+      "line": 512,
+      "inputYear": "1907",
+      "inputEvent": "英露協商",
+      "status": "existing",
+      "targetId": "yr-p221-048",
+      "registeredYear": "1907",
+      "registeredEvent": "英露協商の成立"
+    },
+    {
+      "line": 513,
+      "inputYear": "1898",
+      "inputEvent": "戊戌の政変",
+      "status": "added",
+      "targetId": "yr-u20261208-0513",
+      "registeredYear": "1898",
+      "registeredEvent": "戊戌の政変"
+    },
+    {
+      "line": 514,
+      "inputYear": "1901",
+      "inputEvent": "北京議定書",
+      "status": "existing",
+      "targetId": "yr-p221-031",
+      "registeredYear": "1901",
+      "registeredEvent": "北京議定書"
+    },
+    {
+      "line": 515,
+      "inputYear": "1897",
+      "inputEvent": "大韓帝国成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0515",
+      "registeredYear": "1897",
+      "registeredEvent": "大韓帝国成立"
+    },
+    {
+      "line": 516,
+      "inputYear": "1904",
+      "inputEvent": "日露戦争の開始",
+      "status": "existing",
+      "targetId": "yr-p221-036",
+      "registeredYear": "1904",
+      "registeredEvent": "日露戦争はじまる"
+    },
+    {
+      "line": 517,
+      "inputYear": "1905",
+      "inputEvent": "ポーツマス条約",
+      "status": "existing",
+      "targetId": "yr-p221-043",
+      "registeredYear": "1905",
+      "registeredEvent": "ポーツマス条約"
+    },
+    {
+      "line": 518,
+      "inputYear": "1905",
+      "inputEvent": "第2次日韓協約",
+      "status": "added",
+      "targetId": "yr-u20261208-0518",
+      "registeredYear": "1905",
+      "registeredEvent": "第2次日韓協約"
+    },
+    {
+      "line": 519,
+      "inputYear": "1909",
+      "inputEvent": "伊藤博文暗殺",
+      "status": "added",
+      "targetId": "yr-u20261208-0519",
+      "registeredYear": "1909",
+      "registeredEvent": "伊藤博文暗殺"
+    },
+    {
+      "line": 520,
+      "inputYear": "1910",
+      "inputEvent": "韓国併合",
+      "status": "existing",
+      "targetId": "yr-p221-052",
+      "registeredYear": "1910",
+      "registeredEvent": "韓国併合（日韓併合）"
+    },
+    {
+      "line": 521,
+      "inputYear": "1905",
+      "inputEvent": "科挙廃止",
+      "status": "existing",
+      "targetId": "yr-p221-038",
+      "registeredYear": "1905",
+      "registeredEvent": "科挙の廃止"
+    },
+    {
+      "line": 522,
+      "inputYear": "1908",
+      "inputEvent": "憲法大綱発表",
+      "status": "added",
+      "targetId": "yr-u20261208-0522",
+      "registeredYear": "1908",
+      "registeredEvent": "憲法大綱発表"
+    },
+    {
+      "line": 523,
+      "inputYear": "1905",
+      "inputEvent": "中国同盟会設立",
+      "status": "existing",
+      "targetId": "yr-p221-041",
+      "registeredYear": "1905",
+      "registeredEvent": "中国同盟会の結成"
+    },
+    {
+      "line": 524,
+      "inputYear": "1911",
+      "inputEvent": "辛亥革命",
+      "status": "existing",
+      "targetId": "yr-p221-056",
+      "registeredYear": "1911",
+      "registeredEvent": "辛亥革命"
+    },
+    {
+      "line": 525,
+      "inputYear": "1912",
+      "inputEvent": "中華民国建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0525",
+      "registeredYear": "1912",
+      "registeredEvent": "中華民国建国"
+    },
+    {
+      "line": 526,
+      "inputYear": "1885",
+      "inputEvent": "インド国民会議ボンベイ大会",
+      "status": "existing",
+      "targetId": "yr-p221-008",
+      "registeredYear": "1885",
+      "registeredEvent": "インド国民会議"
+    },
+    {
+      "line": 527,
+      "inputYear": "1905",
+      "inputEvent": "ベンガル分割令",
+      "status": "existing",
+      "targetId": "yr-p221-042",
+      "registeredYear": "1905",
+      "registeredEvent": "ベンガル分割令"
+    },
+    {
+      "line": 528,
+      "inputYear": "1906",
+      "inputEvent": "インド国民会議カルカッタ大会",
+      "status": "existing",
+      "targetId": "yr-p221-045",
+      "registeredYear": "1906",
+      "registeredEvent": "カルカッタ大会"
+    },
+    {
+      "line": 529,
+      "inputYear": "1906",
+      "inputEvent": "全インド＝ムスリム連盟設立",
+      "status": "existing",
+      "targetId": "yr-p221-046",
+      "registeredYear": "1906",
+      "registeredEvent": "全インド＝ムスリム連盟結成"
+    },
+    {
+      "line": 530,
+      "inputYear": "1905",
+      "inputEvent": "イラン立憲革命開始",
+      "status": "existing",
+      "targetId": "yr-p221-037",
+      "registeredYear": "1905",
+      "registeredEvent": "イラン立憲革命"
+    },
+    {
+      "line": 531,
+      "inputYear": "1914",
+      "inputEvent": "サライェヴォ事件",
+      "status": "added",
+      "targetId": "yr-u20261208-0531",
+      "registeredYear": "1914",
+      "registeredEvent": "サライェヴォ事件"
+    },
+    {
+      "line": 532,
+      "inputYear": "1917",
+      "inputEvent": "無制限潜水艦作戦",
+      "status": "added",
+      "targetId": "yr-u20261208-0532",
+      "registeredYear": "1917",
+      "registeredEvent": "ドイツの無制限潜水艦作戦の再開",
+      "note": "提供表の1917年は作戦再開を指す。"
+    },
+    {
+      "line": 533,
+      "inputYear": "1917",
+      "inputEvent": "アメリカの第一次世界大戦参戦",
+      "status": "existing",
+      "targetId": "yr-p221-066",
+      "registeredYear": "1917",
+      "registeredEvent": "米、第一次世界大戦に参戦"
+    },
+    {
+      "line": 534,
+      "inputYear": "1918",
+      "inputEvent": "ドイツ革命",
+      "status": "existing",
+      "targetId": "yr-p222-004",
+      "registeredYear": "1918",
+      "registeredEvent": "ドイツ革命"
+    },
+    {
+      "line": 535,
+      "inputYear": "1917",
+      "inputEvent": "ロシア二月（三月）革命",
+      "status": "added",
+      "targetId": "yr-u20261208-0535",
+      "registeredYear": "1917",
+      "registeredEvent": "ロシア二月（三月）革命"
+    },
+    {
+      "line": 536,
+      "inputYear": "1917",
+      "inputEvent": "ロシア十月（十一月）革命",
+      "status": "added",
+      "targetId": "yr-u20261208-0536",
+      "registeredYear": "1917",
+      "registeredEvent": "ロシア十月（十一月）革命"
+    },
+    {
+      "line": 537,
+      "inputYear": "1918",
+      "inputEvent": "ブレスト＝リトフスク条約",
+      "status": "existing",
+      "targetId": "yr-p222-005",
+      "registeredYear": "1918",
+      "registeredEvent": "ブレスト＝リトフスク条約（独露の講和）"
+    },
+    {
+      "line": 538,
+      "inputYear": "1918",
+      "inputEvent": "戦時共産主義開始",
+      "status": "existing",
+      "targetId": "yr-p222-002",
+      "registeredYear": "1918",
+      "registeredEvent": "戦時共産主義"
+    },
+    {
+      "line": 539,
+      "inputYear": "1921",
+      "inputEvent": "ネップ開始",
+      "status": "existing",
+      "targetId": "yr-p222-014",
+      "registeredYear": "1921",
+      "registeredEvent": "新経済政策（ネップ）の採用"
+    },
+    {
+      "line": 540,
+      "inputYear": "1922",
+      "inputEvent": "ソ連邦建国",
+      "status": "existing",
+      "targetId": "yr-p222-019",
+      "registeredYear": "1922",
+      "registeredEvent": "ソ連邦の成立"
+    },
+    {
+      "line": 541,
+      "inputYear": "1919",
+      "inputEvent": "ヴェルサイユ条約",
+      "status": "existing",
+      "targetId": "yr-p222-007",
+      "registeredYear": "1919",
+      "registeredEvent": "ヴェルサイユ条約"
+    },
+    {
+      "line": 542,
+      "inputYear": "1920",
+      "inputEvent": "国際連盟の設立",
+      "status": "existing",
+      "targetId": "yr-p222-012",
+      "registeredYear": "1920",
+      "registeredEvent": "国際連盟発足"
+    },
+    {
+      "line": 543,
+      "inputYear": "1921",
+      "inputEvent": "ワシントン会議開始",
+      "status": "existing",
+      "targetId": "yr-p222-016",
+      "registeredYear": "1921",
+      "registeredEvent": "ワシントン会議"
+    },
+    {
+      "line": 544,
+      "inputYear": "1925",
+      "inputEvent": "ロカルノ条約",
+      "status": "existing",
+      "targetId": "yr-p222-034",
+      "registeredYear": "1925",
+      "registeredEvent": "ロカルノ条約"
+    },
+    {
+      "line": 545,
+      "inputYear": "1928",
+      "inputEvent": "不戦条約",
+      "status": "existing",
+      "targetId": "yr-p222-042",
+      "registeredYear": "1928",
+      "registeredEvent": "不戦条約"
+    },
+    {
+      "line": 546,
+      "inputYear": "1930",
+      "inputEvent": "ロンドン軍縮会議",
+      "status": "added",
+      "targetId": "yr-u20261208-0546",
+      "registeredYear": "1930",
+      "registeredEvent": "ロンドン軍縮会議"
+    },
+    {
+      "line": 547,
+      "inputYear": "1931",
+      "inputEvent": "ウェストミンスター憲章",
+      "status": "existing",
+      "targetId": "yr-p222-046",
+      "registeredYear": "1931",
+      "registeredEvent": "ウェストミンスター憲章"
+    },
+    {
+      "line": 548,
+      "inputYear": "1922",
+      "inputEvent": "アイルランド自由国を英が承認",
+      "status": "existing",
+      "targetId": "yr-p222-017",
+      "registeredYear": "1922",
+      "registeredEvent": "アイルランド自由国の成立"
+    },
+    {
+      "line": 549,
+      "inputYear": "1937",
+      "inputEvent": "エール共和国と改称",
+      "status": "existing",
+      "targetId": "yr-p222-060",
+      "registeredYear": "1937",
+      "registeredEvent": "エールに改称"
+    },
+    {
+      "line": 550,
+      "inputYear": "1923",
+      "inputEvent": "フランス・ベルギーのルール占領",
+      "status": "existing",
+      "targetId": "yr-p222-024",
+      "registeredYear": "1923",
+      "registeredEvent": "ルール占領"
+    },
+    {
+      "line": 551,
+      "inputYear": "1919",
+      "inputEvent": "ヴァイマル共和国開始",
+      "status": "existing",
+      "targetId": "yr-p222-006",
+      "registeredYear": "1919",
+      "registeredEvent": "ヴァイマル憲法制定"
+    },
+    {
+      "line": 552,
+      "inputYear": "1933",
+      "inputEvent": "ヴァイマル共和国消滅",
+      "status": "added",
+      "targetId": "yr-u20261208-0552",
+      "registeredYear": "1933",
+      "registeredEvent": "ヴァイマル共和国消滅"
+    },
+    {
+      "line": 553,
+      "inputYear": "1929",
+      "inputEvent": "ヤング案",
+      "status": "added",
+      "targetId": "yr-u20261208-0553",
+      "registeredYear": "1929",
+      "registeredEvent": "ヤング案"
+    },
+    {
+      "line": 554,
+      "inputYear": "1924",
+      "inputEvent": "ドーズ案",
+      "status": "existing",
+      "targetId": "yr-p222-029",
+      "registeredYear": "1924",
+      "registeredEvent": "ドーズ案の成立"
+    },
+    {
+      "line": 555,
+      "inputYear": "1929",
+      "inputEvent": "ユーゴスラヴィアに改称",
+      "status": "existing",
+      "targetId": "yr-p222-044",
+      "registeredYear": "1929",
+      "registeredEvent": "ユーゴスラヴィア、王国に改称"
+    },
+    {
+      "line": 556,
+      "inputYear": "1919",
+      "inputEvent": "ファシスト党設立",
+      "status": "added",
+      "targetId": "yr-u20261208-0556",
+      "registeredYear": "1919",
+      "registeredEvent": "戦闘ファッシの結成（のちのファシスト党）",
+      "note": "1919年は前身団体の結成。全国ファシスト党への改組は1921年。"
+    },
+    {
+      "line": 557,
+      "inputYear": "1922",
+      "inputEvent": "ローマ進軍",
+      "status": "existing",
+      "targetId": "yr-p222-021",
+      "registeredYear": "1922",
+      "registeredEvent": "ローマ進軍"
+    },
+    {
+      "line": 558,
+      "inputYear": "1929",
+      "inputEvent": "ラテラノ条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0558",
+      "registeredYear": "1929",
+      "registeredEvent": "ラテラノ条約"
+    },
+    {
+      "line": 559,
+      "inputYear": "1928",
+      "inputEvent": "ソ連第一次五カ年計画開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0559",
+      "registeredYear": "1928",
+      "registeredEvent": "ソ連第一次五カ年計画開始"
+    },
+    {
+      "line": 560,
+      "inputYear": "1920",
+      "inputEvent": "米女性参政権",
+      "status": "added",
+      "targetId": "yr-u20261208-0560",
+      "registeredYear": "1920",
+      "registeredEvent": "米女性参政権"
+    },
+    {
+      "line": 561,
+      "inputYear": "1924",
+      "inputEvent": "米排日移民法",
+      "status": "existing",
+      "targetId": "yr-p222-026",
+      "registeredYear": "1924",
+      "registeredEvent": "移民法の制定"
+    },
+    {
+      "line": 562,
+      "inputYear": "1915",
+      "inputEvent": "陳独秀『新青年（青年雑誌）』発行",
+      "status": "added",
+      "targetId": "yr-u20261208-0562",
+      "registeredYear": "1915",
+      "registeredEvent": "陳独秀による『青年雑誌』創刊（のち『新青年』）",
+      "note": "提供表の1915年は創刊年。後の『新青年』への改題と区別する。"
+    },
+    {
+      "line": 563,
+      "inputYear": "1915",
+      "inputEvent": "二十一カ条の要求",
+      "status": "existing",
+      "targetId": "yr-p221-061",
+      "registeredYear": "1915",
+      "registeredEvent": "二十一カ条の要求"
+    },
+    {
+      "line": 564,
+      "inputYear": "1919",
+      "inputEvent": "三・一独立運動",
+      "status": "existing",
+      "targetId": "yr-p222-010",
+      "registeredYear": "1919",
+      "registeredEvent": "三・一運動"
+    },
+    {
+      "line": 565,
+      "inputYear": "1919",
+      "inputEvent": "五・四運動",
+      "status": "existing",
+      "targetId": "yr-p222-009",
+      "registeredYear": "1919",
+      "registeredEvent": "五・四運動"
+    },
+    {
+      "line": 566,
+      "inputYear": "1921",
+      "inputEvent": "中国共産党の成立",
+      "status": "existing",
+      "targetId": "yr-p222-015",
+      "registeredYear": "1921",
+      "registeredEvent": "中国共産党、上海で結成"
+    },
+    {
+      "line": 567,
+      "inputYear": "1924",
+      "inputEvent": "第1次国共合作",
+      "status": "existing",
+      "targetId": "yr-p222-028",
+      "registeredYear": "1924",
+      "registeredEvent": "第1次国共合作"
+    },
+    {
+      "line": 568,
+      "inputYear": "1925",
+      "inputEvent": "孫文の死",
+      "status": "added",
+      "targetId": "yr-u20261208-0568",
+      "registeredYear": "1925",
+      "registeredEvent": "孫文の死"
+    },
+    {
+      "line": 569,
+      "inputYear": "1925",
+      "inputEvent": "五・三〇運動",
+      "status": "added",
+      "targetId": "yr-u20261208-0569",
+      "registeredYear": "1925",
+      "registeredEvent": "五・三〇運動"
+    },
+    {
+      "line": 570,
+      "inputYear": "1925",
+      "inputEvent": "広州国民政府成立",
+      "status": "existing",
+      "targetId": "yr-p222-032",
+      "registeredYear": "1925",
+      "registeredEvent": "広州国民政府成立"
+    },
+    {
+      "line": 571,
+      "inputYear": "1926",
+      "inputEvent": "北伐開始",
+      "status": "existing",
+      "targetId": "yr-p222-037",
+      "registeredYear": "1926",
+      "registeredEvent": "北伐開始"
+    },
+    {
+      "line": 572,
+      "inputYear": "1928",
+      "inputEvent": "北伐終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0572",
+      "registeredYear": "1928",
+      "registeredEvent": "北伐終了"
+    },
+    {
+      "line": 573,
+      "inputYear": "1927",
+      "inputEvent": "上海クーデタ",
+      "status": "existing",
+      "targetId": "yr-p222-038",
+      "registeredYear": "1927",
+      "registeredEvent": "上海クーデタ"
+    },
+    {
+      "line": 574,
+      "inputYear": "1928",
+      "inputEvent": "張作霖爆殺",
+      "status": "existing",
+      "targetId": "yr-p222-041",
+      "registeredYear": "1928",
+      "registeredEvent": "張作霖爆殺事件（奉天事件）"
+    },
+    {
+      "line": 575,
+      "inputYear": "1931",
+      "inputEvent": "中華ソヴィエト共和国臨時政府成立",
+      "status": "existing",
+      "targetId": "yr-p222-047",
+      "registeredYear": "1931",
+      "registeredEvent": "中華ソヴィエト共和国臨時政府成立"
+    },
+    {
+      "line": 576,
+      "inputYear": "1919",
+      "inputEvent": "ローラット法",
+      "status": "existing",
+      "targetId": "yr-p222-011",
+      "registeredYear": "1919",
+      "registeredEvent": "ローラット法の成立"
+    },
+    {
+      "line": 577,
+      "inputYear": "1919",
+      "inputEvent": "アムリットサール事件",
+      "status": "added",
+      "targetId": "yr-u20261208-0577",
+      "registeredYear": "1919",
+      "registeredEvent": "アムリットサール事件"
+    },
+    {
+      "line": 578,
+      "inputYear": "1929",
+      "inputEvent": "国民会議派ラホール大会で完全独立要求",
+      "status": "existing",
+      "targetId": "yr-p222-045",
+      "registeredYear": "1929",
+      "registeredEvent": "ラホール大会"
+    },
+    {
+      "line": 579,
+      "inputYear": "1920",
+      "inputEvent": "インドネシア共産党設立",
+      "status": "added",
+      "targetId": "yr-u20261208-0579",
+      "registeredYear": "1920",
+      "registeredEvent": "インドネシア共産党設立"
+    },
+    {
+      "line": 580,
+      "inputYear": "1930",
+      "inputEvent": "インドシナ共産党設立",
+      "status": "added",
+      "targetId": "yr-u20261208-0580",
+      "registeredYear": "1930",
+      "registeredEvent": "インドシナ共産党設立"
+    },
+    {
+      "line": 581,
+      "inputYear": "1922",
+      "inputEvent": "スルタン制廃止",
+      "status": "existing",
+      "targetId": "yr-p222-018",
+      "registeredYear": "1922",
+      "registeredEvent": "スルタン制廃止"
+    },
+    {
+      "line": 582,
+      "inputYear": "1922",
+      "inputEvent": "オスマン帝国滅亡",
+      "status": "existing",
+      "targetId": "yr-p222-018",
+      "registeredYear": "1922",
+      "registeredEvent": "スルタン制廃止"
+    },
+    {
+      "line": 583,
+      "inputYear": "1923",
+      "inputEvent": "ローザンヌ条約",
+      "status": "existing",
+      "targetId": "yr-p222-025",
+      "registeredYear": "1923",
+      "registeredEvent": "ローザンヌ条約の締結"
+    },
+    {
+      "line": 584,
+      "inputYear": "1923",
+      "inputEvent": "トルコ共和国建国",
+      "status": "existing",
+      "targetId": "yr-p222-022",
+      "registeredYear": "1923",
+      "registeredEvent": "トルコ共和国の成立"
+    },
+    {
+      "line": 585,
+      "inputYear": "1924",
+      "inputEvent": "カリフ制廃止",
+      "status": "existing",
+      "targetId": "yr-p222-027",
+      "registeredYear": "1924",
+      "registeredEvent": "カリフ制廃止"
+    },
+    {
+      "line": 586,
+      "inputYear": "1922",
+      "inputEvent": "英国エジプト保護権放棄",
+      "status": "added",
+      "targetId": "yr-u20261208-0586",
+      "registeredYear": "1922",
+      "registeredEvent": "英国エジプト保護権放棄"
+    },
+    {
+      "line": 587,
+      "inputYear": "1936",
+      "inputEvent": "エジプトに完全主権",
+      "status": "added",
+      "targetId": "yr-u20261208-0587",
+      "registeredYear": "1936",
+      "registeredEvent": "エジプト＝イギリス同盟条約",
+      "note": "「完全主権」とはせず、運河地帯への英軍駐留権が残ったことを区別する。"
+    },
+    {
+      "line": 588,
+      "inputYear": "1932",
+      "inputEvent": "サウジアラビア王国建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0588",
+      "registeredYear": "1932",
+      "registeredEvent": "サウジアラビア王国建国"
+    },
+    {
+      "line": 589,
+      "inputYear": "1932",
+      "inputEvent": "イラク王国建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0589",
+      "registeredYear": "1932",
+      "registeredEvent": "イラクの完全独立（委任統治終了）",
+      "note": "王国成立の1921年ではなく、提供表の1932年は委任統治の終了を問う。"
+    },
+    {
+      "line": 590,
+      "inputYear": "1929",
+      "inputEvent": "世界恐慌発生",
+      "status": "existing",
+      "targetId": "yr-p222-043",
+      "registeredYear": "1929",
+      "registeredEvent": "世界恐慌はじまる"
+    },
+    {
+      "line": 591,
+      "inputYear": "1931",
+      "inputEvent": "フーヴァー＝モラトリアム",
+      "status": "added",
+      "targetId": "yr-u20261208-0591",
+      "registeredYear": "1931",
+      "registeredEvent": "フーヴァー＝モラトリアム"
+    },
+    {
+      "line": 592,
+      "inputYear": "1933",
+      "inputEvent": "米がソ連を承認",
+      "status": "added",
+      "targetId": "yr-u20261208-0592",
+      "registeredYear": "1933",
+      "registeredEvent": "米がソ連を承認"
+    },
+    {
+      "line": 593,
+      "inputYear": "1931",
+      "inputEvent": "英が金本位制廃止",
+      "status": "added",
+      "targetId": "yr-u20261208-0593",
+      "registeredYear": "1931",
+      "registeredEvent": "英が金本位制廃止"
+    },
+    {
+      "line": 594,
+      "inputYear": "1932",
+      "inputEvent": "オタワ連邦会議",
+      "status": "existing",
+      "targetId": "yr-p222-049",
+      "registeredYear": "1932",
+      "registeredEvent": "オタワ連邦会議"
+    },
+    {
+      "line": 595,
+      "inputYear": "1933",
+      "inputEvent": "ドイツで全権委任法成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0595",
+      "registeredYear": "1933",
+      "registeredEvent": "ドイツの全権委任法成立"
+    },
+    {
+      "line": 596,
+      "inputYear": "1933",
+      "inputEvent": "ドイツ国際連盟脱退",
+      "status": "added",
+      "targetId": "yr-u20261208-0596",
+      "registeredYear": "1933",
+      "registeredEvent": "ドイツの国際連盟脱退表明"
+    },
+    {
+      "line": 597,
+      "inputYear": "1935",
+      "inputEvent": "ザール併合",
+      "status": "existing",
+      "targetId": "yr-p222-053",
+      "registeredYear": "1935",
+      "registeredEvent": "ザール併合"
+    },
+    {
+      "line": 598,
+      "inputYear": "1936",
+      "inputEvent": "ラインラント進駐",
+      "status": "existing",
+      "targetId": "yr-p222-059",
+      "registeredYear": "1936",
+      "registeredEvent": "ラインラント進駐"
+    },
+    {
+      "line": 599,
+      "inputYear": "1936",
+      "inputEvent": "ベルリン＝ローマ枢軸の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0599",
+      "registeredYear": "1936",
+      "registeredEvent": "ベルリン＝ローマ枢軸の成立"
+    },
+    {
+      "line": 600,
+      "inputYear": "1936",
+      "inputEvent": "スターリン憲法の制定",
+      "status": "added",
+      "targetId": "yr-u20261208-0600",
+      "registeredYear": "1936",
+      "registeredEvent": "スターリン憲法の制定"
+    },
+    {
+      "line": 601,
+      "inputYear": "1934",
+      "inputEvent": "ソ連の国際連盟加盟",
+      "status": "added",
+      "targetId": "yr-u20261208-0601",
+      "registeredYear": "1934",
+      "registeredEvent": "ソ連の国際連盟加盟"
+    },
+    {
+      "line": 602,
+      "inputYear": "1935",
+      "inputEvent": "仏ソ相互援助条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0602",
+      "registeredYear": "1935",
+      "registeredEvent": "仏ソ相互援助条約"
+    },
+    {
+      "line": 603,
+      "inputYear": "1931",
+      "inputEvent": "柳条湖事件",
+      "status": "existing",
+      "targetId": "yr-p222-048",
+      "registeredYear": "1931",
+      "registeredEvent": "柳条湖事件"
+    },
+    {
+      "line": 604,
+      "inputYear": "1932",
+      "inputEvent": "満州国の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0604",
+      "registeredYear": "1932",
+      "registeredEvent": "満州国の建国"
+    },
+    {
+      "line": 605,
+      "inputYear": "1933",
+      "inputEvent": "日本が国際連盟脱退",
+      "status": "added",
+      "targetId": "yr-u20261208-0605",
+      "registeredYear": "1933",
+      "registeredEvent": "日本の国際連盟脱退通告"
+    },
+    {
+      "line": 606,
+      "inputYear": "1934",
+      "inputEvent": "長征の開始",
+      "status": "existing",
+      "targetId": "yr-p222-052",
+      "registeredYear": "1934",
+      "registeredEvent": "長征"
+    },
+    {
+      "line": 607,
+      "inputYear": "1935",
+      "inputEvent": "八・一宣言",
+      "status": "added",
+      "targetId": "yr-u20261208-0607",
+      "registeredYear": "1935",
+      "registeredEvent": "八・一宣言"
+    },
+    {
+      "line": 608,
+      "inputYear": "1936",
+      "inputEvent": "西安事件",
+      "status": "existing",
+      "targetId": "yr-p222-058",
+      "registeredYear": "1936",
+      "registeredEvent": "西安事件"
+    },
+    {
+      "line": 609,
+      "inputYear": "1937",
+      "inputEvent": "盧溝橋事件",
+      "status": "existing",
+      "targetId": "yr-p222-062",
+      "registeredYear": "1937",
+      "registeredEvent": "盧溝橋事件"
+    },
+    {
+      "line": 610,
+      "inputYear": "1937",
+      "inputEvent": "第2次国共合作",
+      "status": "existing",
+      "targetId": "yr-p222-061",
+      "registeredYear": "1937",
+      "registeredEvent": "第2次国共合作"
+    },
+    {
+      "line": 611,
+      "inputYear": "1940",
+      "inputEvent": "南京に親日政府成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0611",
+      "registeredYear": "1940",
+      "registeredEvent": "汪兆銘の南京国民政府成立",
+      "note": "1927年の南京国民政府成立とは別の政権。"
+    },
+    {
+      "line": 612,
+      "inputYear": "1935",
+      "inputEvent": "コミンテルン第7回大会で人民戦線戦術を採択",
+      "status": "added",
+      "targetId": "yr-u20261208-0612",
+      "registeredYear": "1935",
+      "registeredEvent": "コミンテルン第7回大会で人民戦線戦術を採択"
+    },
+    {
+      "line": 613,
+      "inputYear": "1936",
+      "inputEvent": "ブルム人民戦線内閣成立（フランス）",
+      "status": "existing",
+      "targetId": "yr-p222-056",
+      "registeredYear": "1936",
+      "registeredEvent": "人民戦線内閣の成立（西・仏）"
+    },
+    {
+      "line": 614,
+      "inputYear": "1936",
+      "inputEvent": "アサーニャ人民戦線内閣成立（スペイン）",
+      "status": "existing",
+      "targetId": "yr-p222-056",
+      "registeredYear": "1936",
+      "registeredEvent": "人民戦線内閣の成立（西・仏）"
+    },
+    {
+      "line": 615,
+      "inputYear": "1937",
+      "inputEvent": "日独伊三国防共協定",
+      "status": "added",
+      "targetId": "yr-u20261208-0615",
+      "registeredYear": "1937",
+      "registeredEvent": "日独伊三国防共協定"
+    },
+    {
+      "line": 616,
+      "inputYear": "1938",
+      "inputEvent": "独オーストリア併合",
+      "status": "existing",
+      "targetId": "yr-p222-063",
+      "registeredYear": "1938",
+      "registeredEvent": "独、墺を併合"
+    },
+    {
+      "line": 617,
+      "inputYear": "1939",
+      "inputEvent": "独ポーランド侵攻",
+      "status": "existing",
+      "targetId": "yr-p222-068",
+      "registeredYear": "1939",
+      "registeredEvent": "独、ポーランド侵攻"
+    },
+    {
+      "line": 618,
+      "inputYear": "1939",
+      "inputEvent": "第二次世界大戦勃発",
+      "status": "existing",
+      "targetId": "yr-p222-066",
+      "registeredYear": "1939",
+      "registeredEvent": "第2次世界大戦"
+    },
+    {
+      "line": 619,
+      "inputYear": "1940",
+      "inputEvent": "ヴィシー政権の成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0619",
+      "registeredYear": "1940",
+      "registeredEvent": "ヴィシー政権の成立"
+    },
+    {
+      "line": 620,
+      "inputYear": "1940",
+      "inputEvent": "英にチャーチル内閣成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0620",
+      "registeredYear": "1940",
+      "registeredEvent": "英にチャーチル内閣成立"
+    },
+    {
+      "line": 621,
+      "inputYear": "1941",
+      "inputEvent": "米国の武器貸与法",
+      "status": "existing",
+      "targetId": "yr-p223-002",
+      "registeredYear": "1941",
+      "registeredEvent": "米、武器貸与法"
+    },
+    {
+      "line": 622,
+      "inputYear": "1941",
+      "inputEvent": "日ソ中立条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0622",
+      "registeredYear": "1941",
+      "registeredEvent": "日ソ中立条約"
+    },
+    {
+      "line": 623,
+      "inputYear": "1943",
+      "inputEvent": "コミンテルン解散",
+      "status": "added",
+      "targetId": "yr-u20261208-0623",
+      "registeredYear": "1943",
+      "registeredEvent": "コミンテルンの解散"
+    },
+    {
+      "line": 624,
+      "inputYear": "1940",
+      "inputEvent": "日本の北部仏印進駐",
+      "status": "added",
+      "targetId": "yr-u20261208-0624",
+      "registeredYear": "1940",
+      "registeredEvent": "日本の北部仏印進駐"
+    },
+    {
+      "line": 625,
+      "inputYear": "1941",
+      "inputEvent": "日本の南部仏印進駐",
+      "status": "added",
+      "targetId": "yr-u20261208-0625",
+      "registeredYear": "1941",
+      "registeredEvent": "日本の南部仏印進駐"
+    },
+    {
+      "line": 626,
+      "inputYear": "1941",
+      "inputEvent": "真珠湾攻撃",
+      "status": "added",
+      "targetId": "yr-u20261208-0626",
+      "registeredYear": "1941",
+      "registeredEvent": "真珠湾攻撃"
+    },
+    {
+      "line": 627,
+      "inputYear": "1942",
+      "inputEvent": "ミッドウェー海戦",
+      "status": "existing",
+      "targetId": "yr-p223-004",
+      "registeredYear": "1942",
+      "registeredEvent": "ミッドウェー海戦"
+    },
+    {
+      "line": 628,
+      "inputYear": "1942",
+      "inputEvent": "スターリングラードの戦い開始",
+      "status": "existing",
+      "targetId": "yr-p223-003",
+      "registeredYear": "1942",
+      "registeredEvent": "スターリングラードの戦い"
+    },
+    {
+      "line": 629,
+      "inputYear": "1943",
+      "inputEvent": "イタリア降伏",
+      "status": "added",
+      "targetId": "yr-u20261208-0629",
+      "registeredYear": "1943",
+      "registeredEvent": "イタリア降伏"
+    },
+    {
+      "line": 630,
+      "inputYear": "1943",
+      "inputEvent": "カサブランカ会談",
+      "status": "existing",
+      "targetId": "yr-p223-006",
+      "registeredYear": "1943",
+      "registeredEvent": "カサブランカ会談"
+    },
+    {
+      "line": 631,
+      "inputYear": "1943",
+      "inputEvent": "カイロ会談",
+      "status": "existing",
+      "targetId": "yr-p223-005",
+      "registeredYear": "1943",
+      "registeredEvent": "カイロ会談"
+    },
+    {
+      "line": 632,
+      "inputYear": "1943",
+      "inputEvent": "テヘラン会談",
+      "status": "existing",
+      "targetId": "yr-p223-007",
+      "registeredYear": "1943",
+      "registeredEvent": "テヘラン会談"
+    },
+    {
+      "line": 633,
+      "inputYear": "1944",
+      "inputEvent": "ノルマンディー上陸作戦",
+      "status": "existing",
+      "targetId": "yr-p223-008",
+      "registeredYear": "1944",
+      "registeredEvent": "ノルマンディー上陸"
+    },
+    {
+      "line": 634,
+      "inputYear": "1945",
+      "inputEvent": "ヤルタ会談",
+      "status": "existing",
+      "targetId": "yr-p223-015",
+      "registeredYear": "1945",
+      "registeredEvent": "ヤルタ会談"
+    },
+    {
+      "line": 635,
+      "inputYear": "1945",
+      "inputEvent": "ポツダム会談",
+      "status": "existing",
+      "targetId": "yr-p223-014",
+      "registeredYear": "1945",
+      "registeredEvent": "ポツダム会談"
+    },
+    {
+      "line": 636,
+      "inputYear": "1944",
+      "inputEvent": "ブレトン＝ウッズ会議",
+      "status": "existing",
+      "targetId": "yr-p223-009",
+      "registeredYear": "1944",
+      "registeredEvent": "ブレトンウッズ会議"
+    },
+    {
+      "line": 637,
+      "inputYear": "1944",
+      "inputEvent": "ダンバートン＝オークス会議",
+      "status": "added",
+      "targetId": "yr-u20261208-0637",
+      "registeredYear": "1944",
+      "registeredEvent": "ダンバートン＝オークス会議"
+    },
+    {
+      "line": 638,
+      "inputYear": "1947",
+      "inputEvent": "トルーマン＝ドクトリン",
+      "status": "existing",
+      "targetId": "yr-p223-019",
+      "registeredYear": "1947",
+      "registeredEvent": "トルーマン・ドクトリン"
+    },
+    {
+      "line": 639,
+      "inputYear": "1948",
+      "inputEvent": "チェコスロヴァキア＝クーデタ",
+      "status": "existing",
+      "targetId": "yr-p223-023",
+      "registeredYear": "1948",
+      "registeredEvent": "チェコ・クーデタ"
+    },
+    {
+      "line": 640,
+      "inputYear": "1949",
+      "inputEvent": "NATO設立",
+      "status": "existing",
+      "targetId": "yr-p223-028",
+      "registeredYear": "1949",
+      "registeredEvent": "北大西洋条約機構（NATO）成立"
+    },
+    {
+      "line": 641,
+      "inputYear": "1948",
+      "inputEvent": "ベルリン封鎖開始",
+      "status": "existing",
+      "targetId": "yr-p223-026",
+      "registeredYear": "1948",
+      "registeredEvent": "ベルリン封鎖"
+    },
+    {
+      "line": 642,
+      "inputYear": "1949",
+      "inputEvent": "西ドイツ成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0642",
+      "registeredYear": "1949",
+      "registeredEvent": "西ドイツ成立"
+    },
+    {
+      "line": 643,
+      "inputYear": "1949",
+      "inputEvent": "東ドイツ成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0643",
+      "registeredYear": "1949",
+      "registeredEvent": "東ドイツ成立"
+    },
+    {
+      "line": 644,
+      "inputYear": "1949",
+      "inputEvent": "コメコン設立",
+      "status": "existing",
+      "targetId": "yr-p223-029",
+      "registeredYear": "1949",
+      "registeredEvent": "コメコン結成"
+    },
+    {
+      "line": 645,
+      "inputYear": "1954",
+      "inputEvent": "パリ協定（西ドイツの主権回復を合意）",
+      "status": "added",
+      "targetId": "yr-u20261208-0645",
+      "registeredYear": "1954",
+      "registeredEvent": "パリ協定（西ドイツの主権回復を合意）"
+    },
+    {
+      "line": 646,
+      "inputYear": "1955",
+      "inputEvent": "西ドイツのNATO加盟",
+      "status": "added",
+      "targetId": "yr-u20261208-0646",
+      "registeredYear": "1955",
+      "registeredEvent": "西ドイツのNATO加盟"
+    },
+    {
+      "line": 647,
+      "inputYear": "1948",
+      "inputEvent": "大韓民国成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0647",
+      "registeredYear": "1948",
+      "registeredEvent": "大韓民国の成立"
+    },
+    {
+      "line": 648,
+      "inputYear": "1948",
+      "inputEvent": "北朝鮮成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0648",
+      "registeredYear": "1948",
+      "registeredEvent": "朝鮮民主主義人民共和国の成立"
+    },
+    {
+      "line": 649,
+      "inputYear": "1950",
+      "inputEvent": "朝鮮戦争勃発",
+      "status": "existing",
+      "targetId": "yr-p223-032",
+      "registeredYear": "1950",
+      "registeredEvent": "朝鮮戦争"
+    },
+    {
+      "line": 650,
+      "inputYear": "1949",
+      "inputEvent": "中華人民共和国建国",
+      "status": "existing",
+      "targetId": "yr-p223-030",
+      "registeredYear": "1949",
+      "registeredEvent": "中華人民共和国成立"
+    },
+    {
+      "line": 651,
+      "inputYear": "1950",
+      "inputEvent": "中ソ友好同盟相互援助条約",
+      "status": "existing",
+      "targetId": "yr-p223-031",
+      "registeredYear": "1950",
+      "registeredEvent": "中ソ友好同盟相互援助条約"
+    },
+    {
+      "line": 652,
+      "inputYear": "1951",
+      "inputEvent": "サンフランシスコ平和条約",
+      "status": "existing",
+      "targetId": "yr-p223-035",
+      "registeredYear": "1951",
+      "registeredEvent": "サンフランシスコ平和条約"
+    },
+    {
+      "line": 653,
+      "inputYear": "1949",
+      "inputEvent": "ハーグ協定",
+      "status": "added",
+      "targetId": "yr-u20261208-0653",
+      "registeredYear": "1949",
+      "registeredEvent": "ハーグ協定"
+    },
+    {
+      "line": 654,
+      "inputYear": "1946",
+      "inputEvent": "インドシナ戦争開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0654",
+      "registeredYear": "1946",
+      "registeredEvent": "インドシナ戦争開始"
+    },
+    {
+      "line": 655,
+      "inputYear": "1954",
+      "inputEvent": "インドシナ戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0655",
+      "registeredYear": "1954",
+      "registeredEvent": "インドシナ戦争終了"
+    },
+    {
+      "line": 656,
+      "inputYear": "1947",
+      "inputEvent": "英領インド帝国終了",
+      "status": "existing",
+      "targetId": "yr-p223-016",
+      "registeredYear": "1947",
+      "registeredEvent": "インド・パキスタン独立"
+    },
+    {
+      "line": 657,
+      "inputYear": "1950",
+      "inputEvent": "インド共和国の建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0657",
+      "registeredYear": "1950",
+      "registeredEvent": "インド共和国の建国"
+    },
+    {
+      "line": 658,
+      "inputYear": "1948",
+      "inputEvent": "第1次中東戦争開戦",
+      "status": "existing",
+      "targetId": "yr-p223-022",
+      "registeredYear": "1948",
+      "registeredEvent": "第1次中東戦争（パレスチナ戦争）"
+    },
+    {
+      "line": 659,
+      "inputYear": "1951",
+      "inputEvent": "モサデグの石油国有化宣言",
+      "status": "existing",
+      "targetId": "yr-p223-034",
+      "registeredYear": "1951",
+      "registeredEvent": "イラン、石油国有化宣言"
+    },
+    {
+      "line": 660,
+      "inputYear": "1949",
+      "inputEvent": "アイルランド共和国と改称",
+      "status": "existing",
+      "targetId": "yr-p223-027",
+      "registeredYear": "1949",
+      "registeredEvent": "アイルランド共和国の成立"
+    },
+    {
+      "line": 661,
+      "inputYear": "1946",
+      "inputEvent": "フランス第四共和政開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0661",
+      "registeredYear": "1946",
+      "registeredEvent": "フランス第四共和政開始"
+    },
+    {
+      "line": 662,
+      "inputYear": "1958",
+      "inputEvent": "フランス第五共和政開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0662",
+      "registeredYear": "1958",
+      "registeredEvent": "フランス第五共和政開始"
+    },
+    {
+      "line": 663,
+      "inputYear": "1960",
+      "inputEvent": "フランス原爆実験",
+      "status": "added",
+      "targetId": "yr-u20261208-0663",
+      "registeredYear": "1960",
+      "registeredEvent": "フランス原爆実験"
+    },
+    {
+      "line": 664,
+      "inputYear": "1964",
+      "inputEvent": "フランスが中華人民共和国を承認",
+      "status": "added",
+      "targetId": "yr-u20261208-0664",
+      "registeredYear": "1964",
+      "registeredEvent": "フランスが中華人民共和国を承認"
+    },
+    {
+      "line": 665,
+      "inputYear": "1966",
+      "inputEvent": "フランスがNATOの軍事機構を脱退",
+      "status": "added",
+      "targetId": "yr-u20261208-0665",
+      "registeredYear": "1966",
+      "registeredEvent": "フランスがNATOの軍事機構を脱退"
+    },
+    {
+      "line": 666,
+      "inputYear": "1952",
+      "inputEvent": "ヨーロッパ石炭鉄鋼共同体設立",
+      "status": "existing",
+      "targetId": "yr-p223-037",
+      "registeredYear": "1952",
+      "registeredEvent": "石炭鉄鋼共同体（ECSC）"
+    },
+    {
+      "line": 667,
+      "inputYear": "1958",
+      "inputEvent": "ヨーロッパ経済共同体設立",
+      "status": "existing",
+      "targetId": "yr-p223-051",
+      "registeredYear": "1958",
+      "registeredEvent": "経済共同体（EEC）・原子力共同体（EURATOM）成立"
+    },
+    {
+      "line": 668,
+      "inputYear": "1949",
+      "inputEvent": "ソ連原爆実験",
+      "status": "added",
+      "targetId": "yr-u20261208-0668",
+      "registeredYear": "1949",
+      "registeredEvent": "ソ連原爆実験"
+    },
+    {
+      "line": 669,
+      "inputYear": "1953",
+      "inputEvent": "スターリンの死去",
+      "status": "added",
+      "targetId": "yr-u20261208-0669",
+      "registeredYear": "1953",
+      "registeredEvent": "スターリンの死去"
+    },
+    {
+      "line": 670,
+      "inputYear": "1955",
+      "inputEvent": "ジュネーヴ四巨頭会談",
+      "status": "added",
+      "targetId": "yr-u20261208-0670",
+      "registeredYear": "1955",
+      "registeredEvent": "ジュネーヴ四巨頭会談"
+    },
+    {
+      "line": 671,
+      "inputYear": "1956",
+      "inputEvent": "日ソ共同宣言（国交回復）",
+      "status": "added",
+      "targetId": "yr-u20261208-0671",
+      "registeredYear": "1956",
+      "registeredEvent": "日ソ共同宣言（国交回復）"
+    },
+    {
+      "line": 672,
+      "inputYear": "1956",
+      "inputEvent": "日本が国連加盟",
+      "status": "added",
+      "targetId": "yr-u20261208-0672",
+      "registeredYear": "1956",
+      "registeredEvent": "日本が国連加盟"
+    },
+    {
+      "line": 673,
+      "inputYear": "1956",
+      "inputEvent": "フルシチョフがスターリン批判",
+      "status": "existing",
+      "targetId": "yr-p223-044",
+      "registeredYear": "1956",
+      "registeredEvent": "スターリン批判"
+    },
+    {
+      "line": 674,
+      "inputYear": "1961",
+      "inputEvent": "ベルリンの壁構築",
+      "status": "existing",
+      "targetId": "yr-p223-058",
+      "registeredYear": "1961",
+      "registeredEvent": "ベルリンの壁"
+    },
+    {
+      "line": 675,
+      "inputYear": "1956",
+      "inputEvent": "ポーランドでポズナニ暴動",
+      "status": "existing",
+      "targetId": "yr-p223-047",
+      "registeredYear": "1956",
+      "registeredEvent": "ポーランド反ソ暴動"
+    },
+    {
+      "line": 676,
+      "inputYear": "1956",
+      "inputEvent": "ハンガリー事件",
+      "status": "existing",
+      "targetId": "yr-p223-046",
+      "registeredYear": "1956",
+      "registeredEvent": "ハンガリー反ソ暴動"
+    },
+    {
+      "line": 677,
+      "inputYear": "1954",
+      "inputEvent": "コロンボ会議",
+      "status": "added",
+      "targetId": "yr-u20261208-0677",
+      "registeredYear": "1954",
+      "registeredEvent": "コロンボ会議"
+    },
+    {
+      "line": 678,
+      "inputYear": "1955",
+      "inputEvent": "バンドン会議",
+      "status": "existing",
+      "targetId": "yr-p223-041",
+      "registeredYear": "1955",
+      "registeredEvent": "アジア＝アフリカ会議"
+    },
+    {
+      "line": 679,
+      "inputYear": "1952",
+      "inputEvent": "エジプト自由将校団による革命",
+      "status": "added",
+      "targetId": "yr-u20261208-0679",
+      "registeredYear": "1952",
+      "registeredEvent": "エジプト自由将校団による革命"
+    },
+    {
+      "line": 680,
+      "inputYear": "1956",
+      "inputEvent": "第2次中東戦争",
+      "status": "existing",
+      "targetId": "yr-p223-045",
+      "registeredYear": "1956",
+      "registeredEvent": "第2次中東戦争（スエズ戦争）"
+    },
+    {
+      "line": 681,
+      "inputYear": "1956",
+      "inputEvent": "ナセルのスエズ運河国有化宣言",
+      "status": "added",
+      "targetId": "yr-u20261208-0681",
+      "registeredYear": "1956",
+      "registeredEvent": "ナセルのスエズ運河国有化宣言"
+    },
+    {
+      "line": 682,
+      "inputYear": "1951",
+      "inputEvent": "リビア独立",
+      "status": "added",
+      "targetId": "yr-u20261208-0682",
+      "registeredYear": "1951",
+      "registeredEvent": "リビア独立"
+    },
+    {
+      "line": 683,
+      "inputYear": "1956",
+      "inputEvent": "スーダン独立",
+      "status": "added",
+      "targetId": "yr-u20261208-0683",
+      "registeredYear": "1956",
+      "registeredEvent": "スーダン独立"
+    },
+    {
+      "line": 684,
+      "inputYear": "1956",
+      "inputEvent": "モロッコ独立",
+      "status": "added",
+      "targetId": "yr-u20261208-0684",
+      "registeredYear": "1956",
+      "registeredEvent": "モロッコ独立"
+    },
+    {
+      "line": 685,
+      "inputYear": "1956",
+      "inputEvent": "チュニジア独立",
+      "status": "added",
+      "targetId": "yr-u20261208-0685",
+      "registeredYear": "1956",
+      "registeredEvent": "チュニジア独立"
+    },
+    {
+      "line": 686,
+      "inputYear": "1957",
+      "inputEvent": "ガーナ独立",
+      "status": "existing",
+      "targetId": "yr-p223-048",
+      "registeredYear": "1957",
+      "registeredEvent": "ガーナ独立"
+    },
+    {
+      "line": 687,
+      "inputYear": "1958",
+      "inputEvent": "ギニア独立",
+      "status": "existing",
+      "targetId": "yr-p223-050",
+      "registeredYear": "1958",
+      "registeredEvent": "ギニア独立"
+    },
+    {
+      "line": 688,
+      "inputYear": "1960",
+      "inputEvent": "アフリカの年",
+      "status": "added",
+      "targetId": "yr-u20261208-0688",
+      "registeredYear": "1960",
+      "registeredEvent": "アフリカの年"
+    },
+    {
+      "line": 689,
+      "inputYear": "1963",
+      "inputEvent": "アフリカ統一機構設立",
+      "status": "existing",
+      "targetId": "yr-p223-062",
+      "registeredYear": "1963",
+      "registeredEvent": "アフリカ統一機構（OAU）"
+    },
+    {
+      "line": 690,
+      "inputYear": "1948",
+      "inputEvent": "米州機構設立",
+      "status": "added",
+      "targetId": "yr-u20261208-0690",
+      "registeredYear": "1948",
+      "registeredEvent": "米州機構設立"
+    },
+    {
+      "line": 691,
+      "inputYear": "1959",
+      "inputEvent": "キューバ革命",
+      "status": "existing",
+      "targetId": "yr-p223-055",
+      "registeredYear": "1959",
+      "registeredEvent": "キューバ革命"
+    },
+    {
+      "line": 692,
+      "inputYear": "1962",
+      "inputEvent": "キューバ危機",
+      "status": "existing",
+      "targetId": "yr-p223-061",
+      "registeredYear": "1962",
+      "registeredEvent": "キューバ危機"
+    },
+    {
+      "line": 693,
+      "inputYear": "1963",
+      "inputEvent": "部分的核実験禁止条約",
+      "status": "existing",
+      "targetId": "yr-p223-063",
+      "registeredYear": "1963",
+      "registeredEvent": "部分的核実験禁止条約"
+    },
+    {
+      "line": 694,
+      "inputYear": "1964",
+      "inputEvent": "ブレジネフ政権の成立",
+      "status": "existing",
+      "targetId": "yr-p224-001",
+      "registeredYear": "1964",
+      "registeredEvent": "ブレジネフ第一書記就任（1966年から書記長）"
+    },
+    {
+      "line": 695,
+      "inputYear": "1968",
+      "inputEvent": "プラハの春",
+      "status": "existing",
+      "targetId": "yr-p224-008",
+      "registeredYear": "1968",
+      "registeredEvent": "プラハの春"
+    },
+    {
+      "line": 696,
+      "inputYear": "1968",
+      "inputEvent": "チェコ事件",
+      "status": "added",
+      "targetId": "yr-u20261208-0696",
+      "registeredYear": "1968",
+      "registeredEvent": "チェコ事件"
+    },
+    {
+      "line": 697,
+      "inputYear": "1969",
+      "inputEvent": "ダマンスキー島で中ソ衝突",
+      "status": "existing",
+      "targetId": "yr-p224-011",
+      "registeredYear": "1969",
+      "registeredEvent": "中ソ国境紛争（ダマンスキー島事件）"
+    },
+    {
+      "line": 698,
+      "inputYear": "1958",
+      "inputEvent": "大躍進政策開始",
+      "status": "existing",
+      "targetId": "yr-p223-053",
+      "registeredYear": "1958",
+      "registeredEvent": "大躍進政策"
+    },
+    {
+      "line": 699,
+      "inputYear": "1966",
+      "inputEvent": "プロレタリア文化大革命開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0699",
+      "registeredYear": "1966",
+      "registeredEvent": "プロレタリア文化大革命開始"
+    },
+    {
+      "line": 700,
+      "inputYear": "1976",
+      "inputEvent": "毛沢東死去",
+      "status": "added",
+      "targetId": "yr-u20261208-0700",
+      "registeredYear": "1976",
+      "registeredEvent": "毛沢東死去"
+    },
+    {
+      "line": 701,
+      "inputYear": "1964",
+      "inputEvent": "米国で公民権法成立",
+      "status": "existing",
+      "targetId": "yr-p223-064",
+      "registeredYear": "1964",
+      "registeredEvent": "公民権法"
+    },
+    {
+      "line": 702,
+      "inputYear": "1955",
+      "inputEvent": "ベトナム共和国（南ベトナム）建国",
+      "status": "added",
+      "targetId": "yr-u20261208-0702",
+      "registeredYear": "1955",
+      "registeredEvent": "ベトナム共和国（南ベトナム）建国"
+    },
+    {
+      "line": 703,
+      "inputYear": "1960",
+      "inputEvent": "南ベトナム解放民族戦線成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0703",
+      "registeredYear": "1960",
+      "registeredEvent": "南ベトナム解放民族戦線成立"
+    },
+    {
+      "line": 704,
+      "inputYear": "1965",
+      "inputEvent": "北爆開始",
+      "status": "added",
+      "targetId": "yr-u20261208-0704",
+      "registeredYear": "1965",
+      "registeredEvent": "アメリカによる北ベトナム爆撃（北爆）開始"
+    },
+    {
+      "line": 705,
+      "inputYear": "1973",
+      "inputEvent": "ベトナム和平協定",
+      "status": "existing",
+      "targetId": "yr-p224-020",
+      "registeredYear": "1973",
+      "registeredEvent": "ベトナム和平協定"
+    },
+    {
+      "line": 706,
+      "inputYear": "1975",
+      "inputEvent": "ベトナム戦争終了",
+      "status": "added",
+      "targetId": "yr-u20261208-0706",
+      "registeredYear": "1975",
+      "registeredEvent": "ベトナム戦争終了"
+    },
+    {
+      "line": 707,
+      "inputYear": "1976",
+      "inputEvent": "ベトナム社会主義共和国成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0707",
+      "registeredYear": "1976",
+      "registeredEvent": "ベトナム社会主義共和国成立"
+    },
+    {
+      "line": 708,
+      "inputYear": "1970",
+      "inputEvent": "カンボジアにロン＝ノル政権",
+      "status": "added",
+      "targetId": "yr-u20261208-0708",
+      "registeredYear": "1970",
+      "registeredEvent": "カンボジアにロン＝ノル政権"
+    },
+    {
+      "line": 709,
+      "inputYear": "1975",
+      "inputEvent": "カンボジアにポル＝ポト政権成立",
+      "status": "added",
+      "targetId": "yr-u20261208-0709",
+      "registeredYear": "1975",
+      "registeredEvent": "カンボジアにポル＝ポト政権成立"
+    },
+    {
+      "line": 710,
+      "inputYear": "1971",
+      "inputEvent": "ニクソンが金ドル交換停止",
+      "status": "existing",
+      "targetId": "yr-p224-014",
+      "registeredYear": "1971",
+      "registeredEvent": "ドルショック"
+    },
+    {
+      "line": 711,
+      "inputYear": "1973",
+      "inputEvent": "第1次オイル＝ショック",
+      "status": "added",
+      "targetId": "yr-u20261208-0711",
+      "registeredYear": "1973",
+      "registeredEvent": "第1次オイル＝ショック"
+    },
+    {
+      "line": 712,
+      "inputYear": "1967",
+      "inputEvent": "ヨーロッパ共同体設立",
+      "status": "existing",
+      "targetId": "yr-p224-005",
+      "registeredYear": "1967",
+      "registeredEvent": "ヨーロッパ共同体（EC）"
+    },
+    {
+      "line": 713,
+      "inputYear": "1972",
+      "inputEvent": "東西ドイツ基本条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0713",
+      "registeredYear": "1972",
+      "registeredEvent": "東西ドイツ基本条約"
+    },
+    {
+      "line": 714,
+      "inputYear": "1968",
+      "inputEvent": "フランス五月危機",
+      "status": "existing",
+      "targetId": "yr-p224-007",
+      "registeredYear": "1968",
+      "registeredEvent": "五月危機（仏）"
+    },
+    {
+      "line": 715,
+      "inputYear": "1973",
+      "inputEvent": "英国EC加盟",
+      "status": "existing",
+      "targetId": "yr-p224-018",
+      "registeredYear": "1973",
+      "registeredEvent": "拡大EC"
+    },
+    {
+      "line": 716,
+      "inputYear": "1965",
+      "inputEvent": "日韓基本条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0716",
+      "registeredYear": "1965",
+      "registeredEvent": "日韓基本条約"
+    },
+    {
+      "line": 717,
+      "inputYear": "1965",
+      "inputEvent": "九・三〇事件",
+      "status": "added",
+      "targetId": "yr-u20261208-0717",
+      "registeredYear": "1965",
+      "registeredEvent": "九・三〇事件"
+    },
+    {
+      "line": 718,
+      "inputYear": "1964",
+      "inputEvent": "PLO設立",
+      "status": "added",
+      "targetId": "yr-u20261208-0718",
+      "registeredYear": "1964",
+      "registeredEvent": "PLO設立"
+    },
+    {
+      "line": 719,
+      "inputYear": "1967",
+      "inputEvent": "第3次中東戦争",
+      "status": "existing",
+      "targetId": "yr-p224-004",
+      "registeredYear": "1967",
+      "registeredEvent": "第3次中東戦争（六日間戦争）"
+    },
+    {
+      "line": 720,
+      "inputYear": "1973",
+      "inputEvent": "第4次中東戦争",
+      "status": "existing",
+      "targetId": "yr-p224-019",
+      "registeredYear": "1973",
+      "registeredEvent": "第4次中東戦争（十月戦争）"
+    },
+    {
+      "line": 721,
+      "inputYear": "1979",
+      "inputEvent": "エジプト＝イスラエル平和条約",
+      "status": "added",
+      "targetId": "yr-u20261208-0721",
+      "registeredYear": "1979",
+      "registeredEvent": "エジプト＝イスラエル平和条約"
+    }
+  ]
+}
