@@ -9,6 +9,8 @@ import './study-areas.css';
 import './year-area.css';
 import './culture-scope.css';
 import './culture-features.css';
+import './culture-library.css';
+import {buildLibraryRows,libraryNameHidden,libraryBriefMasker,readLibraryMode,saveLibraryMode,type LibraryMode,type LibraryName} from './culture-library';
 import './learning-insights.css';
 import './ambiguous.css';
 import { AmbiguousUI } from './ambiguous-ui';
@@ -66,6 +68,10 @@ let historyLimit = 50;
 const historyEventLimits = new Map<string, number>();
 let libraryQuery = '';
 let libraryLimit = 50;
+let libraryMode:LibraryMode=readLibraryMode();
+const libraryRevealed=new Set<string>();
+let libraryNames=new Map<string,LibraryName>();
+const libraryNameKeys=new Map<string,string>();
 let syncPending = false;
 let currentSync: Promise<void> | null = null;
 let updateRegistration: ServiceWorkerRegistration | null = null;
@@ -250,8 +256,17 @@ function history(){
   }).join(''):`<div class="panel empty-state">${icon('history')}<h2>${cards.length?'一致する履歴がありません':'学習の記録は、ここに。'}</h2><p>カードを学習すると、回答ごとの履歴を確認できます。</p><button class="button primary" data-nav="setup">学習をはじめる${icon('arrow')}</button></div>`}</section>${visible.length<rows.length?'<button class="button secondary" data-history-more>カードをさらに50枚表示</button>':''}`;
 }
 function library(){
-  const q=libraryQuery.toLocaleLowerCase('ja'),all=activeItems(),items=all.filter(i=>[i.canonicalName,...i.aliases,i.field,i.region,i.era].some(s=>s.toLocaleLowerCase('ja').includes(q)));
-  return `<section class="page-heading"><div><div class="eyebrow">CULTURAL HISTORY LIBRARY</div><h1>用語一覧</h1><p>学びのつながりと、知識の出典を確認できます。</p></div><span class="subtle-chip">${all.length}項目 · ${activeCards().length}カード</span></section><div class="toolbar"><input type="search" id="library-search" aria-label="用語を検索" placeholder="人物・作品・地域・分野で検索" value="${esc(libraryQuery)}"></div><p class="notice">少量の初期データを収録しています。初期教材の難易度はすべて暫定分類で、大学別出題頻度は未検証です。</p><p class="small muted">${items.length}項目中 ${Math.min(libraryLimit,items.length)}項目を表示</p><div class="library-list">${items.slice(0,libraryLimit).map(i=>`<details class="panel library-item" data-item-id="${esc(i.id)}"><summary><span class="level-tag l${i.level}">Lv.${i.level}</span><span><strong>${esc(i.canonicalName)}</strong><small>${esc(i.region)} · ${esc(i.era)} · ${esc(i.field)}</small></span>${icon('arrow')}</summary><div class="library-detail" data-lazy-detail="${esc(i.id)}"></div></details>`).join('')||'<div class="panel empty-state"><p>一致する用語がありません。</p></div>'}</div>${items.length>libraryLimit?'<button class="button secondary load-more" data-action="library-more">さらに50項目表示</button>':''}`;
+  const q=libraryQuery.toLocaleLowerCase('ja'),all=buildLibraryRows(state.catalog,relationData.relations),maskBrief=libraryBriefMasker(all,libraryMode);
+  const rows=all.filter(row=>[row.item.canonicalName,...row.item.aliases,row.item.field,row.item.region,row.item.era,...row.left.flatMap(name=>[name.text,...name.aliases]),...row.right.flatMap(name=>[name.text,...name.aliases])].some(text=>text.toLocaleLowerCase('ja').includes(q)));
+  libraryNames=new Map();
+  const names=(values:LibraryName[],itemId:string,side:string)=>values.slice(0,3).map(name=>{
+    const identity=JSON.stringify([itemId,side,name.kind,name.text]);
+    let key=libraryNameKeys.get(identity);if(!key){key=`library-name-${libraryNameKeys.size}`;libraryNameKeys.set(identity,key);}
+    const hidden=libraryNameHidden(name,libraryMode),masked=hidden&&!libraryRevealed.has(key);libraryNames.set(key,name);
+    return `<button type="button" class="culture-library-name" data-culture-library-name="${esc(key)}" data-masked="${masked}" ${hidden?'':'disabled'} aria-label="${masked?(name.kind==='person'?'人名を表示':'作品名を表示'):esc(name.text)+(hidden?'。タップで隠す':'')}">${masked?'？ タップで表示':esc(name.text)}</button>`;
+  }).join('')+(values.length>3?`<small>ほか${values.length-3}件（詳細で確認）</small>`:'');
+  const label=(values:LibraryName[])=>values[0]?.kind==='person'?'人名':values[0]?.kind==='work'?'作品・著作':'用語';
+  return `<section class="culture-library-view"><section class="page-heading"><div><h1>用語一覧</h1></div></section><div class="panel culture-library-controls"><div class="culture-library-count"><span>${all.length}項目 · ${activeCards().length}カード</span><span>${rows.length}項目中 ${Math.min(libraryLimit,rows.length)}項目を表示</span></div><input type="search" id="library-search" aria-label="用語を検索" placeholder="人名・作品・地域・分野で検索" value="${esc(libraryQuery)}"><div class="culture-library-modes" role="group" aria-label="文化史の名前表示">${([['show','両方表示'],['people','人名を隠す'],['works','作品名を隠す']] as [LibraryMode,string][]).map(([mode,title])=>`<button data-library-mode="${mode}" aria-pressed="${libraryMode===mode}">${title}</button>`).join('')}</div><p class="culture-library-hint">${libraryMode==='show'?'登録済みの対応関係と短い解説を表示します。':'隠した名前はタップで確認。もう一度タップすると隠せます。'}</p></div><div class="culture-library-list">${rows.slice(0,libraryLimit).map(row=>`<article class="panel culture-library-row" data-culture-library-id="${esc(row.item.id)}"><div class="culture-library-pair"><div class="culture-library-column"><small>${label(row.left)}</small>${names(row.left,row.item.id,'left')}</div>${row.right.length?`<div class="culture-library-column"><small>${label(row.right)}</small>${names(row.right,row.item.id,'right')}</div>`:`<p class="culture-library-brief">${esc(maskBrief(row.item.description))}</p>`}</div>${row.right.length?`<p class="culture-library-brief">${esc(maskBrief(row.item.description))}</p>`:''}<p class="culture-library-meta">${esc(row.item.region)} · ${esc(row.item.era)} · ${esc(row.item.field)} · Lv.${row.item.level}</p><details class="culture-library-detail" data-item-id="${esc(row.item.id)}"><summary>${libraryMode==='show'?'詳細・出典':'詳細・出典（答えを含む）'}</summary><div class="library-detail" data-lazy-detail="${esc(row.item.id)}"></div></details></article>`).join('')||'<div class="panel empty-state"><p>一致する用語がありません。</p></div>'}</div>${rows.length>libraryLimit?'<button class="button secondary load-more" data-action="library-more">さらに50項目表示</button>':''}</section>`;
 }
 
 function settings(){return `<section class="page-heading"><div><div class="eyebrow">KEEP YOUR LEARNING SAFE</div><h1>データ管理・設定</h1><p>文化史と年号、それぞれの学習記録を保管します。</p></div></section><div class="settings-grid"><section class="panel settings-panel"><div class="section-title"><h2>${icon('download')} 文化史のバックアップ・復元</h2><span class="subtle-chip">JSON</span></div><p>文化史の学習履歴・用語・設定を、ひとつのファイルに保存します。端末の変更やブラウザデータの削除に備え、定期的に保存してください。</p><div class="data-summary"><span>保存済みの回答<strong>${state.events.length}回</strong></span><span>前回のバックアップ<strong>${fmt(state.settings.lastBackupAt)}</strong></span></div><button class="button primary" data-action="backup">${icon('download')}バックアップを保存</button><label class="button secondary file-label">JSONから復元<input id="restore-file" type="file" accept="application/json,.json"></label><p class="small muted">復元は現在の履歴に統合します。同じ回答は重複せず、過去の誤答は保持されます。</p></section><section class="panel settings-panel"><div class="section-title"><h2>${icon('refresh')} 文化史教材の同期</h2><span class="subtle-chip ${state.settings.lastSyncAt?'':'pending'}">${state.settings.lastSyncAt?'接続履歴あり':'未接続'}</span></div><p>Googleスプレッドシートを教材マスターとして使います。ChatGPTが確認済みの追加データをGitHubへ公開すると、アプリは自動同期します。Apps Scriptの設定・コード貼り付けは不要です。</p><form id="sync-form"><label class="form-field">独自の同期URL（通常は空欄）<input type="url" name="syncUrl" placeholder="標準のGitHub配信を自動利用" value="${esc(state.settings.syncUrl)}"></label><button type="submit" class="button secondary" ${syncing?'disabled':''}>${icon('refresh')}${syncing?'同期中…':'URLを保存して同期'}</button></form><p class="small sync-state" role="status">${esc(syncMessage||`前回の同期：${fmt(state.settings.lastSyncAt)}`)}</p><p class="small muted">起動時・接続復帰時にも取得します。失敗時は保存済み教材を使用します。削除はマスターの出題停止設定で反映します。</p><div class="notice compact">チャットで写真を送ると、ChatGPTが出典と重複を確認してSheetsとGitHubに登録します。Sheetsを手動編集しただけでは公開JSONへ自動反映されないため、このチャットで反映を依頼してください。</div><button class="text-button" data-action="disconnect" ${state.settings.syncUrl?'':'disabled'}>独自URLを解除</button></section><section class="panel settings-panel"><div class="section-title"><h2>${icon('study')} 文化史の学習設定</h2></div><form id="goal-form"><label class="form-field">1日の目標回答数<input type="number" name="dailyGoal" min="1" max="1000" step="1" value="${state.settings.dailyGoal}"></label><button class="button secondary" type="submit">目標を保存</button></form><p class="small muted">目標はホーム画面の今日の学習に反映されます。</p></section><section class="panel settings-panel"><div class="section-title"><h2>${icon('book')} ホーム画面で学習</h2></div><p>AndroidのChromeで開き、メニューから「ホーム画面に追加」または「アプリをインストール」を選択してください。</p>${installPrompt?'<button class="button secondary" data-action="install">アプリをインストール</button>':''}<button class="button secondary" data-action="check-update" ${checkingUpdate?'disabled':''}>${icon('refresh')}${checkingUpdate?'確認中…':'最新版を確認する'}</button>${updateRegistration?'<button class="button primary" data-action="update">新しいバージョンに更新</button>':''}<p class="small sync-state" role="status">${esc(updateStatus||'アプリを開くたびに自動確認します。新しいバージョンが配信されていなければ通知されません。')}</p><p class="small muted">一度オンラインで開くと、保存済み教材と画像をオフラインで利用できます。学習記録はこのブラウザ・端末内に保存されます。</p><div class="data-summary"><span>教材バージョン<strong>v${state.catalog.version}</strong></span><span>アプリ<strong>${esc(appVersion)}</strong></span></div><button class="text-button" data-action="persist">端末内の保存領域を保護する</button><p class="small muted">ブラウザが対応している場合に永続保存をリクエストします。バックアップは引き続き必要です。</p></section></div>`;}
@@ -267,6 +282,7 @@ function go(next:View,push=true){
   if(view==='graph'&&next!=='graph')graphFeature.leave();
   if(view==='years'&&next!=='years')yearFeature.leave();
   if(view==='ambiguous'&&next!=='ambiguous')ambiguousFeature.leave();
+  if(view==='library'&&next!=='library'){libraryRevealed.clear();libraryNameKeys.clear();}
   view=next;search='';
   if(['portal','calendar','mastery','maps'].includes(next))area=null;
    else if(next==='chronology-errors')area='chronology-errors';
@@ -439,7 +455,18 @@ function bind(){
   document.querySelectorAll<HTMLButtonElement>('[data-grade]').forEach(el=>el.onclick=()=>{void grade(el.dataset.grade==='correct');});
   const image=document.querySelector<HTMLImageElement>('#question-image');if(image){image.onerror=()=>{image.parentElement!.classList.add('hidden');document.querySelector('#image-fallback')?.classList.remove('hidden');};if(image.complete&&image.naturalWidth===0)image.dispatchEvent(new Event('error'));}
   const hs=document.querySelector<HTMLInputElement>('#history-search');if(hs)hs.oninput=()=>{search=hs.value;historyLimit=50;rerenderSearch('history-search',search);};
-  const ls=document.querySelector<HTMLInputElement>('#library-search');if(ls)ls.oninput=()=>{libraryQuery=ls.value;libraryLimit=50;rerenderSearch('library-search',libraryQuery);};
+  document.querySelectorAll<HTMLButtonElement>('[data-library-mode]').forEach(button=>button.onclick=()=>{
+    const mode=button.dataset.libraryMode;if(mode!=='show'&&mode!=='people'&&mode!=='works')return;
+    libraryMode=mode;libraryRevealed.clear();saveLibraryMode(mode);const top=window.scrollY;render();
+    document.querySelector<HTMLElement>(`[data-library-mode="${mode}"]`)?.focus({preventScroll:true});window.scrollTo({top,behavior:'instant'});
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-culture-library-name]').forEach(button=>button.onclick=()=>{
+    const key=button.dataset.cultureLibraryName!,name=libraryNames.get(key);if(!name||!libraryNameHidden(name,libraryMode))return;
+    if(libraryRevealed.has(key))libraryRevealed.delete(key);else libraryRevealed.add(key);
+    const masked=!libraryRevealed.has(key);button.dataset.masked=String(masked);button.textContent=masked?'？ タップで表示':name.text;
+    button.setAttribute('aria-label',masked?(name.kind==='person'?'人名を表示':'作品名を表示'):`${name.text}。タップで隠す`);
+  });
+  const ls=document.querySelector<HTMLInputElement>('#library-search');if(ls)ls.oninput=()=>{libraryQuery=ls.value;libraryLimit=50;libraryRevealed.clear();rerenderSearch('library-search',libraryQuery);};
   const sort=document.querySelector<HTMLSelectElement>('#history-sort');if(sort)sort.onchange=()=>{historySort=sort.value;historyLimit=50;render();};
   const expandHistory=(cardId?:string)=>{
     const openIds=new Set([...document.querySelectorAll<HTMLDetailsElement>('[data-history-card][open]')].map(detail=>detail.dataset.historyCard!));
