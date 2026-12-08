@@ -161,20 +161,20 @@ test.describe('二つの独立した学習エリア',()=>{
     }
     expect(answers).toEqual(['9999年']);
     await yearNav(page,'list');
-    await expect(page.locator('.year-list-item')).toHaveCount(2);
+    await expect(page.locator('.year-catalog-row')).toHaveCount(2);
     await page.locator('[data-year-action=list-filters]').click();
     await page.locator('#year-list-options [name=listLevel]').selectOption('4');
     await page.locator('#year-list-options [name=listRegion]').selectOption('架空地域B');
     await page.locator('#year-list-options [name=listEra]').selectOption('架空時代B');
-    await expect(page.locator('.year-list-item')).toHaveCount(1);
+    await expect(page.locator('.year-catalog-row')).toHaveCount(1);
     await page.locator('#year-list-options [name=listLevel]').selectOption('2');
-    await expect(page.locator('.year-list-item')).toHaveCount(0);
+    await expect(page.locator('.year-catalog-row')).toHaveCount(0);
     await page.locator('#year-list-options [name=listLevel]').selectOption('all');
     await page.locator('#year-search').fill('出来事B');
-    await expect(page.locator('.year-list-item')).toHaveCount(1);
-    await expect(page.locator('.year-list-item')).toContainText('紀元前9999');
-    await page.locator('.year-list-item summary').click();
-    await expect(page.locator('.year-list-item')).toContainText('試験専用出典');
+    await expect(page.locator('.year-catalog-row')).toHaveCount(1);
+    await expect(page.locator('.year-catalog-row')).toContainText('紀元前9999');
+    await page.locator('.year-catalog-row summary').click();
+    await expect(page.locator('.year-catalog-row')).toContainText('試験専用出典');
   });
 
   test('共通設定から両部門のバックアップを復元しても他方と新しい履歴を消さない',async({page,context,browser})=>{

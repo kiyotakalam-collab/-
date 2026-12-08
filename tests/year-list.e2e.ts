@@ -16,25 +16,25 @@ async function boot(page:Page,context:BrowserContext){
 }
 for(const width of [360,393])test(`年号一覧の全体切替・個別タップ・条件保持・履歴保護 ${width}px`,async({page,context})=>{
  await page.setViewportSize({width,height:851});await boot(page,context);const before=await saved(page);
- await expect(page.locator('.year-list-item')).toHaveCount(50);await expect(page.locator('#year-list-options')).toBeHidden();
+ await expect(page.locator('.year-catalog-row')).toHaveCount(50);await expect(page.locator('#year-list-options')).toBeHidden();
  await expect(page.locator('.year-date-button').first()).toContainText('490');await expect(page.locator('.year-century-heading').first()).toHaveText('紀元前5世紀');
  await page.locator('[data-year-list-visibility=hide]').click();await expect(page.locator('.chronology-list-year')).toHaveCount(0);
  const first=page.locator('[data-year-list-reveal=list-fixture-0]');await expect(first).toHaveAccessibleName('架空の出来事Aの年号を表示');
  await first.click();await expect(first).toContainText('紀元前490年');await expect(first).toHaveAccessibleName('架空の出来事Aの年号：紀元前490。タップで隠す');
- await expect(page.locator('[data-year-list-reveal=list-fixture-1]')).toContainText('？');await expect(page.locator('.year-list-item[open]')).toHaveCount(0);
+ await expect(page.locator('[data-year-list-reveal=list-fixture-1]')).toContainText('？');await expect(page.locator('.year-catalog-row[open]')).toHaveCount(0);
  await first.focus();await page.keyboard.press('Enter');await expect(first).toContainText('？');
  await first.click();await page.locator('[data-year-list-visibility=hide]').click();await expect(page.locator('.chronology-list-year')).toHaveCount(0);
  await page.locator('[data-year-list-visibility=show]').click();await expect(page.locator('.chronology-list-year')).toHaveCount(50);
  await page.locator('#year-list-order').selectOption('newest');await expect(page.locator('.year-date-button').first()).toContainText('1901');
  await page.locator('[data-year-action=list-filters]').click();await page.locator('[name=listRegion]').selectOption('地区A');
- await expect(page.locator('.year-list-item')).toHaveCount(2);await page.locator('[data-year-list-visibility=hide]').click();await expect(page.locator('[name=listRegion]')).toHaveValue('地区A');
- await page.locator('#year-search').fill('出来事A');await expect(page.locator('.year-list-item')).toHaveCount(1);await expect(page.locator('.chronology-list-year')).toHaveCount(0);
+ await expect(page.locator('.year-catalog-row')).toHaveCount(2);await page.locator('[data-year-list-visibility=hide]').click();await expect(page.locator('[name=listRegion]')).toHaveValue('地区A');
+ await page.locator('#year-search').fill('出来事A');await expect(page.locator('.year-catalog-row')).toHaveCount(1);await expect(page.locator('.chronology-list-year')).toHaveCount(0);
  await page.locator('.year-entry-title').click();await expect(page.locator('.year-entry-body')).toBeVisible();await expect(page.locator('.year-entry-body')).toContainText('試験専用出典');
  expect(await saved(page)).toEqual(before);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>undefined));await page.waitForFunction(()=>Boolean(navigator.serviceWorker.controller));await context.setOffline(true);await page.reload();
  await page.locator('[data-enter-area=years]').click();await page.locator('.mobile-nav [data-year-nav=list]').click();
  await expect(page.locator('[data-year-list-visibility=hide]')).toHaveAttribute('aria-pressed','true');await expect(page.locator('.chronology-list-year')).toHaveCount(0);
- await page.locator('[data-year-action=list-more]').click();await expect(page.locator('.year-list-item')).toHaveCount(56);await expect(page.locator('.chronology-list-year')).toHaveCount(0);
+ await page.locator('[data-year-action=list-more]').click();await expect(page.locator('.year-catalog-row')).toHaveCount(56);await expect(page.locator('.chronology-list-year')).toHaveCount(0);
  await expect(page.locator('.year-century-heading').last()).toHaveText('概数・期間');await page.locator('[data-year-list-reveal=list-fixture-4]').click();await expect(page.locator('[data-year-list-reveal=list-fixture-4]')).toContainText('1300頃');
  expect(await saved(page)).toEqual(before);
 });
