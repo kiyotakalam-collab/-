@@ -6,7 +6,11 @@ import { comparableYear, chronologyItems } from '../src/year-chronology';
 import { openYearDatabase, questionId, selectYearQuestions, validateYearCatalog, yearProgress } from '../src/years';
 
 const read=(path:string)=>JSON.parse(readFileSync(new URL(path,import.meta.url),'utf8'));
-const catalog=validateYearCatalog(read('../public/year-events.json'));
+// The later, explicitly requested context edits are tested separately. Keep this import audit exact.
+const current=validateYearCatalog(read('../public/year-events.json'));
+const contextAudit=read('../data/year-context-20261209.json');
+const previous=new Map<string,Partial<typeof current.items[number]>>(contextAudit.updates.map((u:{id:string;previous:Partial<typeof current.items[number]>})=>[u.id,u.previous]));
+const catalog=validateYearCatalog({...current,version:contextAudit.baselineVersion,updatedAt:contextAudit.baselineUpdatedAt,items:current.items.map(item=>({...item,...previous.get(item.id)}))});
 const audit=read('../data/year-request-20261208-audit.json');
 const baseline={...catalog,version:audit.baselineVersion,updatedAt:'2026-11-09T13:38:12.485Z',items:catalog.items.slice(0,audit.baselineCount)};
 const filter={direction:'event-year' as const,mode:'all' as const,level:'all' as const,region:'all',era:'all'};

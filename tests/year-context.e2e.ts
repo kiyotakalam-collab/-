@@ -1,0 +1,34 @@
+import {test,expect} from '@playwright/test';
+import {readFileSync} from 'node:fs';
+import {validateYearCatalog} from '../src/years';
+
+const catalog=validateYearCatalog(JSON.parse(readFileSync(new URL('../public/year-events.json',import.meta.url),'utf8')));
+const goa=catalog.items.find(item=>item.id==='yr-p218-018')!;
+for(const width of [360,393])test(`年号補足は一覧・問題で読め、年号非表示と保存を維持 ${width}px`,async({page,context})=>{
+  await page.setViewportSize({width,height:851});
+  await context.route('**/year-events.json*',route=>route.fulfill({json:{...catalog,items:[goa]}}));
+  await page.goto('/');await page.locator('[data-enter-area=years]').click();
+  await expect(page.locator('.chronology-stats').first()).toContainText('1');
+  await page.locator('.mobile-nav [data-year-nav=list]').click();
+  await expect(page.locator('.year-entry-title>strong')).toHaveText('ポルトガルがインドのゴアを占領');
+  await expect(page.locator('.year-context-preview')).toContainText('アルブケルケ');
+  await page.locator('[data-year-list-visibility=hide]').click();
+  await expect(page.locator('.chronology-list-year')).toHaveCount(0);
+  await expect(page.locator('.year-catalog-row>summary')).not.toContainText('1510');
+  await page.locator('.year-entry-title').click();
+  await expect(page.locator('.year-entry-body a').filter({hasText:'世界史の窓'})).toHaveAttribute('href',/wh1002-003/);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.locator('.mobile-nav [data-year-nav=quiz]').click();await page.locator('.chronology-start').click();
+  await expect(page.locator('.year-question-context')).toContainText('ポルトガル');
+  await expect(page.locator('.year-question-context')).toContainText('アルブケルケ');
+  await expect(page.locator('.chronology-question')).not.toContainText('1510');
+  await page.locator('[data-year-action=reveal]').click();await expect(page.locator('.chronology-answer>strong')).toHaveText('1510');
+  await page.locator('[data-year-action=correct]').click();await expect(page.locator('.chronology-finished')).toBeVisible();
+  await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>undefined));await page.waitForFunction(()=>Boolean(navigator.serviceWorker.controller));
+  await context.setOffline(true);await page.reload();await page.locator('[data-enter-area=years]').click();
+  await page.locator('.mobile-nav [data-year-nav=list]').click();
+  await expect(page.locator('.year-context-preview')).toContainText('アルブケルケ');await expect(page.locator('.chronology-list-year')).toHaveCount(0);
+  await page.locator('.mobile-nav [data-year-nav=quiz]').click();await page.locator('.chronology-start').click();
+  await expect(page.locator('.year-past')).toHaveText('これまでの累積記録：正答 1 ／ 誤答 0');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
