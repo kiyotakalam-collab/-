@@ -278,6 +278,9 @@ function goYear(next:YearPage,push=true){navigationEpoch++;area='years';view='ye
 window.addEventListener('popstate',event=>{
   if(!state)return;
   const route=event.state;
+  if(['maps','ambiguous','chronology-errors'].includes(route?.view)||/^#\/(maps|ambiguous|chronology-errors)(\/|$)/.test(location.hash)){
+    window.history.replaceState({view:'portal',area:null},'','#/');go('portal',false);return;
+  }
   if(route?.view==='years')goYear(route.yearPage||'home',false);
   else go(route?.view&&['portal','home','setup','library','history','review','settings','compare','graph','calendar','mastery'].includes(route.view)?route.view:'portal',false);
 });
