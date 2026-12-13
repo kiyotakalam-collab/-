@@ -1,5 +1,5 @@
 import { defineConfig, type Plugin } from 'vite';
-import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { readdir, readFile, writeFile, rm } from 'node:fs/promises';
 import { resolve, relative, join } from 'node:path';
 import { createHash } from 'node:crypto';
 
@@ -10,6 +10,11 @@ function offlineShell(): Plugin {
     apply: 'build',
     configResolved(config) { output = resolve(config.root, config.build.outDir); },
     async closeBundle() {
+      // Retain source data in Git; retired areas must not be downloaded or precached.
+      await Promise.all(['historical-maps.json', 'historical_map_inventory.json',
+        'map-city-expansion-v1.json', 'map-land.geojson', 'map-licenses',
+        'ambiguous-terms.json', 'chronology-errors.json'].map(name =>
+        rm(join(output, name), {recursive: true, force: true})));
       const files: string[] = [];
       async function walk(directory: string): Promise<void> {
         for (const entry of await readdir(directory, { withFileTypes: true })) {
